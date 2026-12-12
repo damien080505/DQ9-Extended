@@ -33,14 +33,15 @@ It works with the **USA**, **Europe** and **Japan** ROMs, in all **six languages
 
 ## 1. Download and install
 
-Pick one of three methods. All three give exactly the same ROM, from your original ROM or from your Extended v1.0
+Pick one of four methods. All four give exactly the same ROM, from your original ROM or from your Extended v1.0
 ROM.
 
 | Method | Best for | Link |
 |---|---|---|
 | **1. Windows installer** | The easiest way on PC | [DQ9 Extended Patcher.exe](INSTALLATEUR/DQ9%20Extended%20Patcher.exe) |
-| **2. Online installer** | Any computer, nothing to install | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/)<br>Little RAM (experimental): [low-memory mode](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) |
-| **3. xdelta patches** | Experienced players | Original ROM: [USA](PATCHS/DQ9_Extended_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_JAP.xdelta)<br>Update a v1.0 ROM: [USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_JAP.xdelta) |
+| **2. Online installer** | Any computer, nothing to install | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) |
+| **3. Low-memory online installer** | Phones, tablets and devices with little RAM (slower) | [Low-memory mode](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) |
+| **4. xdelta patches** | Experienced players | Original ROM: [USA](PATCHS/DQ9_Extended_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_JAP.xdelta)<br>Update a v1.0 ROM: [USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_JAP.xdelta) |
 
 All files are also on the [Releases](https://github.com/damien080505/DQ9-Extended/releases) page.
 
@@ -68,16 +69,15 @@ small unsigned programs.
 Everything happens in your browser: your ROM is never sent online. You need a recent browser and about 3 GB of free
 memory (the ROM is 512 MB). On an old phone the conversion may fail: use a computer instead.
 
-### Method 2b: low-memory mode (experimental)
+### Method 3: low-memory online installer
 
-**Low-memory mode** ([direct link](https://damien080505.github.io/DQ9-Extended/faible-memoire.html), or the link at the bottom of the online installer page):
+[Open the low-memory mode](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) (also linked at the bottom of the online installer page):
 - recommended for devices with little memory (RAM), such as a phone or a tablet;
 - the conversion can take much longer (several minutes);
 - you need about **600 MB of temporary storage space**, freed after the download;
-- on **Android and iOS**, it is still **experimental**: it has not been tested on these devices yet;
 - it gives exactly the same ROM as the standard mode, checked the same way.
 
-### Method 3: xdelta patches
+### Method 4: xdelta patches
 
 Apply your region's patch to your original ROM (or the update patch to your Extended v1.0 ROM) with the tool of
 your choice: xdelta3, Delta Patcher,

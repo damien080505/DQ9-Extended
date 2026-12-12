@@ -15,7 +15,7 @@
 - La ROM fait maintenant **512 Mo**. Les sauvegardes de la v1.0 restent compatibles.
 - Nouvelle image de démarrage.
 - Installateurs : mise à jour directe d'une ROM Extended v1.0 (choix « Mettre à jour »), patchs xdelta de mise à jour.
-- Installateur en ligne : nouveau **mode faible mémoire** pour les appareils avec peu de RAM (plus lent, environ 600 Mo de stockage temporaire, expérimental sur Android et iOS), en six langues.
+- Installateur en ligne : nouveau **mode faible mémoire** pour les appareils avec peu de RAM (plus lent, environ 600 Mo de stockage temporaire), en six langues.
 
 ## v1.0 — première version publique
 
@@ -49,7 +49,7 @@ Détail complet : [README](README.md#3-les-nouveautés-de-la-v10).
 - The ROM is now **512 MB**. v1.0 saves stay compatible.
 - New start-up image.
 - Installers: direct update of an Extended v1.0 ROM ("Update" choice), xdelta update patches.
-- Online installer: new **low-memory mode** for devices with little RAM (slower, about 600 MB of temporary storage, experimental on Android and iOS), in six languages.
+- Online installer: new **low-memory mode** for devices with little RAM (slower, about 600 MB of temporary storage), in six languages.
 
 ### v1.0 — first public release
 
@@ -81,7 +81,7 @@ Full details: [README](README_EN.md#3-whats-new-in-v10).
 - ROMは **512MB** になりました。v1.0のセーブデータはそのまま使えます。
 - 起動時の画像と、日本版の注意画面を新しくしました。
 - インストーラー：Extended v1.0 のROMを直接アップデートできるようになりました（「アップデート」）。アップデート用のxdeltaパッチも追加しました。
-- オンライン版インストーラー：RAMの少ない端末向けの **省メモリモード** を追加しました（時間がかかり、一時的に約600MBの空き容量が必要。Android・iOSでは実験的）。6言語に対応しています。
+- オンライン版インストーラー：RAMの少ない端末向けの **省メモリモード** を追加しました（時間がかかり、一時的に約600MBの空き容量が必要）。6言語に対応しています。
 
 ### v1.0 — 最初の公開版
 

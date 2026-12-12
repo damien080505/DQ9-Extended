@@ -7,7 +7,7 @@
 - Ta ROM **originale et non modifiée** de Dragon Quest IX : USA, Europe ou Japon (ou ta ROM **Extended v1.0** pour
   une mise à jour : l'installateur coche alors « Mettre à jour » tout seul ; ta sauvegarde v1.0 reste valable)
   ([liste exacte](../../README.md#2-quelle-rom-utiliser-)).
-- Un des trois installateurs ([README, partie 1](../../README.md#1-télécharger-et-installer)).
+- Une des quatre méthodes d'installation ([README, partie 1](../../README.md#1-télécharger-et-installer)).
 - Un émulateur ou une console pour jouer.
 
 ## Créer la ROM
@@ -22,7 +22,6 @@ choisis ta ROM, puis clique sur **Convertir**. La ROM se télécharge.
 - recommandé pour les appareils qui ont peu de mémoire (RAM), par exemple un téléphone ou une tablette ;
 - la conversion peut prendre beaucoup plus de temps (plusieurs minutes) ;
 - il faut environ **600 Mo d'espace de stockage temporaire**, libéré après le téléchargement ;
-- sur **Android et iOS**, son fonctionnement reste **expérimental** : il n'a pas encore été testé sur ces appareils ;
 - il donne exactement la même ROM que le mode standard, vérifiée de la même façon.
 
 **Avec un outil xdelta :** applique le patch de ta région sur ta ROM originale, puis compare l'empreinte du résultat

@@ -33,13 +33,14 @@
 
 ## 1. ダウンロードとインストール
 
-3つの方法から選べます。元のROMからでも Extended v1.0 のROMからでも、どの方法でもまったく同じROMができます。
+4つの方法から選べます。元のROMからでも Extended v1.0 のROMからでも、どの方法でもまったく同じROMができます。
 
 | 方法 | おすすめ | リンク |
 |---|---|---|
 | **1. Windows版インストーラー** | PCでいちばん簡単 | [DQ9 Extended Patcher.exe](INSTALLATEUR/DQ9%20Extended%20Patcher.exe) |
-| **2. オンライン版インストーラー** | インストール不要、パソコンで使える | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/)<br>RAMが少ない端末（実験的）：[省メモリモード](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) |
-| **3. xdeltaパッチ** | 慣れている方向け | 元のROM用：[USA](PATCHS/DQ9_Extended_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_JAP.xdelta)<br>v1.0のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_JAP.xdelta) |
+| **2. オンライン版インストーラー** | インストール不要、パソコンで使える | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) |
+| **3. オンライン版インストーラー（省メモリ）** | スマートフォン、タブレット、RAMの少ない端末（時間がかかります） | [省メモリモード](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) |
+| **4. xdeltaパッチ** | 慣れている方向け | 元のROM用：[USA](PATCHS/DQ9_Extended_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_JAP.xdelta)<br>v1.0のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_JAP.xdelta) |
 
 すべてのファイルは [Releases](https://github.com/damien080505/DQ9-Extended/releases) ページにもあります。
 
@@ -67,16 +68,15 @@
 処理はすべてブラウザ内で行われ、ROMがインターネットに送られることはありません。最新のブラウザと約3GBの空き
 メモリが必要です（ROMは512MBです）。古いスマートフォンでは失敗することがあります。その場合はパソコンをお使いください。
 
-### 方法2の補足：省メモリモード（実験的）
+### 方法3：オンライン版インストーラー（省メモリ）
 
-**省メモリモード**（[直接リンク](https://damien080505.github.io/DQ9-Extended/faible-memoire.html)、またはオンライン版インストーラーのページ下部のリンク）：
+[省メモリモードを開く](https://damien080505.github.io/DQ9-Extended/faible-memoire.html)（オンライン版インストーラーのページ下部にもリンクがあります）：
 - メモリ（RAM）の少ない端末（スマートフォン、タブレットなど）におすすめです。
 - 変換にかなり時間がかかることがあります（数分）。
 - 一時的に **約600MBの空き容量** が必要です（ダウンロード後に解放されます）。
-- **Android・iOS** での動作はまだ **実験的** です（これらの端末ではまだテストしていません）。
 - できるROMは通常モードとまったく同じで、同じ方法で確認されます。
 
-### 方法3：xdeltaパッチ
+### 方法4：xdeltaパッチ
 
 お使いの地域のパッチを、元のROMに当ててください（アップデート用パッチは Extended v1.0 のROMに当てます）。ツールは xdelta3、Delta Patcher、
 [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) など、お好きなものでかまいません。
