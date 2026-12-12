@@ -1,10 +1,10 @@
 [Français](README.md) | [English](README_EN.md) | **日本語**
 
-# Dragon Quest IX Extended — v1.0
+# Dragon Quest IX Extended — v1.0.1
 
 [![Dragon Quest IX Extended 公式Discord](https://img.shields.io/badge/Discord-%E5%85%AC%E5%BC%8F%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AB%E5%8F%82%E5%8A%A0-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/S7nBwAnvgp)
 
-![Dragon Quest IX Extended](IMAGES/banniere.jpg?v=2)
+![Dragon Quest IX Extended](IMAGES/banniere_v1.0.1.jpg)
 
 **Dragon Quest IX Extended** は、ニンテンドーDS『ドラゴンクエストIX 星空の守り人』の無料改造（MOD）です。
 クリア後のやりこみ要素を追加します：新しい職業、新しい装備、6体の伝説ボス、新しいクエスト、そして秘密の冒険。
@@ -14,6 +14,8 @@
 
 > 無料・非公式のファンプロジェクトです。スクウェア・エニックス、レベルファイブ、任天堂とは関係ありません。
 > ゲームのファイルは配布していません。ご自身でお持ちのゲームのデータをお使いください。
+
+> **v1.0.1の内容：** 伝説ボスの宝の地図と報酬、秘密の冒険のイベント、初代ドルマゲスの攻撃の余計な音、宝の地図メニューの黒い画面を修正しました。ROMは512MBになりました。v1.0のセーブデータはそのまま使えます。v1.0をお持ちの方は [v1.0からのアップデート](#v10からのアップデート) をご覧ください。くわしくは [CHANGELOG](CHANGELOG.md#日本語)。
 
 ## 目次
 
@@ -31,25 +33,26 @@
 
 ## 1. ダウンロードとインストール
 
-3つの方法から選べます。どの方法でも、まったく同じROMができます。
+3つの方法から選べます。元のROMからでも Extended v1.0 のROMからでも、どの方法でもまったく同じROMができます。
 
 | 方法 | おすすめ | リンク |
 |---|---|---|
 | **1. Windows版インストーラー** | PCでいちばん簡単 | [DQ9 Extended Patcher.exe](INSTALLATEUR/DQ9%20Extended%20Patcher.exe) |
-| **2. オンライン版インストーラー** | インストール不要、パソコンで使える | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) |
-| **3. xdeltaパッチ** | 慣れている方向け | [USA](PATCHS/DQ9_Extended_v1.0_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_JAP.xdelta) |
+| **2. オンライン版インストーラー** | インストール不要、パソコンで使える | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/)<br>RAMが少ない端末（実験的）：[省メモリモード](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) |
+| **3. xdeltaパッチ** | 慣れている方向け | 元のROM用：[USA](PATCHS/DQ9_Extended_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_JAP.xdelta)<br>v1.0のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_JAP.xdelta) |
 
 すべてのファイルは [Releases](https://github.com/damien080505/DQ9-Extended/releases) ページにもあります。
 
 ### 方法1：Windows版インストーラー
 
 1. `DQ9 Extended Patcher.exe` をダウンロードします（インストール不要、そのまま起動できます）。
-2. **参照** をクリックして、元のROMを選びます。地域は自動で判別されます。
+2. **参照** をクリックして、元のROM、またはアップデートする Extended v1.0 のROMを選びます。地域と、
+   **新しくインストール**／**アップデート** の選択は自動で判別されます。
 3. *（任意）* セーブデータの名前を入力します。例：セーブが `Damso.sav` なら `Damso` と入力。
    ROMは `Damso.nds` という名前になり、エミュレーターがセーブを見つけます。
 4. ROMを作成するフォルダーを選び、**変換** をクリックします。
 
-インストーラーは変換の前後でROMを確認します。元のROMやセーブデータを変更することはなく、既存のファイルを上書きする
+インストーラーは変換の前後でROMを確認します。選んだROMやセーブデータを変更することはなく、既存のファイルを上書きする
 こともありません。インターネットには何も送信しません。表示言語：フランス語・英語・日本語。
 
 「WindowsによってPCが保護されました」と表示されたら、**詳細情報** → **実行** をクリックしてください。
@@ -58,22 +61,42 @@
 ### 方法2：オンライン版インストーラー
 
 1. [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) を開きます。
-2. 元のROMを選び、必要ならセーブデータの名前を入力して、**変換** をクリックします。
+2. 元のROM（または Extended v1.0 のROM）を選び、必要ならセーブデータの名前を入力して、**変換** をクリックします。
 3. ROMが自動でダウンロードされます。もう一度ダウンロードするボタンもあります。
 
-処理はすべてブラウザ内で行われ、ROMがインターネットに送られることはありません。最新のブラウザと約1GBの空き
-メモリが必要です。古いスマートフォンでは失敗することがあります。その場合はパソコンをお使いください。
+処理はすべてブラウザ内で行われ、ROMがインターネットに送られることはありません。最新のブラウザと約3GBの空き
+メモリが必要です（ROMは512MBです）。古いスマートフォンでは失敗することがあります。その場合はパソコンをお使いください。
+
+### 方法2の補足：省メモリモード（実験的）
+
+**省メモリモード**（[直接リンク](https://damien080505.github.io/DQ9-Extended/faible-memoire.html)、またはオンライン版インストーラーのページ下部のリンク）：
+- メモリ（RAM）の少ない端末（スマートフォン、タブレットなど）におすすめです。
+- 変換にかなり時間がかかることがあります（数分）。
+- 一時的に **約600MBの空き容量** が必要です（ダウンロード後に解放されます）。
+- **Android・iOS** での動作はまだ **実験的** です（これらの端末ではまだテストしていません）。
+- できるROMは通常モードとまったく同じで、同じ方法で確認されます。
 
 ### 方法3：xdeltaパッチ
 
-お使いの地域のパッチを、元のROMに当ててください。ツールは xdelta3、Delta Patcher、
+お使いの地域のパッチを、元のROMに当ててください（アップデート用パッチは Extended v1.0 のROMに当てます）。ツールは xdelta3、Delta Patcher、
 [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) など、お好きなものでかまいません。
 
 ```
-xdelta3 -d -s "元のROM.nds" DQ9_Extended_v1.0_JAP.xdelta DQ9_Extended_v1.0_JAP.nds
+xdelta3 -d -s "元のROM.nds" DQ9_Extended_v1.0.1_JAP.xdelta DQ9_Extended_v1.0.1_JAP.nds
 ```
 
 完成したROMのチェックサムを [CHECKSUMS.txt](CHECKSUMS.txt) と比べてください。
+
+### v1.0からのアップデート
+
+- 改造していない **Extended v1.0** のROMを、Windows版またはオンライン版のインストーラーで開いてください。
+  **Extended v1.0 のROMをアップデート** が自動で選ばれます。xdeltaの場合は
+  `DQ9_Extended_v1.0_to_v1.0.1_<地域>.xdelta` を使います。
+- 元のROMからでもかまいません。結果はまったく同じです。
+- **v1.0のセーブデータはそのまま使えます。** 新しいROMにセーブデータと同じ名前を付けてください（インストーラーの
+  手順3）。インストーラーはファイルを上書きしません。同じフォルダーに同じ名前のv1.0のROMがある場合は、別のフォルダー
+  を選び、古いROMはご自身で置き換えてください。
+- DSi・3DSでは **DSiモード（強制）** の設定のままにしてください（4章）。念のため、先にセーブデータをコピーしておいてください。
 
 ### インストール解説動画
 
@@ -85,9 +108,9 @@ xdelta3 -d -s "元のROM.nds" DQ9_Extended_v1.0_JAP.xdelta DQ9_Extended_v1.0_JAP
 
 | 地域 | 元のROM | ゲームの言語 | パッチ |
 |---|---|---|---|
-| 北米版 | Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es) | 英語・フランス語・スペイン語 | `DQ9_Extended_v1.0_USA.xdelta` |
-| 欧州版 | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) | 英語・フランス語・ドイツ語・スペイン語・イタリア語 | `DQ9_Extended_v1.0_EUR.xdelta` |
-| 日本版 | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | 日本語 | `DQ9_Extended_v1.0_JAP.xdelta` |
+| 北米版 | Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es) | 英語・フランス語・スペイン語 | `DQ9_Extended_v1.0.1_USA.xdelta` |
+| 欧州版 | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) | 英語・フランス語・ドイツ語・スペイン語・イタリア語 | `DQ9_Extended_v1.0.1_EUR.xdelta` |
+| 日本版 | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | 日本語 | `DQ9_Extended_v1.0.1_JAP.xdelta` |
 
 元のROMと完成したROMのチェックサムは [CHECKSUMS.txt](CHECKSUMS.txt) にあります。
 
@@ -142,6 +165,8 @@ Extendedで追加したテキストは、すべてゲームの6言語に翻訳�
 - レベルが上がるほど、行動回数が増え、使う技も変わります。
 
 ![宝の地図](IMAGES/cartes_legacy_fr.png) ![ボスのセリフ](IMAGES/boss_dialogue_fr.png)
+
+![初代ドルマゲスとの戦闘](IMAGES/combat_dhoulmagus_original_fr.png)
 
 （この2枚はフランス語版の画面です。）
 
@@ -209,15 +234,18 @@ Delta（iPhone・iPad）では方法が異なります。同じガイドで説�
 
 | 内容 | 環境 | 結果 |
 |---|---|---|
-| ゲーム全体（北米版・欧州版・日本版） | Windows版 DeSmuME | 作者が確認済み |
-| Windows版インストーラー（3地域） | Windows 11 | 完成版と同じROM（SHA-256一致） |
-| オンライン版インストーラー（3地域） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致） |
-| xdeltaパッチ（3地域） | Rom Patcher JS | 完成版と同じROM（SHA-256一致） |
-| 実機：欧州版ROM | DSi LL、TWiLight Menu++ v27.23.0（nds-bootstrap v2.15.0）、**DSiモード（強制）** | 約1時間のプレイ（クエスト、ボス、メニュー）で問題なし、作者が確認済み |
-| iPhoneでのプレイ：欧州版ROM | Delta | 問題なし、作者が確認済み |
+| ゲーム全体（北米版・欧州版・日本版、v1.0） | Windows版 DeSmuME | 作者が確認済み |
+| v1.0.1の修正（北米版） | Windows版 DeSmuME | 作者が確認済み |
+| v1.0.1（欧州版・日本版） | Windows版 DeSmuME | 技術的な確認（起動、v1.0のセーブデータ、メニュー、日本版で伝説ボスの地図の入手）と作者による簡単なテスト（欧州版）。通しプレイは未実施 |
+| Windows版インストーラー（3地域、元のROMと Extended v1.0 から） | Windows 11 | 完成版と同じROM（SHA-256一致）、選んだROMは変更なし |
+| オンライン版インストーラー（3地域、元のROMと Extended v1.0 から） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致） |
+| 省メモリモード（3地域、元のROMと Extended v1.0 から） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致）。ブラウザの最大プロセスは約130〜280MB（通常モードは約1GB） |
+| xdeltaパッチ（3地域、インストールとアップデート） | xdelta3、Rom Patcher JS | 完成版と同じROM（SHA-256一致） |
+| 実機：欧州版ROM（v1.0） | DSi LL、TWiLight Menu++ v27.23.0（nds-bootstrap v2.15.0）、**DSiモード（強制）** | 約1時間のプレイ（クエスト、ボス、メニュー）で問題なし、作者が確認済み |
+| iPhoneでのプレイ：欧州版ROM（v1.0） | Delta | 問題なし、作者が確認済み |
 
-**これから確認するもの：** DSiモード（強制）の TWiLight Menu++ を使った3DS、実機での北米版・日本版ROM、melonDS、DraStic、
-Androidスマートフォン、iPad、Firefox、Safari。
+**これから確認するもの：** 実機でのv1.0.1、DSiモード（強制）の TWiLight Menu++ を使った3DS、実機での北米版・日本版ROM、melonDS、DraStic、
+Androidスマートフォン、iPhone・iPad（通常モードと省メモリモード）、Firefox、Safari。
 
 **現在は非対応：** DS・DS Lite、DSモードまたは通常のDSiモードの TWiLight Menu++。
 動作報告をお待ちしています。

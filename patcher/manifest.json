@@ -1,45 +1,69 @@
 {
  "projet": "DQ9 Extended",
- "version": "1.0",
+ "version": "1.0.1",
  "regions": [
   {
    "id": "USA",
    "code": "YDQE",
-   "taille": 268435456,
+   "taille": 536870912,
    "original_sha256": "a5bbe96f69256d973c145d92e69bb8813b6f07edf28abfd9d69b9c2c75599b32",
    "original_sha1": "c7c3014c237900c8281289b8bc76a781969b6278",
-   "final_sha256": "ca3d9316a210c73106b307936206410ea288a9634c417365bb567009334baabe",
-   "final_sha1": "afb58deaa3391f568748190ddd335dd6e0a6e373",
-   "patch": "PATCHS/DQ9_Extended_v1.0_USA.xdelta",
-   "patch_sha256": "06a3205d491bb27af1d88420ba73d7f0aae72773c32e195ecc7152e9b3457999",
-   "patch_taille": 19664282,
-   "sortie": "DQ9_Extended_v1.0_USA.nds"
+   "final_sha256": "d7bf9c40b54b491cb2dc1003daaa242ed53d8948a1c2a624173bcabec0371c23",
+   "final_sha1": "7f1e24af8981c503a1b0fe04dfe7011c54948563",
+   "patch": "PATCHS/DQ9_Extended_v1.0.1_USA.xdelta",
+   "patch_sha256": "8bcc9fcc18c4f1d8ad2c685b5bcdd08657d9c4502ea03e7481bdda552b1cb19f",
+   "patch_taille": 27208889,
+   "sortie": "DQ9_Extended_v1.0.1_USA.nds",
+   "mise_a_jour": {
+    "depuis": "1.0",
+    "source_sha256": "ca3d9316a210c73106b307936206410ea288a9634c417365bb567009334baabe",
+    "source_sha1": "afb58deaa3391f568748190ddd335dd6e0a6e373",
+    "patch": "PATCHS/DQ9_Extended_v1.0_to_v1.0.1_USA.xdelta",
+    "patch_sha256": "ab1be97ed18f0dc9e3fb1f4878aeabf3ced63d0b999fc58e21d024f2fc50b80d",
+    "patch_taille": 5673237
+   }
   },
   {
    "id": "EUR",
    "code": "YDQP",
-   "taille": 268435456,
+   "taille": 536870912,
    "original_sha256": "f305494b1059b2bea0b253777f660018b4cc5e74c43ac422732de6bbe7a63b1f",
    "original_sha1": "ff761d349709f329c8ac4bd0023fdce21861e8a1",
-   "final_sha256": "17a4f7adbc4b9f751067d4dcdd3098c1c3a5dc26559be2015e515f3e7f16c706",
-   "final_sha1": "04ca7df5799f3726db55332a106db7bbcb1f5d18",
-   "patch": "PATCHS/DQ9_Extended_v1.0_EUR.xdelta",
-   "patch_sha256": "818654fbe2c936c6983a42445e63f363c71c96ed602617ab9a9a15d0c7d10ae3",
-   "patch_taille": 17746430,
-   "sortie": "DQ9_Extended_v1.0_EUR.nds"
+   "final_sha256": "e820f84cf620bbcff2949aaf073dae9993c3750ba36a2c8f97e5172939ab40ce",
+   "final_sha1": "e84a1a63f0fec2055a8cd05ab29d394d834cfb3b",
+   "patch": "PATCHS/DQ9_Extended_v1.0.1_EUR.xdelta",
+   "patch_sha256": "3808c08b076aa09c00f45cf5f21e154c0ad7363b43a818bf62adcd5978f841a3",
+   "patch_taille": 25787987,
+   "sortie": "DQ9_Extended_v1.0.1_EUR.nds",
+   "mise_a_jour": {
+    "depuis": "1.0",
+    "source_sha256": "17a4f7adbc4b9f751067d4dcdd3098c1c3a5dc26559be2015e515f3e7f16c706",
+    "source_sha1": "04ca7df5799f3726db55332a106db7bbcb1f5d18",
+    "patch": "PATCHS/DQ9_Extended_v1.0_to_v1.0.1_EUR.xdelta",
+    "patch_sha256": "e1e3050abb354fe0367b7ad1f1149ddef9b359e307b7779b023919374dee57a4",
+    "patch_taille": 5929298
+   }
   },
   {
    "id": "JAP",
    "code": "YDQJ",
-   "taille": 268435456,
+   "taille": 536870912,
    "original_sha256": "b7a7f82f9da6f5bd08b5ae436d67cbde020f15e79534e0d34853201cd24d775d",
    "original_sha1": "4b219246c06343ad56cedfb183ea3bd737776eda",
-   "final_sha256": "f151bf632f2a611a34b986124cf5d3e7a6ccc3902b10587cfe9518d1aa48d8ee",
-   "final_sha1": "3e1eced54cfbafad37ea5426a7c3b32314381942",
-   "patch": "PATCHS/DQ9_Extended_v1.0_JAP.xdelta",
-   "patch_sha256": "0c95a08ec98a15bb4b96acbfa61962197c6a610746bbc120bae9cadca6110515",
-   "patch_taille": 15406449,
-   "sortie": "DQ9_Extended_v1.0_JAP.nds"
+   "final_sha256": "aee317b27ae91e637030de804e547a495bc7c7029a710d2ab78980ec101ab93e",
+   "final_sha1": "e87f13151b3daba91819038095e144044fc83b2a",
+   "patch": "PATCHS/DQ9_Extended_v1.0.1_JAP.xdelta",
+   "patch_sha256": "43562147ff143a02ee6e212ac8c87f80248ec467c8f4c86dd3fa1e28e6f98c0d",
+   "patch_taille": 22916194,
+   "sortie": "DQ9_Extended_v1.0.1_JAP.nds",
+   "mise_a_jour": {
+    "depuis": "1.0",
+    "source_sha256": "f151bf632f2a611a34b986124cf5d3e7a6ccc3902b10587cfe9518d1aa48d8ee",
+    "source_sha1": "3e1eced54cfbafad37ea5426a7c3b32314381942",
+    "patch": "PATCHS/DQ9_Extended_v1.0_to_v1.0.1_JAP.xdelta",
+    "patch_sha256": "57c41bbca355d92b49a09c791a23e4dcf813de6a368b327d5c1f5d0262611b55",
+    "patch_taille": 9104761
+   }
   }
  ]
 }

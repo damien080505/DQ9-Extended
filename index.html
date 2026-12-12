@@ -5,9 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dragon Quest IX Extended — Patcher en ligne</title>
 <meta name="description" content="Installateur gratuit de Dragon Quest IX Extended, directement dans le navigateur. Aucun fichier n'est envoyé sur Internet.">
-<link rel="icon" sizes="128x128" href="IMAGES/icone.png">
-<link rel="icon" sizes="512x512" href="IMAGES/icone_512.png">
-<link rel="apple-touch-icon" href="IMAGES/icone_512.png">
+<link rel="icon" sizes="128x128" href="IMAGES/icone_v1.0.1.png">
+<link rel="icon" sizes="512x512" href="IMAGES/icone_512_v1.0.1.png">
+<link rel="apple-touch-icon" href="IMAGES/icone_512_v1.0.1.png">
 <link rel="stylesheet" href="patcher/style.css">
 </head>
 <body>
@@ -27,7 +27,13 @@
 
 <main class="contenu">
 	<section class="etape">
-		<h2 data-t="etape1"></h2>
+		<h2 data-t="etape0"></h2>
+		<label class="case"><input type="radio" name="mode" id="mode-installer" checked> <span data-t="mode_installer"></span></label>
+		<label class="case"><input type="radio" name="mode" id="mode-maj"> <span id="texte-mode-maj"></span></label>
+	</section>
+
+	<section class="etape">
+		<h2 id="etape1"></h2>
 		<label class="fichier"><input type="file" id="rom" accept=".nds,application/octet-stream"><span data-t="parcourir"></span><em id="nom-rom"></em></label>
 		<p id="etat-rom" class="etat"></p>
 	</section>
@@ -52,6 +58,7 @@
 	<p><a id="telecharger" class="telecharger" hidden></a></p>
 
 	<p class="note" data-t="note_memoire"></p>
+	<p class="note"><a href="faible-memoire.html">Mode faible mémoire (peu de RAM, plus lent) · Low-memory mode (little RAM, slower) · 省メモリモード（RAMが少ない端末向け） · Modus für wenig Arbeitsspeicher · Modo de poca memoria · Modalità a bassa memoria</a></p>
 </main>
 
 <footer>

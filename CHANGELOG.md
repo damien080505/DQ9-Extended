@@ -2,6 +2,21 @@
 
 # Changelog
 
+## v1.0.1 — corrections
+
+- **Cartes au trésor Legacy** : les cartes de Corvus final, de Govin final et de Léopold peuvent maintenant être
+  obtenues. Les récompenses de Corvus, Corvus final, Govin, Govin final et Dhoulmagus original sont corrigées.
+- Nom de la carte de Govin final raccourci : il dépassait de la fenêtre du menu des cartes.
+- **Aventure secrète** : la cinématique du boss ne se déclenche plus que sur l'escalier, et non sur toute la largeur
+  de la salle.
+- **Dhoulmagus original** : bruit de couteau en trop retiré de son attaque.
+- **Écrans noirs** dans le menu des cartes au trésor (DSi et 3DS en mode DSi forcé) : le jeu peut maintenant
+  utiliser une réserve de mémoire supplémentaire.
+- La ROM fait maintenant **512 Mo**. Les sauvegardes de la v1.0 restent compatibles.
+- Nouvelle image de démarrage.
+- Installateurs : mise à jour directe d'une ROM Extended v1.0 (choix « Mettre à jour »), patchs xdelta de mise à jour.
+- Installateur en ligne : nouveau **mode faible mémoire** pour les appareils avec peu de RAM (plus lent, environ 600 Mo de stockage temporaire, expérimental sur Android et iOS), en six langues.
+
 ## v1.0 — première version publique
 
 - Nouvelle vocation **Héros** (à la place de la Sommité), avec son arbre Héroïsme, ses sorts, ses aptitudes de foudre
@@ -22,6 +37,20 @@ Détail complet : [README](README.md#3-les-nouveautés-de-la-v10).
 
 ## English
 
+### v1.0.1 — fixes
+
+- **Legacy treasure maps:** the maps of Final Corvus, Final King Godwyn and Leyton can now be obtained. The rewards of
+  Corvus, Final Corvus, King Godwyn, Final King Godwyn and Original Dhoulmagus are fixed.
+- Shorter name for Final King Godwyn's map: it went past the edge of the treasure map menu window.
+- **Secret adventure:** the boss cutscene now only starts on the stairs, not across the whole width of the room.
+- **Original Dhoulmagus:** extra knife sound removed from his attack.
+- **Black screens** in the treasure map menu (DSi and 3DS in forced DSi mode): the game can now use an extra
+  memory reserve.
+- The ROM is now **512 MB**. v1.0 saves stay compatible.
+- New start-up image.
+- Installers: direct update of an Extended v1.0 ROM ("Update" choice), xdelta update patches.
+- Online installer: new **low-memory mode** for devices with little RAM (slower, about 600 MB of temporary storage, experimental on Android and iOS), in six languages.
+
 ### v1.0 — first public release
 
 - New **Hero** vocation (replacing the Luminary), with the Heroism skill line, spells, lightning abilities and the
@@ -41,6 +70,18 @@ Full details: [README](README_EN.md#3-whats-new-in-v10).
 ---
 
 ## 日本語
+
+### v1.0.1 — 修正
+
+- **伝説ボスの宝の地図：** 真エルギオス、真ガナサダイ、レオパルドの地図が手に入るようになりました。
+  エルギオス、真エルギオス、ガナサダイ、真ガナサダイ、初代ドルマゲスの報酬を修正しました。
+- **秘密の冒険：** ボスのイベントは部屋の横幅全体ではなく、階段の上でだけ始まるようになりました。
+- **初代ドルマゲス：** 攻撃の余計なナイフの音を消しました。
+- 宝の地図メニューの **黒い画面**（DSiモード（強制）のDSi・3DS）：追加のメモリーを使えるようにしました。
+- ROMは **512MB** になりました。v1.0のセーブデータはそのまま使えます。
+- 起動時の画像と、日本版の注意画面を新しくしました。
+- インストーラー：Extended v1.0 のROMを直接アップデートできるようになりました（「アップデート」）。アップデート用のxdeltaパッチも追加しました。
+- オンライン版インストーラー：RAMの少ない端末向けの **省メモリモード** を追加しました（時間がかかり、一時的に約600MBの空き容量が必要。Android・iOSでは実験的）。6言語に対応しています。
 
 ### v1.0 — 最初の公開版
 

@@ -1,10 +1,11 @@
 **Français** | [English](../EN/INSTALLATION_GUIDE.md) | [日本語](../JP/INSTALL_GUIDE_JP.md) · [Retour au README](../../README.md)
 
-# Guide d'installation de Dragon Quest IX Extended v1.0
+# Guide d'installation de Dragon Quest IX Extended v1.0.1
 
 ## Ce qu'il te faut
 
-- Ta ROM **originale et non modifiée** de Dragon Quest IX : USA, Europe ou Japon
+- Ta ROM **originale et non modifiée** de Dragon Quest IX : USA, Europe ou Japon (ou ta ROM **Extended v1.0** pour
+  une mise à jour : l'installateur coche alors « Mettre à jour » tout seul ; ta sauvegarde v1.0 reste valable)
   ([liste exacte](../../README.md#2-quelle-rom-utiliser-)).
 - Un des trois installateurs ([README, partie 1](../../README.md#1-télécharger-et-installer)).
 - Un émulateur ou une console pour jouer.
@@ -16,6 +17,13 @@ choisis le dossier, puis clique sur **Convertir**.
 
 **Sur n'importe quel ordinateur ou téléphone :** ouvre l'[installateur en ligne](https://damien080505.github.io/DQ9-Extended/),
 choisis ta ROM, puis clique sur **Convertir**. La ROM se télécharge.
+
+**Mode faible mémoire** ([lien direct](https://damien080505.github.io/DQ9-Extended/faible-memoire.html), ou lien en bas de la page de l'installateur en ligne) :
+- recommandé pour les appareils qui ont peu de mémoire (RAM), par exemple un téléphone ou une tablette ;
+- la conversion peut prendre beaucoup plus de temps (plusieurs minutes) ;
+- il faut environ **600 Mo d'espace de stockage temporaire**, libéré après le téléchargement ;
+- sur **Android et iOS**, son fonctionnement reste **expérimental** : il n'a pas encore été testé sur ces appareils ;
+- il donne exactement la même ROM que le mode standard, vérifiée de la même façon.
 
 **Avec un outil xdelta :** applique le patch de ta région sur ta ROM originale, puis compare l'empreinte du résultat
 avec [CHECKSUMS.txt](../../CHECKSUMS.txt).
@@ -88,7 +96,7 @@ quêtes et niveaux sont gardés.
 | Message ou problème | Solution |
 |---|---|
 | « ROM différente » ou « ne correspond pas » | Ta ROM est modifiée, déjà patchée ou différente. Utilise la ROM originale de la liste. |
-| « Cette ROM est déjà Extended » | Tu as choisi une ROM déjà convertie. Choisis la ROM originale. |
+| « Cette ROM est déjà Extended v1.0.1 » | Ta ROM est déjà à jour : il n'y a rien à faire. |
 | « Le fichier existe déjà » | L'installateur ne remplace jamais un fichier. Choisis un autre nom ou supprime l'ancien fichier toi-même. |
 | « Pas assez de mémoire » | Ferme d'autres programmes ou onglets, puis réessaie. Sur téléphone, utilise un ordinateur. |
 | Windows bloque le programme | **Informations complémentaires**, puis **Exécuter quand même**. Ou utilise l'installateur en ligne. |

@@ -1,10 +1,11 @@
 [Français](../FR/GUIDE_INSTALLATION.md) | **English** | [日本語](../JP/INSTALL_GUIDE_JP.md) · [Back to the README](../../README_EN.md)
 
-# Dragon Quest IX Extended v1.0 installation guide
+# Dragon Quest IX Extended v1.0.1 installation guide
 
 ## What you need
 
-- Your **original, unmodified** Dragon Quest IX ROM: USA, Europe or Japan
+- Your **original, unmodified** Dragon Quest IX ROM: USA, Europe or Japan (or your **Extended v1.0** ROM to update
+  it: the installer selects "Update" automatically; your v1.0 save stays valid)
   ([exact list](../../README_EN.md#2-which-rom-do-i-need)).
 - One of the three installers ([README, part 1](../../README_EN.md#1-download-and-install)).
 - An emulator or a console to play.
@@ -16,6 +17,13 @@ folder, then click **Convert**.
 
 **On any computer:** open the [online installer](https://damien080505.github.io/DQ9-Extended/), choose your ROM, then
 click **Convert**. The ROM downloads.
+
+**Low-memory mode** ([direct link](https://damien080505.github.io/DQ9-Extended/faible-memoire.html), or the link at the bottom of the online installer page):
+- recommended for devices with little memory (RAM), such as a phone or a tablet;
+- the conversion can take much longer (several minutes);
+- you need about **600 MB of temporary storage space**, freed after the download;
+- on **Android and iOS**, it is still **experimental**: it has not been tested on these devices yet;
+- it gives exactly the same ROM as the standard mode, checked the same way.
 
 **With an xdelta tool:** apply your region's patch to your original ROM, then compare the result's checksum with
 [CHECKSUMS.txt](../../CHECKSUMS.txt).
@@ -87,7 +95,7 @@ are kept.
 | Message or problem | Solution |
 |---|---|
 | "not the expected original ROM" | Your ROM is modified, already patched or different. Use the original ROM from the list. |
-| "already Dragon Quest IX Extended" | You chose an already converted ROM. Choose the original ROM. |
+| "already Dragon Quest IX Extended v1.0.1" | Your ROM is already up to date: there is nothing to do. |
 | "already exists" | The installer never replaces a file. Choose another name or delete the old file yourself. |
 | "Not enough memory" | Close other programs or tabs, then try again. On a phone, use a computer. |
 | Windows blocks the program | **More info**, then **Run anyway**. Or use the online installer. |

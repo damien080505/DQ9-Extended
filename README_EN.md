@@ -1,10 +1,10 @@
 [Français](README.md) | **English** | [日本語](README_JP.md)
 
-# Dragon Quest IX Extended — v1.0
+# Dragon Quest IX Extended — v1.0.1
 
 [![Official Dragon Quest IX Extended Discord](https://img.shields.io/badge/Discord-Join%20the%20official%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/S7nBwAnvgp)
 
-![Dragon Quest IX Extended](IMAGES/banniere.jpg?v=2)
+![Dragon Quest IX Extended](IMAGES/banniere_v1.0.1.jpg)
 
 **Dragon Quest IX Extended** is a free mod of *Dragon Quest IX: Sentinels of the Starry Skies* (Nintendo DS).
 It adds post-game content: a new vocation, new equipment, six Legacy bosses, new quests and a secret adventure.
@@ -14,6 +14,8 @@ It works with the **USA**, **Europe** and **Japan** ROMs, in all **six languages
 
 > Free, unofficial community project, not affiliated with Square Enix, Level-5 or Nintendo.
 > No game files are provided: you need your own copy of the game.
+
+> **In v1.0.1:** fixes for the Legacy bosses' maps and rewards, a cutscene of the secret adventure, an extra sound in the original Dhoulmagus's attack, and black screens in the treasure map menu. The ROM is now 512 MB. Your v1.0 saves stay compatible. Already on v1.0? See [Updating from v1.0](#updating-from-v10). Details: [CHANGELOG](CHANGELOG.md#english).
 
 ## Contents
 
@@ -31,25 +33,27 @@ It works with the **USA**, **Europe** and **Japan** ROMs, in all **six languages
 
 ## 1. Download and install
 
-Pick one of three methods. All three give exactly the same ROM.
+Pick one of three methods. All three give exactly the same ROM, from your original ROM or from your Extended v1.0
+ROM.
 
 | Method | Best for | Link |
 |---|---|---|
 | **1. Windows installer** | The easiest way on PC | [DQ9 Extended Patcher.exe](INSTALLATEUR/DQ9%20Extended%20Patcher.exe) |
-| **2. Online installer** | Any computer, nothing to install | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) |
-| **3. xdelta patches** | Experienced players | [USA](PATCHS/DQ9_Extended_v1.0_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_JAP.xdelta) |
+| **2. Online installer** | Any computer, nothing to install | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/)<br>Little RAM (experimental): [low-memory mode](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) |
+| **3. xdelta patches** | Experienced players | Original ROM: [USA](PATCHS/DQ9_Extended_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_JAP.xdelta)<br>Update a v1.0 ROM: [USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_JAP.xdelta) |
 
 All files are also on the [Releases](https://github.com/damien080505/DQ9-Extended/releases) page.
 
 ### Method 1: Windows installer
 
 1. Download `DQ9 Extended Patcher.exe` (no installation needed: it runs directly).
-2. Click **Browse** and choose your original ROM. The region is detected automatically.
+2. Click **Browse** and choose your original ROM, or your Extended v1.0 ROM to update it. The region and the
+   **New install** or **Update** choice are detected automatically.
 3. *(Optional)* Type the name of your save. Example: your save is called `Damso.sav`? Type `Damso`.
    The ROM will be named `Damso.nds`, and your emulator will find your game.
 4. Choose the folder for the new ROM, then click **Convert**.
 
-The installer checks the ROM before and after. It never modifies your original ROM or your saves, and it never
+The installer checks the ROM before and after. It never modifies the ROM you choose or your saves, and it never
 replaces an existing file. Nothing is sent online. Languages: French, English, Japanese.
 
 If Windows shows "Windows protected your PC", click **More info**, then **Run anyway**. This message appears for all
@@ -58,22 +62,43 @@ small unsigned programs.
 ### Method 2: online installer
 
 1. Open [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/).
-2. Choose your original ROM, type your save name if you want, then click **Convert**.
+2. Choose your original ROM (or your Extended v1.0 ROM), type your save name if you want, then click **Convert**.
 3. The ROM downloads automatically. A button lets you download it again.
 
-Everything happens in your browser: your ROM is never sent online. You need a recent browser and about 1 GB of free
-memory. On an old phone the conversion may fail: use a computer instead.
+Everything happens in your browser: your ROM is never sent online. You need a recent browser and about 3 GB of free
+memory (the ROM is 512 MB). On an old phone the conversion may fail: use a computer instead.
+
+### Method 2b: low-memory mode (experimental)
+
+**Low-memory mode** ([direct link](https://damien080505.github.io/DQ9-Extended/faible-memoire.html), or the link at the bottom of the online installer page):
+- recommended for devices with little memory (RAM), such as a phone or a tablet;
+- the conversion can take much longer (several minutes);
+- you need about **600 MB of temporary storage space**, freed after the download;
+- on **Android and iOS**, it is still **experimental**: it has not been tested on these devices yet;
+- it gives exactly the same ROM as the standard mode, checked the same way.
 
 ### Method 3: xdelta patches
 
-Apply your region's patch to your original ROM with the tool of your choice: xdelta3, Delta Patcher,
+Apply your region's patch to your original ROM (or the update patch to your Extended v1.0 ROM) with the tool of
+your choice: xdelta3, Delta Patcher,
 [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)…
 
 ```
-xdelta3 -d -s "original ROM.nds" DQ9_Extended_v1.0_USA.xdelta DQ9_Extended_v1.0_USA.nds
+xdelta3 -d -s "original ROM.nds" DQ9_Extended_v1.0.1_USA.xdelta DQ9_Extended_v1.0.1_USA.nds
 ```
 
 Then check the result's checksum against [CHECKSUMS.txt](CHECKSUMS.txt).
+
+### Updating from v1.0
+
+- Take your **Extended v1.0** ROM as it is (unmodified) and open it in the Windows or online installer: the
+  **Update an Extended v1.0 ROM** choice is selected automatically. With xdelta, use the
+  `DQ9_Extended_v1.0_to_v1.0.1_<region>.xdelta` patch.
+- An original ROM works too: the result is exactly the same.
+- **Your v1.0 save works as it is.** Give the new ROM the same name as your save (installer step 3), or rename it.
+  The installer never replaces a file: if your v1.0 ROM already has that name in the same folder, choose another
+  folder, then replace the old ROM yourself.
+- On DSi or 3DS, keep the **forced DSi mode** setting (section 4). Back up your save first, just in case.
 
 ### Installation videos
 
@@ -85,9 +110,9 @@ You need an **original, unmodified** Dragon Quest IX ROM. The installers check i
 
 | Region | Original ROM | Game languages | Patch |
 |---|---|---|---|
-| USA | Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es) | English, French, Spanish | `DQ9_Extended_v1.0_USA.xdelta` |
-| Europe | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) | English, French, German, Spanish, Italian | `DQ9_Extended_v1.0_EUR.xdelta` |
-| Japan | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | Japanese | `DQ9_Extended_v1.0_JAP.xdelta` |
+| USA | Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es) | English, French, Spanish | `DQ9_Extended_v1.0.1_USA.xdelta` |
+| Europe | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) | English, French, German, Spanish, Italian | `DQ9_Extended_v1.0.1_EUR.xdelta` |
+| Japan | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | Japanese | `DQ9_Extended_v1.0.1_JAP.xdelta` |
 
 Checksums of the original and final ROMs are in [CHECKSUMS.txt](CHECKSUMS.txt).
 
@@ -144,6 +169,8 @@ All text added by Extended is translated into the game's six languages.
 - The higher the level, the more often the boss acts and the more its attacks change.
 
 ![Legacy maps](IMAGES/cartes_legacy_fr.png) ![Boss dialogue](IMAGES/boss_dialogue_fr.png)
+
+![Battle against Original Dhoulmagus](IMAGES/combat_dhoulmagus_original_fr.png)
 
 ### New quests
 
@@ -211,15 +238,18 @@ On Delta (iPhone, iPad), the method is different: it is explained in the same gu
 
 | What | Setup | Result |
 |---|---|---|
-| Full game, USA, EUR and JAP ROMs | DeSmuME on Windows | tested by the author |
-| Windows installer, 3 regions | Windows 11 | ROMs identical to the final releases (SHA-256) |
-| Online installer, 3 regions | Microsoft Edge on Windows 11 | ROMs identical to the final releases (SHA-256) |
-| xdelta patches, 3 regions | Rom Patcher JS | ROMs identical to the final releases (SHA-256) |
-| Console: EUR ROM | DSi XL, TWiLight Menu++ v27.23.0 (nds-bootstrap v2.15.0), **forced DSi mode** | about 1 hour of play (quests, bosses, menus) with no problem, tested by the author |
-| Game on iPhone: EUR ROM | Delta | works with no problem, tested by the author |
+| Full game, USA, EUR and JAP ROMs (v1.0) | DeSmuME on Windows | tested by the author |
+| v1.0.1 fixes, USA ROM | DeSmuME on Windows | tested by the author |
+| v1.0.1, EUR and JAP ROMs | DeSmuME on Windows | technical checks (start-up, v1.0 saves, menus, getting a Legacy map in JAP) and a few tests by the author (EUR); no full playthrough |
+| Windows installer, 3 regions, from the original ROM and from Extended v1.0 | Windows 11 | ROMs identical to the final releases (SHA-256), chosen ROM not modified |
+| Online installer, 3 regions, from the original ROM and from Extended v1.0 | Microsoft Edge on Windows 11 | ROMs identical to the final releases (SHA-256) |
+| Low-memory mode, 3 regions, from the original ROM and from Extended v1.0 | Microsoft Edge on Windows 11 | ROMs identical to the final releases (SHA-256); largest browser process about 130 to 280 MB (vs about 1 GB in standard mode) |
+| xdelta patches, 3 regions (install and update) | xdelta3, Rom Patcher JS | ROMs identical to the final releases (SHA-256) |
+| Console: EUR ROM (v1.0) | DSi XL, TWiLight Menu++ v27.23.0 (nds-bootstrap v2.15.0), **forced DSi mode** | about 1 hour of play (quests, bosses, menus) with no problem, tested by the author |
+| Game on iPhone: EUR ROM (v1.0) | Delta | works with no problem, tested by the author |
 
-**Still to confirm:** 3DS with TWiLight Menu++ in forced DSi mode, USA and JAP ROMs on console, melonDS, DraStic,
-Android phones, iPad, Firefox and Safari.
+**Still to confirm:** v1.0.1 on console, 3DS with TWiLight Menu++ in forced DSi mode, USA and JAP ROMs on console, melonDS, DraStic,
+Android phones, iPhone and iPad (standard and low-memory modes), Firefox and Safari.
 
 **Not compatible for now:** DS and DS Lite, and TWiLight Menu++ in DS mode or normal DSi mode.
 Your feedback is welcome.

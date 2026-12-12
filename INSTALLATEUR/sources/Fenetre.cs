@@ -25,24 +25,28 @@ namespace DQ9ExtendedPatcher
         readonly Manifeste manifeste;
         RegionRom regionRom;          // région reconnue, null sinon
         bool romOriginale;         // empreinte = ROM originale attendue
+        bool romAncienne;          // empreinte = ROM Extended de la version précédente (mise à jour)
+        readonly string majDepuis; // version précédente acceptée, ou null
         string cheminRom;
         bool occupe;
 
-        Label sousTitre, etape1, etape2, etape3, etape4, etatRom, patchAuto, aide3, fichierCree, etat, pied;
+        Label sousTitre, etape0, etape1, etape2, etape3, etape4, etatRom, patchAuto, aide3, fichierCree, etat, pied;
         TextBox champRom, champPatch, champNom, champDossier;
         Button btnRom, btnPatch, btnDossier, btnConvertir;
         CheckBox caseManuel;
+        RadioButton modeInstaller, modeMaj;
         ProgressBar barre;
         readonly List<Button> boutonsLangue = new List<Button>();
 
         public Fenetre()
         {
             manifeste = Manifeste.Charger();
+            majDepuis = manifeste.MajDepuis();
             string ui = CultureInfo.CurrentUICulture.TwoLetterISOLanguageName;
             Textes.Langue = ui == "ja" ? "ja" : ui == "fr" ? "fr" : "en";
 
             Text = "DQ9 Extended Patcher";
-            ClientSize = new Size(720, 680);
+            ClientSize = new Size(720, 716);
             FormBorderStyle = FormBorderStyle.FixedSingle;
             MaximizeBox = false;
             StartPosition = FormStartPosition.CenterScreen;
@@ -74,7 +78,12 @@ namespace DQ9ExtendedPatcher
                 boutonsLangue.Add(b);
             }
 
-            int y = 108;
+            int y = 104;
+            etape0 = Titre(y); y += 24;
+            modeInstaller = new RadioButton { Bounds = new Rectangle(24, y, 320, 24), Checked = true };
+            modeMaj = new RadioButton { Bounds = new Rectangle(350, y, 340, 24), Enabled = majDepuis != null };
+            modeInstaller.CheckedChanged += delegate { Traduire(); };
+            Controls.Add(modeInstaller); Controls.Add(modeMaj); y += 34;
             etape1 = Titre(y); y += 26;
             champRom = Champ(y, 560, true); btnRom = Bouton(y, ChoisirRom); y += 30;
             etatRom = new Label { Bounds = new Rectangle(24, y, 670, 34) }; Controls.Add(etatRom); y += 40;
@@ -113,7 +122,7 @@ namespace DQ9ExtendedPatcher
 
             pied = new Label
             {
-                Bounds = new Rectangle(0, 640, 720, 40), BackColor = Nuit, ForeColor = Color.FromArgb(200, 210, 225),
+                Bounds = new Rectangle(0, 676, 720, 40), BackColor = Nuit, ForeColor = Color.FromArgb(200, 210, 225),
                 TextAlign = ContentAlignment.MiddleCenter, Padding = new Padding(16, 0, 16, 0)
             };
             Controls.Add(pied);
@@ -151,7 +160,11 @@ namespace DQ9ExtendedPatcher
             Font = new Font(Textes.Langue == "ja" ? "Meiryo UI" : "Segoe UI", 9.5f);
             fichierCree.Font = new Font(Font, FontStyle.Bold);
             sousTitre.Text = Textes.Get("sous_titre", manifeste.Version);
-            etape1.Text = Textes.Get("etape1"); etape2.Text = Textes.Get("etape2");
+            etape0.Text = Textes.Get("etape0");
+            modeInstaller.Text = Textes.Get("mode_installer");
+            modeMaj.Text = Textes.Get("mode_maj", majDepuis ?? "");
+            etape1.Text = modeMaj.Checked ? Textes.Get("etape1_maj", majDepuis) : Textes.Get("etape1");
+            etape2.Text = Textes.Get("etape2");
             etape3.Text = Textes.Get("etape3"); etape4.Text = Textes.Get("etape4");
             btnRom.Text = btnPatch.Text = btnDossier.Text = Textes.Get("parcourir");
             caseManuel.Text = Textes.Get("patch_manuel");
@@ -177,8 +190,13 @@ namespace DQ9ExtendedPatcher
                 patchAuto.Text = Textes.Get("patch_attente");
                 return;
             }
-            patchAuto.Text = Textes.Get("patch_auto", Path.GetFileName(regionRom.Patch));
-            if (romOriginale)
+            patchAuto.Text = Textes.Get("patch_auto", Path.GetFileName(modeMaj.Checked && regionRom.MajPatch != null ? regionRom.MajPatch : regionRom.Patch));
+            if (romAncienne)
+            {
+                etatRom.ForeColor = Vert;
+                etatRom.Text = Textes.Get("rom_maj_ok", Textes.Get("nom_" + regionRom.Id), regionRom.MajDepuis, manifeste.Version) + "  —  " + Textes.Get("region_" + regionRom.Id);
+            }
+            else if (romOriginale)
             {
                 etatRom.ForeColor = Vert;
                 etatRom.Text = Textes.Get("rom_ok", Textes.Get("nom_" + regionRom.Id)) + "  —  " + Textes.Get("region_" + regionRom.Id);
@@ -227,7 +245,7 @@ namespace DQ9ExtendedPatcher
             }
             champRom.Text = cheminRom;
             if (champDossier.Text.Length == 0) champDossier.Text = Path.GetDirectoryName(cheminRom);
-            regionRom = null; romOriginale = estDejaExtended = false;
+            regionRom = null; romOriginale = estDejaExtended = romAncienne = false;
             etatRom.ForeColor = Encre; etatRom.Text = Textes.Get("verif_rom");
             Occuper(true);
             string chemin = cheminRom;
@@ -241,7 +259,10 @@ namespace DQ9ExtendedPatcher
                 Occuper(false);
                 if (e.Error == null)
                 {
-                    regionRom = Conversion.Reconnaitre(manifeste, (string[])e.Result, out romOriginale, out estDejaExtended);
+                    regionRom = Conversion.Reconnaitre(manifeste, (string[])e.Result, out romOriginale, out estDejaExtended, out romAncienne);
+                    // Le bon choix est coché automatiquement selon la ROM reconnue.
+                    if (romAncienne) modeMaj.Checked = true;
+                    else if (romOriginale) modeInstaller.Checked = true;
                 }
                 MajRom();
                 MajFichier();
@@ -289,7 +310,10 @@ namespace DQ9ExtendedPatcher
             if (cheminRom == null) { Erreur(Textes.Get("err_rom")); return; }
             bool manuel = caseManuel.Checked;
             if (manuel && champPatch.Text.Length == 0) { Erreur(Textes.Get("err_patch")); return; }
-            if (!manuel && (regionRom == null || !romOriginale)) { Erreur(Textes.Get("err_rom_ko")); return; }
+            bool maj = modeMaj.Checked;
+            if (!manuel && maj && !romAncienne) { Erreur(Textes.Get("err_mode_maj", majDepuis)); return; }
+            if (!manuel && !maj && romAncienne) { Erreur(Textes.Get("err_mode_install", regionRom.MajDepuis)); return; }
+            if (!manuel && (regionRom == null || !(maj ? romAncienne : romOriginale))) { Erreur(Textes.Get("err_rom_ko")); return; }
             if (NomSortie() == null) { Erreur(Textes.Get("err_nom")); return; }
             if (!Directory.Exists(champDossier.Text)) { Erreur(Textes.Get("err_dossier")); return; }
             string sortie = CheminSortie();
@@ -307,7 +331,7 @@ namespace DQ9ExtendedPatcher
             };
             w.DoWork += delegate(object s, DoWorkEventArgs e)
             {
-                object r = Conversion.Executer(manifeste, rom, region, manuel ? patchManuel : null, sortie,
+                object r = Conversion.Executer(manifeste, rom, region, manuel ? patchManuel : null, sortie, !manuel && maj,
                     delegate(int pc, string msg) { w.ReportProgress(pc, msg); });
                 e.Result = r is bool ? (object)new object[] { r } : r;
             };

@@ -12,7 +12,7 @@ body:
     id: version
     attributes:
       label: "Version d'Extended / Extended version / バージョン"
-      options: ["v1.0", "Autre / Other / その他"]
+      options: ["v1.0.1", "v1.0", "Autre / Other / その他"]
     validations:
       required: true
   - type: dropdown

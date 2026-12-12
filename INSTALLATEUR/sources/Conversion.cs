@@ -26,18 +26,21 @@ namespace DQ9ExtendedPatcher
         }
 
         /// <summary>Région reconnue (par l'en-tête ou l'empreinte), ou null.</summary>
-        public static RegionRom Reconnaitre(Manifeste m, string[] analyse, out bool originale, out bool dejaExtended)
+        /// ancienne : ROM Extended de la version précédente, qui peut recevoir le patch de mise à jour.
+        public static RegionRom Reconnaitre(Manifeste m, string[] analyse, out bool originale, out bool dejaExtended, out bool ancienne)
         {
-            originale = dejaExtended = false;
+            originale = dejaExtended = ancienne = false;
             RegionRom trouvee = null;
             foreach (RegionRom reg in m.Regions)
             {
-                if (reg.Code == analyse[0] || reg.OriginalSha256 == analyse[1] || reg.FinalSha256 == analyse[1])
+                if (reg.Code == analyse[0] || reg.OriginalSha256 == analyse[1] || reg.FinalSha256 == analyse[1]
+                    || (reg.MajSourceSha256 != null && reg.MajSourceSha256 == analyse[1]))
                 {
                     trouvee = reg;
                     originale = reg.OriginalSha256 == analyse[1];
                     dejaExtended = reg.FinalSha256 == analyse[1];
-                    if (originale || dejaExtended) break;
+                    ancienne = reg.MajSourceSha256 != null && reg.MajSourceSha256 == analyse[1];
+                    if (originale || dejaExtended || ancienne) break;
                 }
             }
             return trouvee;
@@ -57,23 +60,28 @@ namespace DQ9ExtendedPatcher
 
         /// <summary>
         /// Applique le patch et écrit la ROM. Renvoie un message d'erreur (string), ou true/false : ROM officielle vérifiée ou non.
-        /// La ROM originale est seulement lue. Le fichier de sortie n'est jamais remplacé (FileMode.CreateNew).
+        /// La ROM fournie est seulement lue. Le fichier de sortie n'est jamais remplacé (FileMode.CreateNew).
+        /// miseAJour : utiliser le patch de mise à jour (ROM Extended de la version précédente).
         /// </summary>
-        public static object Executer(Manifeste m, string rom, RegionRom region, string patchManuel, string sortie, Action<int, string> progres)
+        public static object Executer(Manifeste m, string rom, RegionRom region, string patchManuel, string sortie, bool miseAJour, Action<int, string> progres)
         {
             bool manuel = !string.IsNullOrEmpty(patchManuel);
             if (File.Exists(sortie)) return Textes.Get("err_existe", sortie);
             progres(0, Textes.Get("lecture"));
             byte[] source = File.ReadAllBytes(rom);
-            byte[] patch = manuel ? File.ReadAllBytes(patchManuel) : m.LirePatch(region);
+            byte[] patch = manuel ? File.ReadAllBytes(patchManuel) : m.LirePatch(region, miseAJour);
             if (manuel)
             {
-                // Un patch officiel choisi à la main ne s'applique qu'à la ROM originale de sa région.
+                // Un patch officiel choisi à la main ne s'applique qu'à la ROM prévue (originale ou Extended précédente).
                 string hp, hr;
                 using (SHA256 sha = SHA256.Create()) { hp = Hex(sha.ComputeHash(patch)); hr = Hex(sha.ComputeHash(source)); }
                 foreach (RegionRom reg in m.Regions)
+                {
                     if (reg.PatchSha256 == hp && reg.OriginalSha256 != hr)
                         return Textes.Get("err_mauvais_patch", Textes.Get("region_" + reg.Id));
+                    if (reg.MajPatchSha256 != null && reg.MajPatchSha256 == hp && reg.MajSourceSha256 != hr)
+                        return Textes.Get("err_mauvais_patch_maj", Textes.Get("region_" + reg.Id), reg.MajDepuis);
+                }
             }
             byte[] resultat;
             try
@@ -119,16 +127,18 @@ namespace DQ9ExtendedPatcher
                     if (args[i] == "--patch" && i + 1 < args.Length) patch = args[++i];
                     else nom = args[i];
                 }
-                bool originale, deja;
-                RegionRom region = Reconnaitre(m, Analyser(rom), out originale, out deja);
-                log.AppendLine("region=" + (region == null ? "aucune" : region.Id) + " originale=" + originale + " deja_extended=" + deja);
+                bool originale, deja, ancienne;
+                string avant = Analyser(rom)[1];
+                RegionRom region = Reconnaitre(m, new[] { Analyser(rom)[0], avant }, out originale, out deja, out ancienne);
+                log.AppendLine("region=" + (region == null ? "aucune" : region.Id) + " originale=" + originale + " deja_extended=" + deja + " ancienne=" + ancienne);
                 string fichier = NomSortie(nom, region != null ? region.Sortie : "DQ9_Extended.nds");
                 if (fichier == null) log.AppendLine("erreur=" + Textes.Get("err_nom"));
-                else if (patch == null && (region == null || !originale)) log.AppendLine("erreur=" + Textes.Get("err_rom_ko"));
+                else if (patch == null && (region == null || !(originale || ancienne))) log.AppendLine("erreur=" + Textes.Get("err_rom_ko"));
                 else
                 {
                     string sortie = Path.Combine(dossier, fichier);
-                    object r = Executer(m, rom, region, patch, sortie, delegate(int pc, string msg) { });
+                    object r = Executer(m, rom, region, patch, sortie, patch == null && ancienne, delegate(int pc, string msg) { });
+                    log.AppendLine("rom_fournie_intacte=" + (File.Exists(rom) && Analyser(rom)[1] == avant));
                     if (r is string) log.AppendLine("erreur=" + r);
                     else { log.AppendLine("ecrit=" + sortie + " officiel=" + r + " sha256=" + Analyser(sortie)[1]); code = 0; }
                 }
