@@ -1,10 +1,10 @@
 [Français](README.md) | [English](README_EN.md) | **日本語**
 
-# Dragon Quest IX Extended — v1.0.1
+# Dragon Quest IX Extended — v1.0.2
 
 [![Dragon Quest IX Extended 公式Discord](https://img.shields.io/badge/Discord-%E5%85%AC%E5%BC%8F%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AB%E5%8F%82%E5%8A%A0-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/S7nBwAnvgp)
 
-![Dragon Quest IX Extended](IMAGES/banniere_v1.0.1.jpg)
+![Dragon Quest IX Extended](IMAGES/banniere_v1.0.2.jpg)
 
 **Dragon Quest IX Extended** は、ニンテンドーDS『ドラゴンクエストIX 星空の守り人』の無料改造（MOD）です。
 クリア後のやりこみ要素を追加します：新しい職業、新しい装備、6体の伝説ボス、新しいクエスト、そして秘密の冒険。
@@ -15,7 +15,7 @@
 > 無料・非公式のファンプロジェクトです。スクウェア・エニックス、レベルファイブ、任天堂とは関係ありません。
 > ゲームのファイルは配布していません。ご自身でお持ちのゲームのデータをお使いください。
 
-> **v1.0.1の内容：** 伝説ボスの宝の地図と報酬、秘密の冒険のイベント、初代ドルマゲスの攻撃の余計な音、宝の地図メニューの黒い画面を修正しました。ROMは512MBになりました。v1.0のセーブデータはそのまま使えます。v1.0をお持ちの方は [v1.0からのアップデート](#v10からのアップデート) をご覧ください。**2026年12月13日の改訂：** melonDS、Delta、DSモードで起動時に白い画面のまま進まない問題を修正しました。それより前にv1.0.1を作った方は [v1.0.1のROMのアップデート](#v101のromのアップデート) をご覧ください。くわしくは [CHANGELOG](CHANGELOG.md#日本語)。
+> **v1.0.2の内容：** melonDS、Delta、DSモードで起動時に **白い画面** のまま進まない問題を修正しました。**v1.0.1からの内容：** 伝説ボスの宝の地図と報酬、秘密の冒険のイベント、初代ドルマゲスの攻撃の余計な音、宝の地図メニューの黒い画面を修正しました。ROMは512MBになりました。v1.0のセーブデータはそのまま使えます。v1.0をお持ちの方は [v1.0からのアップデート](#v10からのアップデート) をご覧ください。v1.0.1をお持ちの方は [v1.0.1のROMのアップデート](#v101のromのアップデート) をご覧ください。くわしくは [CHANGELOG](CHANGELOG.md#日本語)。
 
 ## 目次
 
@@ -40,7 +40,7 @@
 | **1. Windows版インストーラー** | PCでいちばん簡単 | [DQ9 Extended Patcher.exe](INSTALLATEUR/DQ9%20Extended%20Patcher.exe) |
 | **2. オンライン版インストーラー** | インストール不要、パソコンで使える | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) |
 | **3. オンライン版インストーラー（省メモリ）** | スマートフォン、タブレット、RAMの少ない端末（時間がかかります） | [省メモリモード](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) |
-| **4. xdeltaパッチ** | 慣れている方向け | 元のROM用：[USA](PATCHS/DQ9_Extended_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_JAP.xdelta)<br>v1.0のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_JAP.xdelta)<br>作成済みのv1.0.1のROMのアップデート用： [USA](PATCHS/DQ9_Extended_v1.0.1_correctif_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_correctif_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_correctif_JAP.xdelta) |
+| **4. xdeltaパッチ** | 慣れている方向け | 元のROM用：[USA](PATCHS/DQ9_Extended_v1.0.2_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.2_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.2_JAP.xdelta)<br>v1.0のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.2_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.2_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.2_JAP.xdelta)<br>v1.0.1のROMのアップデート用： [USA](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.2_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.2_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.2_JAP.xdelta) |
 
 すべてのファイルは [Releases](https://github.com/damien080505/DQ9-Extended/releases) ページにもあります。
 
@@ -82,7 +82,7 @@
 [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) など、お好きなものでかまいません。
 
 ```
-xdelta3 -d -s "元のROM.nds" DQ9_Extended_v1.0.1_JAP.xdelta DQ9_Extended_v1.0.1_JAP.nds
+xdelta3 -d -s "元のROM.nds" DQ9_Extended_v1.0.2_JAP.xdelta DQ9_Extended_v1.0.2_JAP.nds
 ```
 
 完成したROMのチェックサムを [CHECKSUMS.txt](CHECKSUMS.txt) と比べてください。
@@ -90,8 +90,8 @@ xdelta3 -d -s "元のROM.nds" DQ9_Extended_v1.0.1_JAP.xdelta DQ9_Extended_v1.0.1
 ### v1.0からのアップデート
 
 - 改造していない **Extended v1.0** のROMを、Windows版またはオンライン版のインストーラーで開いてください。
-  **Extended v1.0 のROMをアップデート** が自動で選ばれます。xdeltaの場合は
-  `DQ9_Extended_v1.0_to_v1.0.1_<地域>.xdelta` を使います。
+  **Extended v1.0 / v1.0.1 のROMをアップデート** が自動で選ばれます。xdeltaの場合は
+  `DQ9_Extended_v1.0_to_v1.0.2_<地域>.xdelta` を使います。
 - 元のROMからでもかまいません。結果はまったく同じです。
 - **v1.0のセーブデータはそのまま使えます。** 新しいROMにセーブデータと同じ名前を付けてください（インストーラーの
   手順3）。インストーラーはファイルを上書きしません。同じフォルダーに同じ名前のv1.0のROMがある場合は、別のフォルダー
@@ -100,11 +100,10 @@ xdelta3 -d -s "元のROM.nds" DQ9_Extended_v1.0.1_JAP.xdelta DQ9_Extended_v1.0.1
 
 ### v1.0.1のROMのアップデート
 
-v1.0.1は2026年12月13日に改訂しました。最初の版は、melonDS、Delta、DSモードで起動時に **白い画面** のまま進みませんでした。
+v1.0.1は、melonDS、Delta、DSモードで起動時に **白い画面** のまま進みませんでした。v1.0.2でこの問題を修正しました。
 ゲームの内容は変わりません。
 - 改造していない **Extended v1.0.1** のROMを、Windows版またはオンライン版のインストーラーで開いてください。アップデートが
-  自動で選ばれます。xdeltaの場合は `DQ9_Extended_v1.0.1_correctif_<地域>.xdelta` を使います。
-- 「すでに v1.0.1 です」と表示された場合は、修正済みのROMです。何もする必要はありません。
+  自動で選ばれます。xdeltaの場合は `DQ9_Extended_v1.0.1_to_v1.0.2_<地域>.xdelta` を使います。
 - **セーブデータはそのまま使えます**（v1.0でもv1.0.1でも）。ROMの名前については上と同じです。
 
 ### インストール解説動画
@@ -117,9 +116,9 @@ v1.0.1は2026年12月13日に改訂しました。最初の版は、melonDS、De
 
 | 地域 | 元のROM | ゲームの言語 | パッチ |
 |---|---|---|---|
-| 北米版 | Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es) | 英語・フランス語・スペイン語 | `DQ9_Extended_v1.0.1_USA.xdelta` |
-| 欧州版 | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) | 英語・フランス語・ドイツ語・スペイン語・イタリア語 | `DQ9_Extended_v1.0.1_EUR.xdelta` |
-| 日本版 | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | 日本語 | `DQ9_Extended_v1.0.1_JAP.xdelta` |
+| 北米版 | Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es) | 英語・フランス語・スペイン語 | `DQ9_Extended_v1.0.2_USA.xdelta` |
+| 欧州版 | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) | 英語・フランス語・ドイツ語・スペイン語・イタリア語 | `DQ9_Extended_v1.0.2_EUR.xdelta` |
+| 日本版 | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | 日本語 | `DQ9_Extended_v1.0.2_JAP.xdelta` |
 
 元のROMと完成したROMのチェックサムは [CHECKSUMS.txt](CHECKSUMS.txt) にあります。
 
@@ -245,17 +244,17 @@ Delta（iPhone・iPad）では方法が異なります。同じガイドで説�
 |---|---|---|
 | ゲーム全体（北米版・欧州版・日本版、v1.0） | Windows版 DeSmuME | 作者が確認済み |
 | v1.0.1の修正（北米版） | Windows版 DeSmuME | 作者が確認済み |
-| 最初のv1.0.1（改訂前） | Windows版 melonDS、iPhoneの Delta | 起動時に **白い画面**（プレイヤーからの報告、melonDSで再現）。DeSmuME と Manic EMU（DeSmuMEエンジン）では動作 |
-| 改訂後のv1.0.1（北米版・欧州版・日本版） | Windows版 melonDS 1.1（DSモード） | タイトル画面まで起動（技術的な確認）。プレイはまだ |
+| v1.0.1 | Windows版 melonDS、iPhoneの Delta | 起動時に **白い画面**（プレイヤーからの報告、melonDSで再現）。DeSmuME と Manic EMU（DeSmuMEエンジン）では動作 |
+| v1.0.2（北米版・欧州版・日本版） | Windows版 melonDS 1.1（DSモード） | タイトル画面まで起動（技術的な確認）。プレイはまだ |
 | v1.0.1（欧州版・日本版） | Windows版 DeSmuME | 技術的な確認（起動、v1.0のセーブデータ、メニュー、日本版で伝説ボスの地図の入手）と作者による簡単なテスト（欧州版）。通しプレイは未実施 |
-| Windows版インストーラー（3地域、元のROM、Extended v1.0、最初のv1.0.1 から） | Windows 11 | 完成版と同じROM（SHA-256一致）、選んだROMは変更なし |
-| オンライン版インストーラー（3地域、元のROM、Extended v1.0、最初のv1.0.1 から） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致） |
-| 省メモリモード（3地域、元のROMと Extended v1.0 から、最初のv1.0.1のアップデート） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致）。ブラウザの最大プロセスは約130〜280MB（通常モードは約1GB） |
+| Windows版インストーラー（3地域、元のROM、Extended v1.0、v1.0.1 から） | Windows 11 | 完成版と同じROM（SHA-256一致）、選んだROMは変更なし |
+| オンライン版インストーラー（3地域、元のROM、Extended v1.0、v1.0.1 から） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致） |
+| 省メモリモード（3地域、元のROMと Extended v1.0 から、v1.0.1のアップデート） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致）。ブラウザの最大プロセスは約130〜280MB（通常モードは約1GB） |
 | xdeltaパッチ（3地域、インストールとアップデート） | xdelta3、Rom Patcher JS | 完成版と同じROM（SHA-256一致） |
 | 実機：欧州版ROM（v1.0） | DSi LL、TWiLight Menu++ v27.23.0（nds-bootstrap v2.15.0）、**DSiモード（強制）** | 約1時間のプレイ（クエスト、ボス、メニュー）で問題なし、作者が確認済み |
 | iPhoneでのプレイ：欧州版ROM（v1.0） | Delta | 問題なし、作者が確認済み |
 
-**改訂後のv1.0.1で確認するもの：** melonDS、Delta、DSi LL（DSiモード（強制））、DeSmuME、Manic EMU でのプレイ。**ほかに確認するもの：** 実機でのv1.0.1、DSiモード（強制）の TWiLight Menu++ を使った3DS、実機での北米版・日本版ROM、DraStic、
+**v1.0.2で確認するもの：** melonDS、Delta、DSi LL（DSiモード（強制））、DeSmuME、Manic EMU でのプレイ。**ほかに確認するもの：** 実機でのv1.0.2、DSiモード（強制）の TWiLight Menu++ を使った3DS、実機での北米版・日本版ROM、DraStic、
 Androidスマートフォン、iPhone・iPad（通常モードと省メモリモード）、Firefox、Safari。
 
 **現在は非対応：** DS・DS Lite、DSモードまたは通常のDSiモードの TWiLight Menu++。
