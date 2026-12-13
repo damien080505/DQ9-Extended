@@ -340,6 +340,9 @@ indépendant des ayants droit de Dragon Quest IX. Il ne contient aucune ROM.
 <details>
 <summary><b>Afficher les spoilers</b> (l'aventure de Damso et Coco, Nokturnus l'Absolu, la Fygg rose)</summary>
 
+**Guide complet, dans l'ordre de la partie** (où, quand et comment obtenir chaque nouveauté, cartes et butins des
+boss Legacy, aventure secrète pas à pas) : [GUIDE_SPOILERS](DOCUMENTATION/GUIDE_SPOILERS.md#français).
+
 ### L'aventure de Damso et Coco
 
 - **Damso** et **Coco** sont deux nouveaux personnages, liés aux quêtes 185 à 187.
@@ -359,7 +362,5 @@ indépendant des ayants droit de Dragon Quest IX. Il ne contient aucune ROM.
 
 - Après la victoire, une **Fygg rose** apparaît devant le tombeau.
 - Damso et Coco te disent au revoir et quittent l'équipe. On peut ensuite les retrouver au **Kilimagmaro**.
-
-![Combat de l'aventure secrète](IMAGES/combat_aventure_secrete_fr.png)
 
 </details>

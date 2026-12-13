@@ -330,6 +330,9 @@ TikTok [@dragonquestextended](https://www.tiktok.com/@dragonquestextended)
 <details>
 <summary><b>ネタバレを表示</b>（ダムソとココの冒険、真ダークドレアム、ピンクの果実）</summary>
 
+**ゲームの流れに沿った完全ガイド**（新要素の場所・時期・手に入れ方、伝説ボスの地図と落とすもの、秘密の冒険の手順）：
+[GUIDE_SPOILERS](DOCUMENTATION/GUIDE_SPOILERS.md#日本語)。
+
 ### ダムソとココの冒険
 
 - **ダムソ** と **ココ** は、クエスト185〜187に登場する新しいキャラクターです。

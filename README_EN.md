@@ -334,6 +334,9 @@ rights holders of Dragon Quest IX. It contains no ROM and is not for sale.
 <details>
 <summary><b>Show spoilers</b> (Damso and Coco's adventure, Absolute Nokturnus, the pink Fygg)</summary>
 
+**Complete guide, in game order** (where, when and how to get each new feature, Legacy boss maps and drops, the
+secret adventure step by step): [GUIDE_SPOILERS](DOCUMENTATION/GUIDE_SPOILERS.md#english).
+
 ### Damso and Coco's adventure
 
 - **Damso** and **Coco** are two new characters, linked to quests 185 to 187.
