@@ -15,7 +15,7 @@ It works with the **USA**, **Europe** and **Japan** ROMs, in all **six languages
 > Free, unofficial community project, not affiliated with Square Enix, Level-5 or Nintendo.
 > No game files are provided: you need your own copy of the game.
 
-> **In v1.0.1:** fixes for the Legacy bosses' maps and rewards, a cutscene of the secret adventure, an extra sound in the original Dhoulmagus's attack, and black screens in the treasure map menu. The ROM is now 512 MB. Your v1.0 saves stay compatible. Already on v1.0? See [Updating from v1.0](#updating-from-v10). Details: [CHANGELOG](CHANGELOG.md#english).
+> **In v1.0.1:** fixes for the Legacy bosses' maps and rewards, a cutscene of the secret adventure, an extra sound in the original Dhoulmagus's attack, and black screens in the treasure map menu. The ROM is now 512 MB. Your v1.0 saves stay compatible. Already on v1.0? See [Updating from v1.0](#updating-from-v10). **Revision of 13 December 2026:** fix for the white screen at start-up on melonDS, Delta and in DS mode. Installed v1.0.1 before that date? See [Updating a v1.0.1 ROM](#updating-a-v101-rom). Details: [CHANGELOG](CHANGELOG.md#english).
 
 ## Contents
 
@@ -34,21 +34,21 @@ It works with the **USA**, **Europe** and **Japan** ROMs, in all **six languages
 ## 1. Download and install
 
 Pick one of four methods. All four give exactly the same ROM, from your original ROM or from your Extended v1.0
-ROM.
+or v1.0.1 ROM.
 
 | Method | Best for | Link |
 |---|---|---|
 | **1. Windows installer** | The easiest way on PC | [DQ9 Extended Patcher.exe](INSTALLATEUR/DQ9%20Extended%20Patcher.exe) |
 | **2. Online installer** | Any computer, nothing to install | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) |
 | **3. Low-memory online installer** | Phones, tablets and devices with little RAM (slower) | [Low-memory mode](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) |
-| **4. xdelta patches** | Experienced players | Original ROM: [USA](PATCHS/DQ9_Extended_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_JAP.xdelta)<br>Update a v1.0 ROM: [USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_JAP.xdelta) |
+| **4. xdelta patches** | Experienced players | Original ROM: [USA](PATCHS/DQ9_Extended_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_JAP.xdelta)<br>Update a v1.0 ROM: [USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_JAP.xdelta)<br>Update an installed v1.0.1 ROM: [USA](PATCHS/DQ9_Extended_v1.0.1_correctif_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_correctif_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_correctif_JAP.xdelta) |
 
 All files are also on the [Releases](https://github.com/damien080505/DQ9-Extended/releases) page.
 
 ### Method 1: Windows installer
 
 1. Download `DQ9 Extended Patcher.exe` (no installation needed: it runs directly).
-2. Click **Browse** and choose your original ROM, or your Extended v1.0 ROM to update it. The region and the
+2. Click **Browse** and choose your original ROM, or your Extended v1.0 or v1.0.1 ROM to update it. The region and the
    **New install** or **Update** choice are detected automatically.
 3. *(Optional)* Type the name of your save. Example: your save is called `Damso.sav`? Type `Damso`.
    The ROM will be named `Damso.nds`, and your emulator will find your game.
@@ -63,7 +63,7 @@ small unsigned programs.
 ### Method 2: online installer
 
 1. Open [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/).
-2. Choose your original ROM (or your Extended v1.0 ROM), type your save name if you want, then click **Convert**.
+2. Choose your original ROM (or your Extended v1.0 or v1.0.1 ROM), type your save name if you want, then click **Convert**.
 3. The ROM downloads automatically. A button lets you download it again.
 
 Everything happens in your browser: your ROM is never sent online. You need a recent browser and about 3 GB of free
@@ -79,7 +79,7 @@ memory (the ROM is 512 MB). On an old phone the conversion may fail: use a compu
 
 ### Method 4: xdelta patches
 
-Apply your region's patch to your original ROM (or the update patch to your Extended v1.0 ROM) with the tool of
+Apply your region's patch to your original ROM (or the update patch to your Extended v1.0 or v1.0.1 ROM) with the tool of
 your choice: xdelta3, Delta Patcher,
 [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)…
 
@@ -99,6 +99,15 @@ Then check the result's checksum against [CHECKSUMS.txt](CHECKSUMS.txt).
   The installer never replaces a file: if your v1.0 ROM already has that name in the same folder, choose another
   folder, then replace the old ROM yourself.
 - On DSi or 3DS, keep the **forced DSi mode** setting (section 4). Back up your save first, just in case.
+
+### Updating a v1.0.1 ROM
+
+v1.0.1 was revised on 13 December 2026: the first release stayed on a **white screen** at start-up on melonDS,
+Delta and in DS mode. The game content does not change.
+- Open your **Extended v1.0.1** ROM as it is in the Windows or online installer: the update is selected
+  automatically. With xdelta, use the `DQ9_Extended_v1.0.1_correctif_<region>.xdelta` patch.
+- If the installer says your ROM is already v1.0.1, it is already fixed: there is nothing to do.
+- **Your save stays valid** (v1.0 or v1.0.1). Same advice as above for the ROM name.
 
 ### Installation videos
 
@@ -158,7 +167,7 @@ All text added by Extended is translated into the game's six languages.
 ### New items and alchemy
 
 - **Black orb**, **white orb** and **pure agate of evolution**: rare alchemy ingredients.
-- **New alchemy recipes**, all listed in the Alchemy Pot's recipe book.
+- **New alchemy recipes**, all listed in the Alchemy Pot's recipe book: [full list of recipes](DOCUMENTATION/RECETTES_ALCHIMIE.md#english).
 
 ### Six Legacy bosses
 
@@ -240,15 +249,17 @@ On Delta (iPhone, iPad), the method is different: it is explained in the same gu
 |---|---|---|
 | Full game, USA, EUR and JAP ROMs (v1.0) | DeSmuME on Windows | tested by the author |
 | v1.0.1 fixes, USA ROM | DeSmuME on Windows | tested by the author |
+| First v1.0.1 (before the revision) | melonDS on Windows, Delta on iPhone | **white screen** at start-up (reported by players, reproduced on melonDS); DeSmuME and Manic EMU (DeSmuME engine) worked |
+| Revised v1.0.1, USA, EUR and JAP ROMs | melonDS 1.1 on Windows (DS mode) | starts up to the title screen (technical check); no playthrough yet |
 | v1.0.1, EUR and JAP ROMs | DeSmuME on Windows | technical checks (start-up, v1.0 saves, menus, getting a Legacy map in JAP) and a few tests by the author (EUR); no full playthrough |
-| Windows installer, 3 regions, from the original ROM and from Extended v1.0 | Windows 11 | ROMs identical to the final releases (SHA-256), chosen ROM not modified |
-| Online installer, 3 regions, from the original ROM and from Extended v1.0 | Microsoft Edge on Windows 11 | ROMs identical to the final releases (SHA-256) |
-| Low-memory mode, 3 regions, from the original ROM and from Extended v1.0 | Microsoft Edge on Windows 11 | ROMs identical to the final releases (SHA-256); largest browser process about 130 to 280 MB (vs about 1 GB in standard mode) |
+| Windows installer, 3 regions, from the original ROM, Extended v1.0 and the first v1.0.1 | Windows 11 | ROMs identical to the final releases (SHA-256), chosen ROM not modified |
+| Online installer, 3 regions, from the original ROM, Extended v1.0 and the first v1.0.1 | Microsoft Edge on Windows 11 | ROMs identical to the final releases (SHA-256) |
+| Low-memory mode, 3 regions, from the original ROM and from Extended v1.0 (and update of a first v1.0.1) | Microsoft Edge on Windows 11 | ROMs identical to the final releases (SHA-256); largest browser process about 130 to 280 MB (vs about 1 GB in standard mode) |
 | xdelta patches, 3 regions (install and update) | xdelta3, Rom Patcher JS | ROMs identical to the final releases (SHA-256) |
 | Console: EUR ROM (v1.0) | DSi XL, TWiLight Menu++ v27.23.0 (nds-bootstrap v2.15.0), **forced DSi mode** | about 1 hour of play (quests, bosses, menus) with no problem, tested by the author |
 | Game on iPhone: EUR ROM (v1.0) | Delta | works with no problem, tested by the author |
 
-**Still to confirm:** v1.0.1 on console, 3DS with TWiLight Menu++ in forced DSi mode, USA and JAP ROMs on console, melonDS, DraStic,
+**Still to confirm for the revised v1.0.1:** playing on melonDS, Delta, DSi XL (forced DSi mode), DeSmuME and Manic EMU. **Also to confirm:** v1.0.1 on console, 3DS with TWiLight Menu++ in forced DSi mode, USA and JAP ROMs on console, DraStic,
 Android phones, iPhone and iPad (standard and low-memory modes), Firefox and Safari.
 
 **Not compatible for now:** DS and DS Lite, and TWiLight Menu++ in DS mode or normal DSi mode.

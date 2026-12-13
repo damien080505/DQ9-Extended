@@ -4,8 +4,8 @@
 
 ## What you need
 
-- Your **original, unmodified** Dragon Quest IX ROM: USA, Europe or Japan (or your **Extended v1.0** ROM to update
-  it: the installer selects "Update" automatically; your v1.0 save stays valid)
+- Your **original, unmodified** Dragon Quest IX ROM: USA, Europe or Japan (or your **Extended v1.0 or v1.0.1** ROM to update
+  it: the installer selects "Update" automatically; your save stays valid)
   ([exact list](../../README_EN.md#2-which-rom-do-i-need)).
 - One of the four install methods ([README, part 1](../../README_EN.md#1-download-and-install)).
 - An emulator or a console to play.

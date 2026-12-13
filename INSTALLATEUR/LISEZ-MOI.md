@@ -2,15 +2,15 @@
 
 **FR** — Installateur Windows gratuit de Dragon Quest IX Extended. Un seul fichier, sans installation :
 double-clique sur `DQ9 Extended Patcher.exe`. Il fonctionne sur Windows 10 et 11 (.NET Framework 4, déjà présent
-dans Windows). Les patchs USA, EUR et JAP sont intégrés, ainsi que la mise à jour d'une ROM Extended v1.0 (choix « Mettre à jour »). Mode d'emploi : [README](../README.md#méthode-1--installateur-windows).
+dans Windows). Les patchs USA, EUR et JAP sont intégrés, ainsi que la mise à jour d'une ROM Extended v1.0 ou v1.0.1 (choix « Mettre à jour »). Mode d'emploi : [README](../README.md#méthode-1--installateur-windows).
 
 **EN** — Free Windows installer for Dragon Quest IX Extended. One file, no installation: double-click
 `DQ9 Extended Patcher.exe`. Works on Windows 10 and 11 (.NET Framework 4, already part of Windows). The USA, EUR and JAP patches
-are built in, as well as the update of an Extended v1.0 ROM ("Update" choice). How to use it: [README](../README_EN.md#method-1-windows-installer).
+are built in, as well as the update of an Extended v1.0 or v1.0.1 ROM ("Update" choice). How to use it: [README](../README_EN.md#method-1-windows-installer).
 
 **JP** — Dragon Quest IX Extended の無料Windows版インストーラーです。インストール不要の1ファイルで、
 `DQ9 Extended Patcher.exe` をダブルクリックするだけで使えます。Windows 10・11 対応（Windowsに含まれる .NET Framework 4）。
-北米版・欧州版・日本版のパッチと、Extended v1.0 のROMのアップデート（「アップデート」）を内蔵しています。使い方：[README](../README_JP.md#方法1windows版インストーラー)。
+北米版・欧州版・日本版のパッチと、Extended v1.0／v1.0.1 のROMのアップデート（「アップデート」）を内蔵しています。使い方：[README](../README_JP.md#方法1windows版インストーラー)。
 
 ## Sources
 

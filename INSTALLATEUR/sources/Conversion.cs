@@ -33,13 +33,13 @@ namespace DQ9ExtendedPatcher
             RegionRom trouvee = null;
             foreach (RegionRom reg in m.Regions)
             {
-                if (reg.Code == analyse[0] || reg.OriginalSha256 == analyse[1] || reg.FinalSha256 == analyse[1]
-                    || (reg.MajSourceSha256 != null && reg.MajSourceSha256 == analyse[1]))
+                bool maj = reg.ChoisirMaj(analyse[1]);
+                if (reg.Code == analyse[0] || reg.OriginalSha256 == analyse[1] || reg.FinalSha256 == analyse[1] || maj)
                 {
                     trouvee = reg;
                     originale = reg.OriginalSha256 == analyse[1];
                     dejaExtended = reg.FinalSha256 == analyse[1];
-                    ancienne = reg.MajSourceSha256 != null && reg.MajSourceSha256 == analyse[1];
+                    ancienne = maj;
                     if (originale || dejaExtended || ancienne) break;
                 }
             }
@@ -79,8 +79,9 @@ namespace DQ9ExtendedPatcher
                 {
                     if (reg.PatchSha256 == hp && reg.OriginalSha256 != hr)
                         return Textes.Get("err_mauvais_patch", Textes.Get("region_" + reg.Id));
-                    if (reg.MajPatchSha256 != null && reg.MajPatchSha256 == hp && reg.MajSourceSha256 != hr)
-                        return Textes.Get("err_mauvais_patch_maj", Textes.Get("region_" + reg.Id), reg.MajDepuis);
+                    foreach (string[] u in reg.Majs)
+                        if (u[3] == hp && u[1] != hr)
+                            return Textes.Get("err_mauvais_patch_maj", Textes.Get("region_" + reg.Id), u[0]);
                 }
             }
             byte[] resultat;

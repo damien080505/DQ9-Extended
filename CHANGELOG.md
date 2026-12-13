@@ -4,6 +4,11 @@
 
 ## v1.0.1 — corrections
 
+- **Révision du 13 décembre 2026 — écran blanc au démarrage** sur melonDS, Delta et les consoles en mode DS :
+  corrigé. Le jeu vérifie maintenant quelle mémoire il a le droit de lire avant d'utiliser la réserve de mémoire
+  supplémentaire. Sans cette réserve, il fonctionne comme la v1.0, avec toutes les corrections ci-dessous. Le contenu
+  ne change pas et les sauvegardes restent compatibles. Une ROM v1.0.1 déjà installée se met à jour avec les
+  installateurs ou avec les patchs `DQ9_Extended_v1.0.1_correctif_<région>.xdelta`.
 - **Cartes au trésor Legacy** : les cartes de Corvus final, de Govin final et de Léopold peuvent maintenant être
   obtenues. Les récompenses de Corvus, Corvus final, Govin, Govin final et Dhoulmagus original sont corrigées.
 - Nom de la carte de Govin final raccourci : il dépassait de la fenêtre du menu des cartes.
@@ -14,7 +19,7 @@
   utiliser une réserve de mémoire supplémentaire.
 - La ROM fait maintenant **512 Mo**. Les sauvegardes de la v1.0 restent compatibles.
 - Nouvelle image de démarrage.
-- Installateurs : mise à jour directe d'une ROM Extended v1.0 (choix « Mettre à jour »), patchs xdelta de mise à jour.
+- Installateurs : mise à jour directe d'une ROM Extended v1.0 ou v1.0.1 (choix « Mettre à jour »), patchs xdelta de mise à jour.
 - Installateur en ligne : nouveau **mode faible mémoire** pour les appareils avec peu de RAM (plus lent, environ 600 Mo de stockage temporaire), en six langues.
 
 ## v1.0 — première version publique
@@ -39,6 +44,10 @@ Détail complet : [README](README.md#3-les-nouveautés-de-la-v10).
 
 ### v1.0.1 — fixes
 
+- **Revision of 13 December 2026 — white screen at start-up** on melonDS, Delta and consoles in DS mode: fixed.
+  The game now checks which memory it is allowed to read before using the extra memory reserve. Without that reserve,
+  it works like v1.0, with all the fixes below. The content does not change and saves stay compatible. An installed
+  v1.0.1 ROM can be updated with the installers or with the `DQ9_Extended_v1.0.1_correctif_<region>.xdelta` patches.
 - **Legacy treasure maps:** the maps of Final Corvus, Final King Godwyn and Leyton can now be obtained. The rewards of
   Corvus, Final Corvus, King Godwyn, Final King Godwyn and Original Dhoulmagus are fixed.
 - Shorter name for Final King Godwyn's map: it went past the edge of the treasure map menu window.
@@ -48,7 +57,7 @@ Détail complet : [README](README.md#3-les-nouveautés-de-la-v10).
   memory reserve.
 - The ROM is now **512 MB**. v1.0 saves stay compatible.
 - New start-up image.
-- Installers: direct update of an Extended v1.0 ROM ("Update" choice), xdelta update patches.
+- Installers: direct update of an Extended v1.0 or v1.0.1 ROM ("Update" choice), xdelta update patches.
 - Online installer: new **low-memory mode** for devices with little RAM (slower, about 600 MB of temporary storage), in six languages.
 
 ### v1.0 — first public release
@@ -73,6 +82,10 @@ Full details: [README](README_EN.md#3-whats-new-in-v10).
 
 ### v1.0.1 — 修正
 
+- **2026年12月13日の改訂：起動時の白い画面**（melonDS、Delta、DSモードの実機）を修正しました。追加のメモリーを使う前に、
+  読み取ってよいメモリーかどうかを確認するようにしました。追加のメモリーがない場合は、下の修正をすべて含んだうえで
+  v1.0と同じように動きます。内容は変わらず、セーブデータもそのまま使えます。作成済みのv1.0.1のROMは、インストーラーまたは
+  `DQ9_Extended_v1.0.1_correctif_<地域>.xdelta` パッチでアップデートできます。
 - **伝説ボスの宝の地図：** 真エルギオス、真ガナサダイ、レオパルドの地図が手に入るようになりました。
   エルギオス、真エルギオス、ガナサダイ、真ガナサダイ、初代ドルマゲスの報酬を修正しました。
 - **秘密の冒険：** ボスのイベントは部屋の横幅全体ではなく、階段の上でだけ始まるようになりました。
@@ -80,7 +93,7 @@ Full details: [README](README_EN.md#3-whats-new-in-v10).
 - 宝の地図メニューの **黒い画面**（DSiモード（強制）のDSi・3DS）：追加のメモリーを使えるようにしました。
 - ROMは **512MB** になりました。v1.0のセーブデータはそのまま使えます。
 - 起動時の画像と、日本版の注意画面を新しくしました。
-- インストーラー：Extended v1.0 のROMを直接アップデートできるようになりました（「アップデート」）。アップデート用のxdeltaパッチも追加しました。
+- インストーラー：Extended v1.0／v1.0.1 のROMを直接アップデートできるようになりました（「アップデート」）。アップデート用のxdeltaパッチも追加しました。
 - オンライン版インストーラー：RAMの少ない端末向けの **省メモリモード** を追加しました（時間がかかり、一時的に約600MBの空き容量が必要）。6言語に対応しています。
 
 ### v1.0 — 最初の公開版

@@ -26,7 +26,7 @@
 		rom_ok: ["ROM {0} reconnue : compatible ✔ — {1}", "{0} ROM recognised: compatible ✔ — {1}", "{0}のROMを確認しました：対応しています ✔ — {1}", "{0}ROM erkannt: kompatibel ✔ — {1}", "ROM {0} reconocida: compatible ✔ — {1}", "ROM {0} riconosciuta: compatibile ✔ — {1}"],
 		rom_maj_ok: ["ROM Extended v{1} {0} reconnue : mise à jour vers la v{2} ✔ — {3}", "Extended v{1} {0} ROM recognised: update to v{2} ✔ — {3}", "{0}の Extended v{1} のROMを確認しました：v{2} にアップデートします ✔ — {3}", "Extended-v{1}-{0}ROM erkannt: Aktualisierung auf v{2} ✔ — {3}", "ROM Extended v{1} {0} reconocida: actualización a la v{2} ✔ — {3}", "ROM Extended v{1} {0} riconosciuta: aggiornamento alla v{2} ✔ — {3}"],
 		rom_inconnue: ["Ce fichier n'est pas une ROM de Dragon Quest IX reconnue.", "This file is not a recognised Dragon Quest IX ROM.", "このファイルは対応しているドラゴンクエストIXのROMではありません。", "Diese Datei ist keine erkannte ROM von Dragon Quest IX.", "Este archivo no es una ROM de Dragon Quest IX reconocida.", "Questo file non è una ROM di Dragon Quest IX riconosciuta."],
-		rom_differente: ["ROM {0} détectée, mais ce n'est pas la ROM originale attendue (ROM modifiée, déjà patchée ou copie différente). Utilise une copie originale non modifiée ou ta ROM Extended v1.0.", "{0} ROM detected, but it is not the expected original ROM (modified, already patched or a different copy). Use an unmodified original copy or your Extended v1.0 ROM.", "{0}のROMですが、必要な元のROMと一致しません（改造済み・パッチ済み・別のコピー）。改造していない元のROMか Extended v1.0 のROMを使ってください。", "{0}ROM erkannt, aber es ist nicht die erwartete Original-ROM (verändert, bereits gepatcht oder eine andere Kopie). Verwende eine unveränderte Originalkopie oder deine Extended-v1.0-ROM.", "ROM {0} detectada, pero no es la ROM original esperada (modificada, ya parcheada o una copia distinta). Usa una copia original sin modificar o tu ROM Extended v1.0.", "ROM {0} rilevata, ma non è la ROM originale prevista (modificata, già patchata o una copia diversa). Usa una copia originale non modificata o la tua ROM Extended v1.0."],
+		rom_differente: ["ROM {0} détectée, mais ce n'est pas la ROM originale attendue (ROM modifiée, déjà patchée ou copie différente). Utilise une copie originale non modifiée ou ta ROM Extended v1.0 / v1.0.1.", "{0} ROM detected, but it is not the expected original ROM (modified, already patched or a different copy). Use an unmodified original copy or your Extended v1.0 / v1.0.1 ROM.", "{0}のROMですが、必要な元のROMと一致しません（改造済み・パッチ済み・別のコピー）。改造していない元のROMか Extended v1.0 / v1.0.1 のROMを使ってください。", "{0}ROM erkannt, aber es ist nicht die erwartete Original-ROM (verändert, bereits gepatcht oder eine andere Kopie). Verwende eine unveränderte Originalkopie oder deine Extended-v1.0/v1.0.1-ROM.", "ROM {0} detectada, pero no es la ROM original esperada (modificada, ya parcheada o una copia distinta). Usa una copia original sin modificar o tu ROM Extended v1.0 / v1.0.1.", "ROM {0} rilevata, ma non è la ROM originale prevista (modificata, già patchata o una copia diversa). Usa una copia originale non modificata o la tua ROM Extended v1.0 / v1.0.1."],
 		rom_deja: ["Cette ROM est déjà Dragon Quest IX Extended v{0}. Il n'y a rien à faire.", "This ROM is already Dragon Quest IX Extended v{0}. There is nothing to do.", "このROMはすでに Dragon Quest IX Extended v{0} です。何もする必要はありません。", "Diese ROM ist bereits Dragon Quest IX Extended v{0}. Es ist nichts zu tun.", "Esta ROM ya es Dragon Quest IX Extended v{0}. No hay nada que hacer.", "Questa ROM è già Dragon Quest IX Extended v{0}. Non c'è niente da fare."],
 		region_USA: ["USA (anglais, français, espagnol)", "USA (English, French, Spanish)", "北米版（英語・フランス語・スペイン語）", "USA (Englisch, Französisch, Spanisch)", "EE. UU. (inglés, francés, español)", "USA (inglese, francese, spagnolo)"],
 		region_EUR: ["Europe (anglais, français, allemand, espagnol, italien)", "Europe (English, French, German, Spanish, Italian)", "欧州版（英語・フランス語・ドイツ語・スペイン語・イタリア語）", "Europa (Englisch, Französisch, Deutsch, Spanisch, Italienisch)", "Europa (inglés, francés, alemán, español, italiano)", "Europa (inglese, francese, tedesco, spagnolo, italiano)"],
@@ -35,7 +35,7 @@
 		nom_EUR: ["européenne", "European", "欧州版", "Europa-", "europea", "europea"],
 		nom_JAP: ["japonaise", "Japanese", "日本版", "Japan-", "japonesa", "giapponese"],
 		err_rom: ["Choisis d'abord ta ROM.", "Choose your ROM first.", "先にROMを選んでください。", "Wähle zuerst deine ROM.", "Elige primero tu ROM.", "Scegli prima la tua ROM."],
-		err_rom_ko: ["Cette ROM ne peut pas recevoir le patch automatique. Choisis une ROM originale non modifiée ou une ROM Extended v1.0.", "This ROM can't take the automatic patch. Choose an unmodified original ROM or an Extended v1.0 ROM.", "このROMには自動パッチを当てられません。改造していない元のROMか Extended v1.0 のROMを選んでください。", "Auf diese ROM kann der automatische Patch nicht angewendet werden. Wähle eine unveränderte Original-ROM oder eine Extended-v1.0-ROM.", "A esta ROM no se le puede aplicar el parche automático. Elige una ROM original sin modificar o una ROM Extended v1.0.", "A questa ROM non si può applicare la patch automatica. Scegli una ROM originale non modificata o una ROM Extended v1.0."],
+		err_rom_ko: ["Cette ROM ne peut pas recevoir le patch automatique. Choisis une ROM originale non modifiée ou une ROM Extended v1.0 / v1.0.1.", "This ROM can't take the automatic patch. Choose an unmodified original ROM or an Extended v1.0 / v1.0.1 ROM.", "このROMには自動パッチを当てられません。改造していない元のROMか Extended v1.0 / v1.0.1 のROMを選んでください。", "Auf diese ROM kann der automatische Patch nicht angewendet werden. Wähle eine unveränderte Original-ROM oder eine Extended-v1.0/v1.0.1-ROM.", "A esta ROM no se le puede aplicar el parche automático. Elige una ROM original sin modificar o una ROM Extended v1.0 / v1.0.1.", "A questa ROM non si può applicare la patch automatica. Scegli una ROM originale non modificata o una ROM Extended v1.0 / v1.0.1."],
 		err_mode_install: ["Cette ROM est Dragon Quest IX Extended v{0} : choisis « Mettre à jour une ROM Extended v{0} ».", "This ROM is Dragon Quest IX Extended v{0}: choose \"Update an Extended v{0} ROM\".", "このROMは Dragon Quest IX Extended v{0} です。「Extended v{0} のROMをアップデート」を選んでください。", "Diese ROM ist Dragon Quest IX Extended v{0}: Wähle „Eine Extended-v{0}-ROM aktualisieren“.", "Esta ROM es Dragon Quest IX Extended v{0}: elige «Actualizar una ROM Extended v{0}».", "Questa ROM è Dragon Quest IX Extended v{0}: scegli «Aggiornare una ROM Extended v{0}»."],
 		err_mode_maj: ["Cette ROM n'est pas une ROM Extended v{0} non modifiée. Pour une ROM originale, choisis « Nouvelle installation ».", "This ROM is not an unmodified Extended v{0} ROM. For an original ROM, choose \"New install\".", "このROMは改造していない Extended v{0} のROMではありません。元のROMなら「新しくインストール」を選んでください。", "Diese ROM ist keine unveränderte Extended-v{0}-ROM. Für eine Original-ROM wähle „Neue Installation“.", "Esta ROM no es una ROM Extended v{0} sin modificar. Para una ROM original, elige «Nueva instalación».", "Questa ROM non è una ROM Extended v{0} non modificata. Per una ROM originale, scegli «Nuova installazione»."],
 		err_nom: ["Ce nom contient un caractère interdit : \\ / : * ? \" < > |", "This name contains a forbidden character: \\ / : * ? \" < > |", "名前に使えない文字があります：\\ / : * ? \" < > |", "Dieser Name enthält ein unzulässiges Zeichen: \\ / : * ? \" < > |", "Este nombre contiene un carácter no permitido: \\ / : * ? \" < > |", "Questo nome contiene un carattere non consentito: \\ / : * ? \" < > |"],
@@ -74,17 +74,24 @@
 		var r = { region: null, originale: false, deja: false, ancienne: false };
 		manifeste.regions.forEach(function (reg) {
 			if (r.originale || r.deja || r.ancienne) return;
-			var maj = reg.mise_a_jour && reg.mise_a_jour.source_sha256 === hash;
+			var maj = listeMaj(reg).filter(function (u) { return u.source_sha256 === hash; })[0];
+			if (maj) reg.mise_a_jour = maj;   // source reconnue : son patch sera utilisé
 			if (reg.code === code || reg.original_sha256 === hash || reg.final_sha256 === hash || maj) {
 				r.region = reg; r.originale = reg.original_sha256 === hash; r.deja = reg.final_sha256 === hash; r.ancienne = !!maj;
 			}
 		});
 		return r;
 	}
+	function listeMaj(reg) {
+		return reg.mises_a_jour || (reg.mise_a_jour ? [reg.mise_a_jour] : []);
+	}
 	function majDepuis() {
-		var v = null;
-		if (manifeste) manifeste.regions.forEach(function (reg) { if (!v && reg.mise_a_jour) v = reg.mise_a_jour.depuis; });
-		return v;
+		// versions acceptées pour la mise à jour, forme courte : « 1.0 / v1.0.1 » (le texte ajoute le premier « v »)
+		var v = [];
+		if (manifeste) manifeste.regions.forEach(function (reg) {
+			listeMaj(reg).forEach(function (u) { var c = u.depuis.split(' ')[0]; if (v.indexOf(c) < 0) v.push(c); });
+		});
+		return v.length ? v.join(' / v') : null;
 	}
 	function nomSortie(saisie, defaut) {
 		var nom = (saisie || '').trim();

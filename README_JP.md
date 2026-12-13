@@ -15,7 +15,7 @@
 > 無料・非公式のファンプロジェクトです。スクウェア・エニックス、レベルファイブ、任天堂とは関係ありません。
 > ゲームのファイルは配布していません。ご自身でお持ちのゲームのデータをお使いください。
 
-> **v1.0.1の内容：** 伝説ボスの宝の地図と報酬、秘密の冒険のイベント、初代ドルマゲスの攻撃の余計な音、宝の地図メニューの黒い画面を修正しました。ROMは512MBになりました。v1.0のセーブデータはそのまま使えます。v1.0をお持ちの方は [v1.0からのアップデート](#v10からのアップデート) をご覧ください。くわしくは [CHANGELOG](CHANGELOG.md#日本語)。
+> **v1.0.1の内容：** 伝説ボスの宝の地図と報酬、秘密の冒険のイベント、初代ドルマゲスの攻撃の余計な音、宝の地図メニューの黒い画面を修正しました。ROMは512MBになりました。v1.0のセーブデータはそのまま使えます。v1.0をお持ちの方は [v1.0からのアップデート](#v10からのアップデート) をご覧ください。**2026年12月13日の改訂：** melonDS、Delta、DSモードで起動時に白い画面のまま進まない問題を修正しました。それより前にv1.0.1を作った方は [v1.0.1のROMのアップデート](#v101のromのアップデート) をご覧ください。くわしくは [CHANGELOG](CHANGELOG.md#日本語)。
 
 ## 目次
 
@@ -33,21 +33,21 @@
 
 ## 1. ダウンロードとインストール
 
-4つの方法から選べます。元のROMからでも Extended v1.0 のROMからでも、どの方法でもまったく同じROMができます。
+4つの方法から選べます。元のROMからでも Extended v1.0／v1.0.1 のROMからでも、どの方法でもまったく同じROMができます。
 
 | 方法 | おすすめ | リンク |
 |---|---|---|
 | **1. Windows版インストーラー** | PCでいちばん簡単 | [DQ9 Extended Patcher.exe](INSTALLATEUR/DQ9%20Extended%20Patcher.exe) |
 | **2. オンライン版インストーラー** | インストール不要、パソコンで使える | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) |
 | **3. オンライン版インストーラー（省メモリ）** | スマートフォン、タブレット、RAMの少ない端末（時間がかかります） | [省メモリモード](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) |
-| **4. xdeltaパッチ** | 慣れている方向け | 元のROM用：[USA](PATCHS/DQ9_Extended_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_JAP.xdelta)<br>v1.0のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_JAP.xdelta) |
+| **4. xdeltaパッチ** | 慣れている方向け | 元のROM用：[USA](PATCHS/DQ9_Extended_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_JAP.xdelta)<br>v1.0のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.1_JAP.xdelta)<br>作成済みのv1.0.1のROMのアップデート用： [USA](PATCHS/DQ9_Extended_v1.0.1_correctif_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_correctif_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_correctif_JAP.xdelta) |
 
 すべてのファイルは [Releases](https://github.com/damien080505/DQ9-Extended/releases) ページにもあります。
 
 ### 方法1：Windows版インストーラー
 
 1. `DQ9 Extended Patcher.exe` をダウンロードします（インストール不要、そのまま起動できます）。
-2. **参照** をクリックして、元のROM、またはアップデートする Extended v1.0 のROMを選びます。地域と、
+2. **参照** をクリックして、元のROM、またはアップデートする Extended v1.0／v1.0.1 のROMを選びます。地域と、
    **新しくインストール**／**アップデート** の選択は自動で判別されます。
 3. *（任意）* セーブデータの名前を入力します。例：セーブが `Damso.sav` なら `Damso` と入力。
    ROMは `Damso.nds` という名前になり、エミュレーターがセーブを見つけます。
@@ -62,7 +62,7 @@
 ### 方法2：オンライン版インストーラー
 
 1. [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) を開きます。
-2. 元のROM（または Extended v1.0 のROM）を選び、必要ならセーブデータの名前を入力して、**変換** をクリックします。
+2. 元のROM（または Extended v1.0／v1.0.1 のROM）を選び、必要ならセーブデータの名前を入力して、**変換** をクリックします。
 3. ROMが自動でダウンロードされます。もう一度ダウンロードするボタンもあります。
 
 処理はすべてブラウザ内で行われ、ROMがインターネットに送られることはありません。最新のブラウザと約3GBの空き
@@ -78,7 +78,7 @@
 
 ### 方法4：xdeltaパッチ
 
-お使いの地域のパッチを、元のROMに当ててください（アップデート用パッチは Extended v1.0 のROMに当てます）。ツールは xdelta3、Delta Patcher、
+お使いの地域のパッチを、元のROMに当ててください（アップデート用パッチは Extended v1.0／v1.0.1 のROMに当てます）。ツールは xdelta3、Delta Patcher、
 [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) など、お好きなものでかまいません。
 
 ```
@@ -97,6 +97,15 @@ xdelta3 -d -s "元のROM.nds" DQ9_Extended_v1.0.1_JAP.xdelta DQ9_Extended_v1.0.1
   手順3）。インストーラーはファイルを上書きしません。同じフォルダーに同じ名前のv1.0のROMがある場合は、別のフォルダー
   を選び、古いROMはご自身で置き換えてください。
 - DSi・3DSでは **DSiモード（強制）** の設定のままにしてください（4章）。念のため、先にセーブデータをコピーしておいてください。
+
+### v1.0.1のROMのアップデート
+
+v1.0.1は2026年12月13日に改訂しました。最初の版は、melonDS、Delta、DSモードで起動時に **白い画面** のまま進みませんでした。
+ゲームの内容は変わりません。
+- 改造していない **Extended v1.0.1** のROMを、Windows版またはオンライン版のインストーラーで開いてください。アップデートが
+  自動で選ばれます。xdeltaの場合は `DQ9_Extended_v1.0.1_correctif_<地域>.xdelta` を使います。
+- 「すでに v1.0.1 です」と表示された場合は、修正済みのROMです。何もする必要はありません。
+- **セーブデータはそのまま使えます**（v1.0でもv1.0.1でも）。ROMの名前については上と同じです。
 
 ### インストール解説動画
 
@@ -154,7 +163,7 @@ Extendedで追加したテキストは、すべてゲームの6言語に翻訳�
 ### 新しいアイテムと錬金
 
 - **ブラックオーブ**、**ホワイトオーブ**、**純しんかのひせき**：貴重な錬金素材です。
-- **新しい錬金レシピ**。すべて錬金レシピの一覧にのります。
+- **新しい錬金レシピ**。すべて錬金レシピの一覧にのります（[レシピの一覧](DOCUMENTATION/RECETTES_ALCHIMIE.md#日本語)）。
 
 ### 6体の伝説ボス
 
@@ -236,15 +245,17 @@ Delta（iPhone・iPad）では方法が異なります。同じガイドで説�
 |---|---|---|
 | ゲーム全体（北米版・欧州版・日本版、v1.0） | Windows版 DeSmuME | 作者が確認済み |
 | v1.0.1の修正（北米版） | Windows版 DeSmuME | 作者が確認済み |
+| 最初のv1.0.1（改訂前） | Windows版 melonDS、iPhoneの Delta | 起動時に **白い画面**（プレイヤーからの報告、melonDSで再現）。DeSmuME と Manic EMU（DeSmuMEエンジン）では動作 |
+| 改訂後のv1.0.1（北米版・欧州版・日本版） | Windows版 melonDS 1.1（DSモード） | タイトル画面まで起動（技術的な確認）。プレイはまだ |
 | v1.0.1（欧州版・日本版） | Windows版 DeSmuME | 技術的な確認（起動、v1.0のセーブデータ、メニュー、日本版で伝説ボスの地図の入手）と作者による簡単なテスト（欧州版）。通しプレイは未実施 |
-| Windows版インストーラー（3地域、元のROMと Extended v1.0 から） | Windows 11 | 完成版と同じROM（SHA-256一致）、選んだROMは変更なし |
-| オンライン版インストーラー（3地域、元のROMと Extended v1.0 から） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致） |
-| 省メモリモード（3地域、元のROMと Extended v1.0 から） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致）。ブラウザの最大プロセスは約130〜280MB（通常モードは約1GB） |
+| Windows版インストーラー（3地域、元のROM、Extended v1.0、最初のv1.0.1 から） | Windows 11 | 完成版と同じROM（SHA-256一致）、選んだROMは変更なし |
+| オンライン版インストーラー（3地域、元のROM、Extended v1.0、最初のv1.0.1 から） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致） |
+| 省メモリモード（3地域、元のROMと Extended v1.0 から、最初のv1.0.1のアップデート） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致）。ブラウザの最大プロセスは約130〜280MB（通常モードは約1GB） |
 | xdeltaパッチ（3地域、インストールとアップデート） | xdelta3、Rom Patcher JS | 完成版と同じROM（SHA-256一致） |
 | 実機：欧州版ROM（v1.0） | DSi LL、TWiLight Menu++ v27.23.0（nds-bootstrap v2.15.0）、**DSiモード（強制）** | 約1時間のプレイ（クエスト、ボス、メニュー）で問題なし、作者が確認済み |
 | iPhoneでのプレイ：欧州版ROM（v1.0） | Delta | 問題なし、作者が確認済み |
 
-**これから確認するもの：** 実機でのv1.0.1、DSiモード（強制）の TWiLight Menu++ を使った3DS、実機での北米版・日本版ROM、melonDS、DraStic、
+**改訂後のv1.0.1で確認するもの：** melonDS、Delta、DSi LL（DSiモード（強制））、DeSmuME、Manic EMU でのプレイ。**ほかに確認するもの：** 実機でのv1.0.1、DSiモード（強制）の TWiLight Menu++ を使った3DS、実機での北米版・日本版ROM、DraStic、
 Androidスマートフォン、iPhone・iPad（通常モードと省メモリモード）、Firefox、Safari。
 
 **現在は非対応：** DS・DS Lite、DSモードまたは通常のDSiモードの TWiLight Menu++。
