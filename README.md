@@ -1,10 +1,10 @@
 **Français** | [English](README_EN.md) | [日本語](README_JP.md)
 
-# Dragon Quest IX Extended — v1.0.2
+# Dragon Quest IX Extended — v1.0.3
 
 [![Discord officiel de Dragon Quest IX Extended](https://img.shields.io/badge/Discord-Rejoindre%20le%20serveur%20officiel-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/S7nBwAnvgp)
 
-![Dragon Quest IX Extended](IMAGES/banniere_v1.0.2.jpg)
+![Dragon Quest IX Extended](IMAGES/banniere_v1.0.3.webp)
 
 **Dragon Quest IX Extended** est un mod gratuit de *Dragon Quest IX : Les Sentinelles du Firmament* (Nintendo DS).
 Il ajoute du contenu pour l'après-jeu : une nouvelle vocation, de nouveaux équipements, six boss Legacy, des quêtes
@@ -15,7 +15,7 @@ Il fonctionne avec les ROM **USA**, **Europe** et **Japon**, dans les **six lang
 > Projet communautaire gratuit et non officiel, indépendant de Square Enix, Level-5 et Nintendo.
 > Aucun fichier du jeu n'est fourni : tu dois utiliser ta propre copie du jeu (vidéo si besoin d'aide ou DM moi).
 
-> **Dans la v1.0.2 :** correction de l'**écran blanc** au démarrage sur melonDS, Delta et en mode DS. **Depuis la v1.0.1 :** corrections des cartes et récompenses des boss Legacy, d'une cinématique de l'aventure secrète, d'un bruit en trop dans l'attaque de Dhoulmagus original et des écrans noirs du menu des cartes au trésor. La ROM fait maintenant 512 Mo. Tes sauvegardes de la v1.0 restent compatibles. Tu as déjà la v1.0 ? Voir [Mettre à jour depuis la v1.0](#mettre-à-jour-depuis-la-v10). Tu as la v1.0.1 ? Voir [Mettre à jour une ROM v1.0.1](#mettre-à-jour-une-rom-v101). Détail : [CHANGELOG](CHANGELOG.md).
+> **Dans la v1.0.3 :** correction de l'**écran rouge ou noir** du menu des cartes au trésor après un trésor Legacy, correction de l'**écran rouge ou du gel en rendant la quête 125**, chargement du module de mémoire supplémentaire corrigé sur **DSi et 3DS** (mode DSi forcé), et l'**aventure de Damso et Coco en multijoueur local**. **Depuis la v1.0.1 et la v1.0.2 :** correction de l'écran blanc au démarrage sur melonDS, Delta et en mode DS ; corrections des cartes et récompenses des boss Legacy, d'une cinématique de l'aventure secrète et d'un bruit en trop dans l'attaque de Dhoulmagus original. La ROM fait 512 Mo. Tes sauvegardes des versions précédentes restent compatibles. Tu as déjà la v1.0 ? Voir [Mettre à jour depuis la v1.0](#mettre-à-jour-depuis-la-v10). Tu as la v1.0.1 ou la v1.0.2 ? Voir [Mettre à jour une ROM v1.0.1 ou v1.0.2](#mettre-à-jour-une-rom-v101-ou-v102). Détail : [CHANGELOG](CHANGELOG.md).
 
 ## Sommaire
 
@@ -33,21 +33,21 @@ Il fonctionne avec les ROM **USA**, **Europe** et **Japon**, dans les **six lang
 
 ## 1. Télécharger et installer
 
-Quatre méthodes, au choix. Les quatre donnent exactement la même ROM, à partir de ta ROM originale ou de ta ROM Extended v1.0 ou v1.0.1.
+Quatre méthodes, au choix. Les quatre donnent exactement la même ROM, à partir de ta ROM originale ou de ta ROM Extended v1.0, v1.0.1 ou v1.0.2.
 
 | Méthode | Pour qui ? | Lien |
 |---|---|---|
 | **1. Installateur Windows** | Le plus simple sur PC | [DQ9 Extended Patcher.exe](INSTALLATEUR/DQ9%20Extended%20Patcher.exe) |
 | **2. Installateur en ligne** | Sur ordinateur, sans rien installer | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) |
 | **3. Installateur en ligne faible mémoire** | Téléphones, tablettes et appareils avec peu de RAM (plus lent) | [Mode faible mémoire](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) |
-| **4. Patchs xdelta** | Joueurs expérimentés | ROM originale : [USA](PATCHS/DQ9_Extended_v1.0.2_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.2_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.2_JAP.xdelta)<br>Mise à jour d'une ROM v1.0 : [USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.2_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.2_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.2_JAP.xdelta)<br>Mise à jour d'une ROM v1.0.1 : [USA](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.2_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.2_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.2_JAP.xdelta) |
+| **4. Patchs xdelta** | Joueurs expérimentés | ROM originale : [USA](PATCHS/DQ9_Extended_v1.0.3_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.3_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.3_JAP.xdelta)<br>Mise à jour d'une ROM v1.0 : [USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.3_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.3_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.3_JAP.xdelta)<br>Mise à jour d'une ROM v1.0.1 : [USA](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.3_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.3_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.3_JAP.xdelta)<br>Mise à jour d'une ROM v1.0.2 : [USA](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.3_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.3_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.3_JAP.xdelta) |
 
 Tous les fichiers sont aussi sur la page [Releases](https://github.com/damien080505/DQ9-Extended/releases).
 
 ### Méthode 1 : installateur Windows
 
 1. Télécharge `DQ9 Extended Patcher.exe` (aucune installation : il se lance directement).
-2. Clique sur **Parcourir** et choisis ta ROM originale, ou ta ROM Extended v1.0 ou v1.0.1 pour la mettre à jour. La région
+2. Clique sur **Parcourir** et choisis ta ROM originale, ou ta ROM Extended v1.0, v1.0.1 ou v1.0.2 pour la mettre à jour. La région
    et le choix **Nouvelle installation** ou **Mettre à jour** sont reconnus tout seuls.
 3. *(Facultatif)* Écris le nom de ta sauvegarde. Exemple : ta sauvegarde s'appelle `DQ9.sav` ? Écris `DQ9`.
    La ROM s'appellera `DQ9.nds`, et ton émulateur retrouvera ta partie.
@@ -62,7 +62,7 @@ Si Windows affiche « Windows a protégé votre ordinateur », clique sur **Info
 ### Méthode 2 : installateur en ligne
 
 1. Ouvre [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/).
-2. Choisis ta ROM originale (ou ta ROM Extended v1.0 ou v1.0.1), écris le nom de ta sauvegarde si tu veux, puis clique sur
+2. Choisis ta ROM originale (ou ta ROM Extended v1.0, v1.0.1 ou v1.0.2), écris le nom de ta sauvegarde si tu veux, puis clique sur
    **Convertir**.
 3. La ROM se télécharge toute seule. Un bouton permet de la télécharger à nouveau.
 
@@ -79,12 +79,12 @@ Tout se passe dans ton navigateur : ta ROM n'est jamais envoyée sur Internet. I
 
 ### Méthode 4 : patchs xdelta
 
-Applique le patch de ta région sur ta ROM originale (ou le patch de mise à jour sur ta ROM Extended v1.0 ou v1.0.1) avec
+Applique le patch de ta région sur ta ROM originale (ou le patch de mise à jour sur ta ROM Extended v1.0, v1.0.1 ou v1.0.2) avec
 l'outil de ton choix : xdelta3, Delta Patcher,
 [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)…
 
 ```
-xdelta3 -d -s "ROM originale.nds" DQ9_Extended_v1.0.2_USA.xdelta DQ9_Extended_v1.0.2_USA.nds
+xdelta3 -d -s "ROM originale.nds" DQ9_Extended_v1.0.3_USA.xdelta DQ9_Extended_v1.0.3_USA.nds
 ```
 
 Vérifie ensuite l'empreinte du résultat avec [CHECKSUMS.txt](CHECKSUMS.txt).
@@ -92,8 +92,8 @@ Vérifie ensuite l'empreinte du résultat avec [CHECKSUMS.txt](CHECKSUMS.txt).
 ### Mettre à jour depuis la v1.0
 
 - Prends ta ROM **Extended v1.0** telle qu'elle est (non modifiée) et passe-la dans l'installateur Windows ou en
-  ligne : le choix **Mettre à jour une ROM Extended v1.0 / v1.0.1** est coché tout seul. Avec xdelta, utilise le patch
-  `DQ9_Extended_v1.0_to_v1.0.2_<région>.xdelta`.
+  ligne : le choix **Mettre à jour une ROM Extended v1.0 / v1.0.1 / v1.0.2** est coché tout seul. Avec xdelta, utilise le patch
+  `DQ9_Extended_v1.0_to_v1.0.3_<région>.xdelta`.
 - Une ROM originale reste aussi possible : le résultat est exactement le même.
 - **Ta sauvegarde v1.0 fonctionne telle quelle.** Donne à la nouvelle ROM le même nom que ta sauvegarde (étape 3
   de l'installateur), ou renomme-la. L'installateur ne remplace jamais un fichier : si ta ROM v1.0 porte déjà ce
@@ -101,13 +101,12 @@ Vérifie ensuite l'empreinte du résultat avec [CHECKSUMS.txt](CHECKSUMS.txt).
 - Sur DSi ou 3DS, garde le réglage **mode DSi forcé** (section 4). Pense à copier ta sauvegarde avant, par
   précaution.
 
-### Mettre à jour une ROM v1.0.1
+### Mettre à jour une ROM v1.0.1 ou v1.0.2
 
-La v1.0.1 restait sur un **écran blanc** au démarrage sur melonDS, Delta et en mode DS. La v1.0.2 corrige ce
-problème ; le contenu du jeu ne change pas.
-- Passe ta ROM **Extended v1.0.1** telle qu'elle est dans l'installateur Windows ou en ligne : la mise à jour est
-  choisie toute seule. Avec xdelta, utilise le patch `DQ9_Extended_v1.0.1_to_v1.0.2_<région>.xdelta`.
-- **Ta sauvegarde reste valable** (v1.0 comme v1.0.1). Mêmes conseils que ci-dessus pour le nom de la ROM.
+- Passe ta ROM **Extended v1.0.1** ou **v1.0.2** telle qu'elle est dans l'installateur Windows ou en ligne : la mise
+  à jour est choisie toute seule. Avec xdelta, utilise le patch `DQ9_Extended_v1.0.1_to_v1.0.3_<région>.xdelta` ou
+  `DQ9_Extended_v1.0.2_to_v1.0.3_<région>.xdelta`.
+- **Ta sauvegarde reste valable.** Mêmes conseils que ci-dessus pour le nom de la ROM.
 
 ### Vidéos d'installation
 
@@ -116,14 +115,14 @@ publication.
 
 ## 2. Quelle ROM utiliser ?
 
-Il faut une ROM **originale et non modifiée** de Dragon Quest IX, ou ta ROM **Extended v1.0** pour une mise à jour.
+Il faut une ROM **originale et non modifiée** de Dragon Quest IX, ou ta ROM **Extended v1.0, v1.0.1 ou v1.0.2** pour une mise à jour.
 Les installateurs la vérifient pour toi.
 
 | Région | ROM originale | Langues du jeu | Patch |
 |---|---|---|---|
-| USA | Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es) | anglais, français, espagnol | `DQ9_Extended_v1.0.2_USA.xdelta` |
-| Europe | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) | anglais, français, allemand, espagnol, italien | `DQ9_Extended_v1.0.2_EUR.xdelta` |
-| Japon | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | japonais | `DQ9_Extended_v1.0.2_JAP.xdelta` |
+| USA | Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es) | anglais, français, espagnol | `DQ9_Extended_v1.0.3_USA.xdelta` |
+| Europe | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) | anglais, français, allemand, espagnol, italien | `DQ9_Extended_v1.0.3_EUR.xdelta` |
+| Japon | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | japonais | `DQ9_Extended_v1.0.3_JAP.xdelta` |
 
 Les empreintes des ROM originales et finales sont dans [CHECKSUMS.txt](CHECKSUMS.txt).
 
@@ -257,14 +256,17 @@ Sur Delta (iPhone, iPad), la méthode est différente : elle est expliquée dans
 | v1.0.1 | melonDS sur Windows, Delta sur iPhone | **écran blanc** au démarrage (signalé par des joueurs, reproduit sur melonDS) ; DeSmuME et Manic EMU (moteur DeSmuME) fonctionnaient |
 | v1.0.2, ROM USA, EUR et JAP | melonDS 1.1 sur Windows (mode DS) | démarrage jusqu'à l'écran titre (contrôle technique) ; pas encore de partie |
 | v1.0.1, ROM EUR et JAP | DeSmuME sur Windows | contrôles techniques (démarrage, sauvegardes v1.0, menus, obtention d'une carte Legacy en JAP) et quelques essais de l'auteur (EUR) ; pas de partie complète |
-| Installateur Windows, 3 régions, depuis la ROM originale, Extended v1.0 et v1.0.1 | Windows 11 | ROM identiques aux versions finales (SHA-256), ROM choisie non modifiée |
+| v1.0.3, ROM USA, EUR et JAP | melonDS 1.1 sur Windows (mode DS) | démarrage, menus ; multijoueur local de l'aventure de Damso et Coco à deux (recrutement, scènes, combat, Fygg) en EUR et JAP, testé par l'auteur |
+| v1.0.3, multijoueur local, ROM EUR | DSi XL (hôte) et 3DS (invitée), TWiLight Menu++ en **mode DSi forcé** | parcours complet de l'aventure de Damso et Coco à deux, jusqu'à la Fygg, avec une version de test au boss affaibli ; testé par l'auteur |
+| v1.0.3, ROM EUR | New 3DS, TWiLight Menu++ en mode DSi forcé | aucun gel constaté par Eel avec la version de test EUR |
+| Installateur Windows, 3 régions, depuis la ROM originale, Extended v1.0, v1.0.1 et v1.0.2 | Windows 11 | ROM identiques aux versions finales (SHA-256), ROM choisie non modifiée |
 | Installateur en ligne, 3 régions, depuis la ROM originale, Extended v1.0 et v1.0.1 | Microsoft Edge sur Windows 11 | ROM identiques aux versions finales (SHA-256) |
 | Mode faible mémoire, 3 régions, depuis la ROM originale et depuis Extended v1.0 (et mise à jour d'une v1.0.1) | Microsoft Edge sur Windows 11 | ROM identiques aux versions finales (SHA-256) ; plus gros processus du navigateur environ 130 à 280 Mo (contre environ 1 Go en mode standard) |
-| Patchs xdelta, 3 régions (installation et les deux mises à jour) | xdelta3, Rom Patcher JS | ROM identiques aux versions finales (SHA-256) |
+| Patchs xdelta, 3 régions (installation et les trois mises à jour) | xdelta3 | ROM identiques aux versions finales (SHA-256) |
 | Console : ROM EUR (v1.0) | DSi XL, TWiLight Menu++ v27.23.0 (nds-bootstrap v2.15.0), **mode DSi forcé** | environ 1 h de jeu (quêtes, boss, menus) sans problème, testé par l'auteur |
 | Jeu sur iPhone : ROM EUR (v1.0) | Delta | fonctionne sans problème, testé par l'auteur |
 
-**À confirmer pour la v1.0.2 :** partie sur melonDS, Delta, DSi XL (mode DSi forcé), DeSmuME et Manic EMU. **À confirmer aussi :** v1.0.2 sur console, 3DS avec TWiLight Menu++ en mode DSi forcé, ROM USA et JAP sur console, DraStic,
+**À confirmer pour la v1.0.3 :** partie complète sur Delta, DeSmuME et Manic EMU ; ROM USA et JAP sur console ; DraStic,
 téléphones Android, iPhone et iPad (mode standard et mode faible mémoire), Firefox et Safari.
 
 **Pas compatible pour l'instant :** DS et DS Lite, et TWiLight Menu++ en mode DS ou en mode DSi normal.
@@ -273,7 +275,8 @@ Tes retours sont les bienvenus.
 ## 7. Problèmes connus
 
 - Certaines animations des nouvelles aptitudes du Héros seront améliorées dans une future version.
-- Les monstres du palais réapparaissent après avoir quitté la zone et y être revenu, après le départ de Damso et Coco.
+- Les monstres du palais réapparaissent après avoir quitté la zone et y être revenu, après le départ de Damso et Coco
+  (signalé sur une version précédente, non revérifié en v1.0.3).
 - Des erreurs de traduction peuvent encore subsister malgré les vérifications.
 
 Liste à jour : [KNOWN_ISSUES.md](KNOWN_ISSUES.md).

@@ -61,7 +61,7 @@ namespace DQ9ExtendedPatcher
             return m;
         }
 
-        /// <summary>Versions acceptées pour la mise à jour, forme courte « 1.0 / v1.0.1 » (le texte ajoute le premier « v »), ou null.</summary>
+        /// <summary>Versions acceptées pour la mise à jour, forme courte « 1.0 / v1.0.1 / v1.0.2 » (le texte ajoute le premier « v »), ou null.</summary>
         public string MajDepuis()
         {
             List<string> v = new List<string>();

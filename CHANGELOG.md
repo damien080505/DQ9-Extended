@@ -2,6 +2,31 @@
 
 # Changelog
 
+## v1.0.3 — corrections et multijoueur local
+
+- **Écran rouge ou noir dans le menu des cartes au trésor** (« Trésors récupérés ») après avoir récupéré un trésor
+  Legacy : corrigé. Les six récompenses Legacy s'affichent maintenant dans les fiches des cartes.
+- **Écran rouge ou gel en rendant la quête 125** à Tulipe (quête réussie, retour à l'auberge) : corrigé. La mémoire
+  réservée aux événements des lieux est passée de 8 à 12 Ko ; elle était trop juste avec les ajouts d'Extended dans
+  l'auberge à ce moment de l'histoire.
+- **DSi et 3DS (mode DSi forcé)** : le chargement du module de mémoire supplémentaire avec nds-bootstrap a été
+  corrigé (en v1.0.2, il ne se chargeait pas sur console). Eel n'a plus constaté de gel sur sa New 3DS avec la
+  version de test EUR. Cela ne veut pas dire que tous les gels signalés auparavant sont résolus : vos retours restent
+  bienvenus.
+- **Multijoueur local, aventure de Damso et Coco** :
+  - un ami peut être présent, ou arriver, pendant et après le recrutement ;
+  - seul l'hôte fait avancer l'histoire : proposition de Damso, escalier du grand tombeau, combat contre Nokturnus,
+    Fygg ;
+  - l'invité voit les scènes avec l'hôte et a ses propres répliques ;
+  - dans le monde de l'hôte, l'invité voit Damso et Coco à l'étang de Dracocardis comme l'hôte, même si sa propre
+    partie n'en est pas encore là ;
+  - après une défaite, Damso et Coco repartent chez les deux joueurs ;
+  - la partie de l'invité n'est jamais modifiée par l'aventure de l'hôte.
+- Images de démarrage en v1.0.3. Les sauvegardes des versions précédentes restent compatibles.
+- Patchs xdelta : `DQ9_Extended_v1.0.3_<région>.xdelta` (depuis la ROM d'origine), et mises à jour directes d'une ROM
+  Extended `DQ9_Extended_v1.0_to_v1.0.3_<région>.xdelta`, `DQ9_Extended_v1.0.1_to_v1.0.3_<région>.xdelta`,
+  `DQ9_Extended_v1.0.2_to_v1.0.3_<région>.xdelta`.
+
 ## v1.0.2 — écran blanc
 
 - **Écran blanc au démarrage** sur melonDS, Delta et les consoles en mode DS : corrigé. Le jeu vérifie maintenant
@@ -47,6 +72,30 @@ Détail complet : [README](README.md#3-les-nouveautés-de-la-v10).
 
 ## English
 
+### v1.0.3 — fixes and local multiplayer
+
+- **Red or black screen in the treasure map menu** ("Treasures recovered") after recovering a Legacy treasure:
+  fixed. The six Legacy rewards now show on the map sheets.
+- **Red screen or freeze when handing in quest 125** to Patty (quest completed, back at the inn): fixed. The memory
+  set aside for location events went from 8 to 12 KB; it was too tight with Extended's additions to the inn at that
+  point of the story.
+- **DSi and 3DS (forced DSi mode)**: loading of the extra memory module with nds-bootstrap has been fixed (in v1.0.2
+  it did not load on console). Eel has not seen any more freezes on their New 3DS with the EUR test version. This does
+  not mean that every freeze reported before is solved: your reports are still welcome.
+- **Local multiplayer, Damso and Coco's adventure**:
+  - a friend can be present, or join, during and after the recruitment;
+  - only the host moves the story forward: Damso's offer, the great tomb's stairs, the fight against Nokturnus, the
+    Fygg;
+  - the guest sees the scenes with the host and has their own lines;
+  - in the host's world, the guest sees Damso and Coco at the Wormwood Creek pond just as the host does, even if their own
+    save has not reached that point yet;
+  - after a defeat, Damso and Coco leave for both players;
+  - the guest's own save is never changed by the host's adventure.
+- Start-up images updated to v1.0.3. Saves from earlier versions stay compatible.
+- xdelta patches: `DQ9_Extended_v1.0.3_<region>.xdelta` (from the original ROM), and direct updates of an Extended ROM
+  `DQ9_Extended_v1.0_to_v1.0.3_<region>.xdelta`, `DQ9_Extended_v1.0.1_to_v1.0.3_<region>.xdelta`,
+  `DQ9_Extended_v1.0.2_to_v1.0.3_<region>.xdelta`.
+
 ### v1.0.2 — white screen
 
 - **White screen at start-up** on melonDS, Delta and consoles in DS mode: fixed. The game now checks which memory it
@@ -90,6 +139,29 @@ Full details: [README](README_EN.md#3-whats-new-in-v10).
 ---
 
 ## 日本語
+
+### v1.0.3 — 修正とローカル通信プレイ
+
+- レジェンドの宝を回収したあと、宝の地図のメニュー（回収した宝）で画面が赤や黒になる不具合を修正しました。
+  レジェンドの報酬6種類が地図の情報に表示されるようになりました。
+- クエスト125をルイーダに報告するとき（クエスト達成後、宿屋に戻ったとき）に画面が赤くなる・フリーズする不具合を
+  修正しました。場所のイベント用メモリを 8 KB から 12 KB に増やしました。物語のこの時点では、Extended で宿屋に
+  追加した内容に対して足りていませんでした。
+- **DSi・3DS（DSiモード強制）**：nds-bootstrap での追加メモリ用モジュールの読み込みを修正しました（v1.0.2 では
+  実機で読み込まれていませんでした）。Eel さんの New 3DS では、EUR のテスト版でフリーズが起きなくなりました。
+  以前に報告されたフリーズがすべて解決したという意味ではありません。引き続きご報告をお待ちしています。
+- **ローカル通信プレイ：ダムソとココの冒険**
+  - 仲間にする前も後も、友だちが同じ世界にいても、あとから来ても遊べます。
+  - 物語を進めるのはホストだけです（ダムソの誘い、墓の階段、真・ダークドレアムとの戦い、果実）。
+  - ゲストはホストと一緒に場面を見て、ゲスト用のせりふがあります。
+  - ホストの世界では、ゲスト自身の冒険がまだそこまで進んでいなくても、ホストと同じようにナザム村の池のそばに
+    ダムソとココが見えます。
+  - 負けたときは、ダムソとココが両方のプレイヤーのもとから去ります。
+  - ホストの冒険でゲスト自身のセーブデータが変わることはありません。
+- 起動画面を v1.0.3 に更新しました。以前のバージョンのセーブデータはそのまま使えます。
+- xdeltaパッチ：`DQ9_Extended_v1.0.3_<地域>.xdelta`（元のROMから）と、Extended のROMを直接更新する
+  `DQ9_Extended_v1.0_to_v1.0.3_<地域>.xdelta`、`DQ9_Extended_v1.0.1_to_v1.0.3_<地域>.xdelta`、
+  `DQ9_Extended_v1.0.2_to_v1.0.3_<地域>.xdelta`。
 
 ### v1.0.2 — 白い画面
 

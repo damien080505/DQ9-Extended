@@ -25,7 +25,7 @@ Les quêtes 118 à 120 sont données par **Aphrodia**, à **Ouadi**.
 
 | Quête | Condition | Objectif | Récompense |
 |---|---|---|---|
-| **118 Une lumière est née** | fin de l'histoire | vaincre le **Trauminator** avec un seul personnage dans l'équipe | la vocation **Héros** (remplace la Sommité) |
+| **118 Une lumière est née** | fin de l'histoire | vaincre le **Trauminator** avec un seul personnage dans l'équipe (morts compris) | la vocation **Héros** (remplace la Sommité) |
 | **119** | Héros niveau 15 ou plus | achever 5 **gardiens de pierre** avec **Éclair crépitant** | **armure de mercure** |
 | **120** | quête 119 finie, Héros niveau 40 ou plus | tuer 2 **cyclopes**, chacun d'un seul coup alors qu'il a tous ses PV, sans tension | **Livre du Héros** |
 

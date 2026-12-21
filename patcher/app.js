@@ -28,7 +28,7 @@
 		verif_rom: ['Vérification de la ROM…', 'Checking the ROM…', 'ROMを確認中…'],
 		rom_ok: ['ROM {0} reconnue : compatible ✔ — {1}', '{0} ROM recognised: compatible ✔ — {1}', '{0}のROMを確認しました：対応しています ✔ — {1}'],
 		rom_inconnue: ['Ce fichier n\'est pas une ROM de Dragon Quest IX reconnue.', 'This file is not a recognised Dragon Quest IX ROM.', 'このファイルは対応しているドラゴンクエストIXのROMではありません。'],
-		rom_differente: ['ROM {0} détectée, mais ce n\'est pas la ROM originale attendue (ROM modifiée, déjà patchée ou copie différente). Utilise une copie originale non modifiée ou ta ROM Extended v1.0 / v1.0.1.', '{0} ROM detected, but it is not the expected original ROM (modified, already patched or a different copy). Use an unmodified original copy or your Extended v1.0 / v1.0.1 ROM.', '{0}のROMですが、必要な元のROMと一致しません（改造済み・パッチ済み・別のコピー）。改造していない元のROMか Extended v1.0 / v1.0.1 のROMを使ってください。'],
+		rom_differente: ['ROM {0} détectée, mais ce n\'est pas la ROM originale attendue (ROM modifiée, déjà patchée ou copie différente). Utilise une copie originale non modifiée ou ta ROM Extended v1.0 / v1.0.1 / v1.0.2.', '{0} ROM detected, but it is not the expected original ROM (modified, already patched or a different copy). Use an unmodified original copy or your Extended v1.0 / v1.0.1 / v1.0.2 ROM.', '{0}のROMですが、必要な元のROMと一致しません（改造済み・パッチ済み・別のコピー）。改造していない元のROMか Extended v1.0 / v1.0.1 / v1.0.2 のROMを使ってください。'],
 		rom_deja: ['Cette ROM est déjà Dragon Quest IX Extended v{0}. Il n\'y a rien à faire.', 'This ROM is already Dragon Quest IX Extended v{0}. There is nothing to do.', 'このROMはすでに Dragon Quest IX Extended v{0} です。何もする必要はありません。'],
 		region_USA: ['USA (anglais, français, espagnol)', 'USA (English, French, Spanish)', '北米版（英語・フランス語・スペイン語）'],
 		region_EUR: ['Europe (anglais, français, allemand, espagnol, italien)', 'Europe (English, French, German, Spanish, Italian)', '欧州版（英語・フランス語・ドイツ語・スペイン語・イタリア語）'],
@@ -37,7 +37,7 @@
 		nom_EUR: ['européenne', 'European', '欧州版'],
 		nom_JAP: ['japonaise', 'Japanese', '日本版'],
 		err_rom: ['Choisis d\'abord ta ROM.', 'Choose your ROM first.', '先にROMを選んでください。'],
-		err_rom_ko: ['Cette ROM ne peut pas recevoir le patch automatique. Choisis une ROM originale non modifiée ou une ROM Extended v1.0 / v1.0.1.', 'This ROM can\'t take the automatic patch. Choose an unmodified original ROM or an Extended v1.0 / v1.0.1 ROM.', 'このROMには自動パッチを当てられません。改造していない元のROMか Extended v1.0 / v1.0.1 のROMを選んでください。'],
+		err_rom_ko: ['Cette ROM ne peut pas recevoir le patch automatique. Choisis une ROM originale non modifiée ou une ROM Extended v1.0 / v1.0.1 / v1.0.2.', 'This ROM can\'t take the automatic patch. Choose an unmodified original ROM or an Extended v1.0 / v1.0.1 / v1.0.2 ROM.', 'このROMには自動パッチを当てられません。改造していない元のROMか Extended v1.0 / v1.0.1 / v1.0.2 のROMを選んでください。'],
 		err_patch: ['Choisis un fichier xdelta.', 'Choose an xdelta file.', 'xdeltaファイルを選んでください。'],
 		err_mauvais_patch: ['Ce patch officiel est prévu pour la ROM originale {0}. Il ne correspond pas à cette ROM.', 'This official patch is made for the original {0} ROM. It doesn\'t match this ROM.', 'この公式パッチは{0}の元のROM用です。このROMには使えません。'],
 		err_nom: ['Ce nom contient un caractère interdit : \\ / : * ? " < > |', 'This name contains a forbidden character: \\ / : * ? " < > |', '名前に使えない文字があります：\\ / : * ? " < > |'],
@@ -140,7 +140,7 @@
 		return reg.mises_a_jour || (reg.mise_a_jour ? [reg.mise_a_jour] : []);
 	}
 	function majDepuis() {
-		// versions acceptées pour la mise à jour, forme courte : « 1.0 / v1.0.1 » (le texte ajoute le premier « v »)
+		// versions acceptées pour la mise à jour, forme courte : « 1.0 / v1.0.1 / v1.0.2 » (le texte ajoute le premier « v »)
 		var v = [];
 		if (manifeste) manifeste.regions.forEach(function (reg) {
 			listeMaj(reg).forEach(function (u) { var c = u.depuis.split(' ')[0]; if (v.indexOf(c) < 0) v.push(c); });
