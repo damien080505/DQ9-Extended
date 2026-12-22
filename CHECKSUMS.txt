@@ -1,4 +1,4 @@
-DQ9 Extended v1.0.3 — empreintes / checksums / チェックサム
+DQ9 Extended v1.0.4 — empreintes / checksums / チェックサム
 
 SHA-256
 
@@ -6,73 +6,92 @@ SHA-256
 ROM originale / original ROM / 元のROM : Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es).nds
   SHA-256 a5bbe96f69256d973c145d92e69bb8813b6f07edf28abfd9d69b9c2c75599b32
   SHA-1   c7c3014c237900c8281289b8bc76a781969b6278
-Patch : PATCHS/DQ9_Extended_v1.0.3_USA.xdelta  (27466804 octets / bytes)
-  SHA-256 67bf4529bbeb83365dfa60d010c499ff98cac0ed5f3390fce92fe429301f17e9
-ROM finale / final ROM / 完成したROM : DQ9_Extended_v1.0.3_USA.nds  (536870912 octets / bytes)
-  SHA-256 70b40e75dd3a579b29dadcc12fb0e80174b9b0a34b7402444ebd17467fe9feb5
-  SHA-1   6ad42aabdcc729ab7b13a376cd135d93b1986d89
+Patch : PATCHS/DQ9_Extended_v1.0.4_USA.xdelta  (28174785 octets / bytes)
+  SHA-256 8c9bf7b592d9b58531b820ce8d9948f4f99a2c0f30ea5609db6b1093d8b1526f
+ROM finale / final ROM / 完成したROM : DQ9_Extended_v1.0.4_USA.nds  (536870912 octets / bytes)
+  SHA-256 bbd2e6ab53f74041afdbe86991877cf59c727e09ac04d7c815b397660e1e03d2
+  SHA-1   4865f0483953cf627e5d288460da340034ffe690
 Mise à jour / update / アップデート : ROM Extended v1.0
   SHA-256 ca3d9316a210c73106b307936206410ea288a9634c417365bb567009334baabe
   SHA-1   afb58deaa3391f568748190ddd335dd6e0a6e373
-Patch : PATCHS/DQ9_Extended_v1.0_to_v1.0.3_USA.xdelta  (6199470 octets / bytes)
-  SHA-256 92f2a5708a6f27ec9e1525d3d9a133e293620727164b5a9b75558951c884a14b
+Patch : PATCHS/DQ9_Extended_v1.0_to_v1.0.4_USA.xdelta  (2555163 octets / bytes)
+  SHA-256 ccac7f13b79abf055b694f1b02bcd8609dd863403b5561c89c7d8c9ae6519e0e
 Mise à jour / update / アップデート : ROM Extended v1.0.1
   SHA-256 d7bf9c40b54b491cb2dc1003daaa242ed53d8948a1c2a624173bcabec0371c23
   SHA-1   7f1e24af8981c503a1b0fe04dfe7011c54948563
-Patch : PATCHS/DQ9_Extended_v1.0.1_to_v1.0.3_USA.xdelta  (930780 octets / bytes)
-  SHA-256 66e16340d7844a6dcb20ef316b78fa2fd1848e0f59ecda54f8f77481b7645785
+Patch : PATCHS/DQ9_Extended_v1.0.1_to_v1.0.4_USA.xdelta  (1266739 octets / bytes)
+  SHA-256 74a3438cdc368cf3b6f62d235f42a4b82f15fb674230fcefd7d57140ae4b77ca
 Mise à jour / update / アップデート : ROM Extended v1.0.2
   SHA-256 3613651cb7d6924e81466a758aed903107812c5254e8d40f9c69fa9f515e218a
   SHA-1   7fc827df3c838c66062770c8f459561f6c6a8809
-Patch : PATCHS/DQ9_Extended_v1.0.2_to_v1.0.3_USA.xdelta  (595695 octets / bytes)
-  SHA-256 785a7068a370cd10d55be84c1fe8f613e2809065924389564ae1c4a36bab7f7e
+Patch : PATCHS/DQ9_Extended_v1.0.2_to_v1.0.4_USA.xdelta  (930917 octets / bytes)
+  SHA-256 fddc7d14e1b3f042ff1266313d6e61399764b32552dccc58150647c8a5a6e579
+Mise à jour / update / アップデート : ROM Extended v1.0.3
+  SHA-256 70b40e75dd3a579b29dadcc12fb0e80174b9b0a34b7402444ebd17467fe9feb5
+  SHA-1   6ad42aabdcc729ab7b13a376cd135d93b1986d89
+Patch : PATCHS/DQ9_Extended_v1.0.3_to_v1.0.4_USA.xdelta  (698703 octets / bytes)
+  SHA-256 6f3d74d8831e21eef597fbf795b497cf7f8ba81356a6a88eb959cfee9b0deff7
 
 [EUR]
 ROM originale / original ROM / 元のROM : Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It).nds
   SHA-256 f305494b1059b2bea0b253777f660018b4cc5e74c43ac422732de6bbe7a63b1f
   SHA-1   ff761d349709f329c8ac4bd0023fdce21861e8a1
-Patch : PATCHS/DQ9_Extended_v1.0.3_EUR.xdelta  (26326807 octets / bytes)
-  SHA-256 1ab5e94f46e382edbe50faea52a605902ab6078fa67fe6e4f65102faa49b7c28
-ROM finale / final ROM / 完成したROM : DQ9_Extended_v1.0.3_EUR.nds  (536870912 octets / bytes)
-  SHA-256 522713ef426406af271b2ed5a5fba842219256fa3a9bc932738084954288072f
-  SHA-1   f22078a18e35af19dc73eb5b155170769d767b0b
+Patch : PATCHS/DQ9_Extended_v1.0.4_EUR.xdelta  (27928706 octets / bytes)
+  SHA-256 c7f9862bd95fc243640cfd1208714b727c292bd569d3d1e6499b9e900e40aaa6
+ROM finale / final ROM / 完成したROM : DQ9_Extended_v1.0.4_EUR.nds  (536870912 octets / bytes)
+  SHA-256 e0dbe80b28bda3e1a221f834d5f657ab5c0f15c7c6ec0e2d9e767c72a8ba66de
+  SHA-1   be6b834e0d301cd650b0dffc5f74545461055db4
 Mise à jour / update / アップデート : ROM Extended v1.0
   SHA-256 17a4f7adbc4b9f751067d4dcdd3098c1c3a5dc26559be2015e515f3e7f16c706
   SHA-1   04ca7df5799f3726db55332a106db7bbcb1f5d18
-Patch : PATCHS/DQ9_Extended_v1.0_to_v1.0.3_EUR.xdelta  (6458251 octets / bytes)
-  SHA-256 93e9c68bfa5baba0eacb9175638c26bc4382b57718da0e2ed7c57d5a543dfffc
+Patch : PATCHS/DQ9_Extended_v1.0_to_v1.0.4_EUR.xdelta  (2543586 octets / bytes)
+  SHA-256 3c5a9d560d3a20b41a5a57e22a595d8f3e39dae3c0c7d1a6dc258c864b7e159b
 Mise à jour / update / アップデート : ROM Extended v1.0.1
   SHA-256 e820f84cf620bbcff2949aaf073dae9993c3750ba36a2c8f97e5172939ab40ce
   SHA-1   e84a1a63f0fec2055a8cd05ab29d394d834cfb3b
-Patch : PATCHS/DQ9_Extended_v1.0.1_to_v1.0.3_EUR.xdelta  (945204 octets / bytes)
-  SHA-256 f750ec59088ce504abc6dab6d0da69a85568732d82a3e3137c1f1332f7c403fe
+Patch : PATCHS/DQ9_Extended_v1.0.1_to_v1.0.4_EUR.xdelta  (1266387 octets / bytes)
+  SHA-256 08cc3fc574f262cb03e67f7c4c29d1bed074082ac8ef848760488b01abba263e
 Mise à jour / update / アップデート : ROM Extended v1.0.2
   SHA-256 b8ef0130e4eaaf2457970bd5836a793de4b22cb7d71b85a88222005ea8011370
   SHA-1   44090ba0d2a46308057047dc72f5d74605700770
-Patch : PATCHS/DQ9_Extended_v1.0.2_to_v1.0.3_EUR.xdelta  (613553 octets / bytes)
-  SHA-256 e1348b01a4c5f74618d6fa13991601c145567da3e268edbe0dde738705dee82d
+Patch : PATCHS/DQ9_Extended_v1.0.2_to_v1.0.4_EUR.xdelta  (930486 octets / bytes)
+  SHA-256 d3b0d59b3a81dc9ef64d15b7137ae6bcf7131f4058bbfbd6773c837bf49233c3
+Mise à jour / update / アップデート : ROM Extended v1.0.3
+  SHA-256 522713ef426406af271b2ed5a5fba842219256fa3a9bc932738084954288072f
+  SHA-1   f22078a18e35af19dc73eb5b155170769d767b0b
+Patch : PATCHS/DQ9_Extended_v1.0.3_to_v1.0.4_EUR.xdelta  (698344 octets / bytes)
+  SHA-256 3f3b3a07ec638fcdb267f8464376075bdf4b1b66d64ab72b968a4a2173146fe2
 
 [JAP]
 ROM originale / original ROM / 元のROM : Dragon Quest IX - Hoshizora no Mamoribito (Japan).nds
   SHA-256 b7a7f82f9da6f5bd08b5ae436d67cbde020f15e79534e0d34853201cd24d775d
   SHA-1   4b219246c06343ad56cedfb183ea3bd737776eda
-Patch : PATCHS/DQ9_Extended_v1.0.3_JAP.xdelta  (23312679 octets / bytes)
-  SHA-256 f6abf4f6d382b0f1b43c8e50b33e8e1f928185810166103328ce0ebacd90a315
-ROM finale / final ROM / 完成したROM : DQ9_Extended_v1.0.3_JAP.nds  (536870912 octets / bytes)
-  SHA-256 4ef92b43b44434d129fc21c604d1564ec3944fcf40aa7c5282cf97e792f7f721
-  SHA-1   3408fd49dbf5f4bdd2a3e90800bbc497820113fe
+Patch : PATCHS/DQ9_Extended_v1.0.4_JAP.xdelta  (18196337 octets / bytes)
+  SHA-256 bcdd37bbe2db1cfe65657257728c2ef0eff4297df7da6385e46ce64b234245d7
+ROM finale / final ROM / 完成したROM : DQ9_Extended_v1.0.4_JAP.nds  (536870912 octets / bytes)
+  SHA-256 b1f389dd2d64877ecffac08631efb86211813dc5dded5f32297a47ac014b74e1
+  SHA-1   7804a3b33df0a4a34f075f35a69bd6c31881c94a
 Mise à jour / update / アップデート : ROM Extended v1.0
   SHA-256 f151bf632f2a611a34b986124cf5d3e7a6ccc3902b10587cfe9518d1aa48d8ee
   SHA-1   3e1eced54cfbafad37ea5426a7c3b32314381942
-Patch : PATCHS/DQ9_Extended_v1.0_to_v1.0.3_JAP.xdelta  (9504542 octets / bytes)
-  SHA-256 ee05bf33d06cb9b1fe79099bf3c8f596073c6339a647473d87fda41fafee1955
+Patch : PATCHS/DQ9_Extended_v1.0_to_v1.0.4_JAP.xdelta  (2197311 octets / bytes)
+  SHA-256 264ed01d9224f2a2319ed3bfbc3429fcf6cfd76d566f3a3ca6dc2ee45be0641b
 Mise à jour / update / アップデート : ROM Extended v1.0.1
   SHA-256 aee317b27ae91e637030de804e547a495bc7c7029a710d2ab78980ec101ab93e
   SHA-1   e87f13151b3daba91819038095e144044fc83b2a
-Patch : PATCHS/DQ9_Extended_v1.0.1_to_v1.0.3_JAP.xdelta  (975251 octets / bytes)
-  SHA-256 b7daadff4830b73eae15b0cea5f74590454e71d149296c551c1eb5cdca9d8d22
+Patch : PATCHS/DQ9_Extended_v1.0.1_to_v1.0.4_JAP.xdelta  (981187 octets / bytes)
+  SHA-256 e757e90cca407dea87f06a2aab6ce62ab0c995e709fa8a5955999aa36a9a263e
 Mise à jour / update / アップデート : ROM Extended v1.0.2
   SHA-256 80d81072963adf3dca8f1e856d6f36440030541b2246b2da7ff6d955ce81a045
   SHA-1   bae43f3574a331f5963a90b2fb48f9c536a395f1
-Patch : PATCHS/DQ9_Extended_v1.0.2_to_v1.0.3_JAP.xdelta  (638220 octets / bytes)
-  SHA-256 43948a1e4ac0b32c9283cb869c4fb376b2ed95543787ef4a68a87e4cf3e576c3
+Patch : PATCHS/DQ9_Extended_v1.0.2_to_v1.0.4_JAP.xdelta  (644284 octets / bytes)
+  SHA-256 ef1288d4f2e98dbbcce1a17b1d9d390f297cfe87c3f95cd08bf7bb581b993511
+Mise à jour / update / アップデート : ROM Extended v1.0.3
+  SHA-256 4ef92b43b44434d129fc21c604d1564ec3944fcf40aa7c5282cf97e792f7f721
+  SHA-1   3408fd49dbf5f4bdd2a3e90800bbc497820113fe
+Patch : PATCHS/DQ9_Extended_v1.0.3_to_v1.0.4_JAP.xdelta  (412771 octets / bytes)
+  SHA-256 9f5936a3417e1d779c57890b7ab5a337cadf5c2fe9c7273c3f1f7dfa34c63d96
+
+[Installateur Windows / Windows installer / Windows版インストーラー]
+INSTALLATEUR/DQ9 Extended Patcher.exe  (89828864 octets / bytes)
+  SHA-256 dd47719b366976e7c2541b534c073002b69615ac9f306052c721a0d681451d26

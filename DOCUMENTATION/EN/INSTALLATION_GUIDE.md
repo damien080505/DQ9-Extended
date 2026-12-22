@@ -1,10 +1,10 @@
 [Français](../FR/GUIDE_INSTALLATION.md) | **English** | [日本語](../JP/INSTALL_GUIDE_JP.md) · [Back to the README](../../README_EN.md)
 
-# Dragon Quest IX Extended v1.0.3 installation guide
+# Dragon Quest IX Extended v1.0.4 installation guide
 
 ## What you need
 
-- Your **original, unmodified** Dragon Quest IX ROM: USA, Europe or Japan (or your **Extended v1.0, v1.0.1 or v1.0.2** ROM to update
+- Your **original, unmodified** Dragon Quest IX ROM: USA, Europe or Japan (or your **Extended v1.0, v1.0.1, v1.0.2 or v1.0.3** ROM to update
   it: the installer selects "Update" automatically; your save stays valid)
   ([exact list](../../README_EN.md#2-which-rom-do-i-need)).
 - One of the four install methods ([README, part 1](../../README_EN.md#1-download-and-install)).
@@ -94,7 +94,7 @@ are kept.
 | Message or problem | Solution |
 |---|---|
 | "not the expected original ROM" | Your ROM is modified, already patched or different. Use the original ROM from the list. |
-| "already Dragon Quest IX Extended v1.0.3" | Your ROM is already up to date: there is nothing to do. |
+| "already Dragon Quest IX Extended v1.0.4" | Your ROM is already up to date: there is nothing to do. |
 | "already exists" | The installer never replaces a file. Choose another name or delete the old file yourself. |
 | "Not enough memory" | Close other programs or tabs, then try again. On a phone, use a computer. |
 | Windows blocks the program | **More info**, then **Run anyway**. Or use the online installer. |

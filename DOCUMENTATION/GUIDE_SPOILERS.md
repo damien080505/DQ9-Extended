@@ -87,6 +87,72 @@ personnage le dit et la quête reste en cours, sans rien perdre.
 **À savoir :** après le départ de Damso et Coco, les monstres de la zone du palais réapparaissent quand on quitte la
 zone et qu'on y revient ([problèmes connus](../KNOWN_ISSUES.md)).
 
+### 6. La réponse de Psaro (v1.0.4)
+
+**Condition :** quête **39** terminée. **Quête 188.** Il faut une place libre dans la liste des cartes au trésor pour la récompense.
+
+1. **Kilimagmaro**, sur le grand pont : un inconnu regarde le vide, de dos. C'est **Psaro**. Il cherche quelqu'un
+   qui puisse voir ceux qui ne sont plus là, et comprend que tu en es capable. Il voudrait retrouver **Rose**, la femme qu'il
+   aimait. La dernière fois qu'il l'a vue, elle lui a demandé de rester ; il ne lui a jamais répondu. Accepte la quête.
+   Il te confie sa réponse : « J'aurais dû rester. »
+2. **Port Ehcep, la nuit** : Rose aimait la mer. Son âme est sur le rivage, et seulement de nuit. Parle-lui pour lui transmettre
+   le message ; la scène se termine par son départ.
+3. **Retour au Kilimagmaro** : rapporte à Psaro la réponse de Rose. Il te parle d'**Aamon**, qui a fait tuer Rose, et te remet
+   la **carte d'Aamon**, niveau 1. La quête est terminée : sa bulle devient blanche quand tu quittes l'endroit et que tu reviens.
+4. **Antre d'Aamon** : choisis sa carte dans le menu des cartes au trésor, va à l'endroit indiqué et bats-le.
+5. **Carte d'Estark l'Enseveli** : fais monter le niveau de la carte d'Aamon en lui donnant l'expérience du combat après chaque
+   victoire. Du niveau **57 à 90**, Aamon peut laisser la carte d'Estark (2 à 7 % de chances, au mieux du niveau 81 au
+   niveau 90). Ne dépasse pas le niveau 90 avant de l'avoir : ensuite, il ne la donne plus.
+
+- Si tu refuses, Psaro refait sa proposition. Avec Damso et Coco dans l'équipe, la quête ne peut pas être acceptée.
+- Si ta liste de cartes est pleine, le jeu te le dit et la quête reste en cours : libère une place et reviens le voir, il te
+  donnera la carte sans refaire toute la scène.
+
+### 7. Aamon et Estark l'Enseveli (v1.0.4)
+
+Comme les autres boss Legacy, ils donnent **toujours une mini médaille**.
+
+| | **Aamon** | **Estark l'Enseveli** |
+|---|---|---|
+| Carte | quête 188 | en battant Aamon niv. 57 à 90 |
+| PV (niv. 1 → 99) | 12 700 → 27 300 | 14 700 → 29 500 |
+| Attaque | 940 → 1 520 | 790 → 1 570 |
+| Défense | 600 → 890 | 570 → 900 |
+| Agilité | 280 → 450 | 290 → 460 |
+| Attaques par tour | 2, puis 3 (niv. 41) et 4 (niv. 80) | 2, puis 3 (niv. 34) et 4 (niv. 63) |
+
+**Attaques d'Aamon :** attaque, Mégaglace, Mégaélec, Mégaprotection et Perturbonde dès le niveau 1 ; Kill (5), Haleine
+fraîche (10), Tout feu tout flamme (16), Superkill (22, remplace Kill), Gigaglace (28, remplace Mégaglace), Souffle
+gla-glacial (34), Miroir magique (39), Gigaélec (41, remplace Mégaélec), Décuplo (52), Psychocanalisation (66), Mégakill (91,
+remplace Superkill). À la moitié de ses PV, il pousse un rugissement de rage.
+
+**Attaques d'Estark l'Enseveli :** attaque, Souffle ardent, Gigaflamme, Mégabang et Perturbonde dès le niveau 1 ; Souffle
+gla-glacial (8), Tout feu tout flamme (16, remplace Souffle ardent), Tension (28), Gigabang (34, remplace Mégabang), Gigagash
+(41), Mégaprotection (55), **Flash éblouissant** (78, peut aveugler), **Concentration** (90, attaque, défense et agilité ×1,5,
+non cumulable).
+
+| Niveau | Aamon | Estark l'Enseveli |
+|---|---|---|
+| 1-3 | soluté sacré 7 % | soluté sacré 10 % |
+| 4-8 | soluté sacré 10 % | soluté sacré 12 % |
+| 9-15 | soluté sacré 15 % | soluté sacré 15 % |
+| 16-25 | chronocristal 7 % | chronocristal 10 % |
+| 26-40 | chronocristal 10 % | chronocristal 12 % |
+| 41-56 | chronocristal 15 % | chronocristal 15 % |
+| 57-68 | **carte d'Estark l'Enseveli** 2 % | agate d'évolution 2 % |
+| 69-80 | **carte d'Estark l'Enseveli** 3 % | agate d'évolution 3 % |
+| 81-90 | **carte d'Estark l'Enseveli** 7 % | agate d'évolution 5 % |
+| 91-99 | **agate d'évolution pure** 3 % | **agate d'évolution pure** 5 % |
+
+| Niveau | Orbe d'Aamon | Orbe d'Estark l'Enseveli |
+|---|---|---|
+| 1-8 | verte 10 % | violette 10 % |
+| 9-25 | rouge 11 % | jaune 11 % |
+| 26-56 | bleue 12 % | rouge 12 % |
+| 57-80 | argentée 13 % | verte 13 % |
+| 81-90 | noire 14 % | blanche 14 % |
+| 91-99 | blanche 15 % | noire 15 % |
+
 ---
 
 ## English
@@ -174,6 +240,70 @@ and the quest stays in progress, with nothing lost.
 **Good to know:** after Damso and Coco leave, the monsters of the palace area come back when you leave the area and
 return ([known issues](../KNOWN_ISSUES.md#english)).
 
+### 6. Psaro's Answer (v1.0.4)
+
+**Requirement:** quest **39** done. **Quest 188.** You need one free slot in the treasure map list for the reward.
+
+1. **Upover**, on the great bridge: a stranger stares into the void, his back to you. This is **Psaro**. He is looking for
+   someone who can see those who are no longer with us, and realises that you can. He wants to find **Rose**, the woman he loved.
+   The last time he saw her, she asked him to stay; he never answered. Accept the quest.
+   He gives you his answer to carry: "I should have stayed."
+2. **Porth Llaffan, at night**: Rose loved the sea. Her soul is on the shore, and only at night. Talk to her to pass on the
+   message; the scene ends with her departure.
+3. **Back to Upover**: bring Rose's answer to Psaro. He tells you about **Aamon**, who had Rose killed, and gives you the
+   **Aamon Map**, level 1. The quest is complete: his speech bubble turns white once you leave the area and come back.
+4. **Aamon's lair**: pick his map in the treasure map menu, go to the spot it shows and beat him.
+5. **Entombed Estark Map**: raise the level of Aamon's map by giving it the experience from the battle after each win. From
+   level **57 to 90**, Aamon can drop Estark's map (2 to 7% chance, best from level 81 to 90). Don't go past level 90 before you
+   have it: after that he no longer drops it.
+
+- If you refuse, Psaro makes his offer again. With Damso and Coco in the party, the quest can't be accepted.
+- If your map list is full, the game tells you and the quest stays in progress: free a slot and come back to him; he gives you
+  the map without replaying the whole scene.
+
+### 7. Aamon and Estark the Entombed (v1.0.4)
+
+Like the other Legacy bosses, they **always drop a mini medal**.
+
+| | **Aamon** | **Estark the Entombed** |
+|---|---|---|
+| Map | quest 188 | by beating Aamon at lv. 57 to 90 |
+| HP (lv. 1 → 99) | 12,700 → 27,300 | 14,700 → 29,500 |
+| Attack | 940 → 1,520 | 790 → 1,570 |
+| Defence | 600 → 890 | 570 → 900 |
+| Agility | 280 → 450 | 290 → 460 |
+| Attacks per turn | 2, then 3 (lv. 41) and 4 (lv. 80) | 2, then 3 (lv. 34) and 4 (lv. 63) |
+
+**Aamon's attacks:** attack, Kacrack, Kazam, Kabuff and Disruptive Wave from level 1; Whack (5), Sweet Breath (10), Hellfire
+(16), Thwack (22, replaces Whack), Kacrackle (28, replaces Kacrack), C-C-Cold Breath (34), Magic Mirror (39), Kazammle (41,
+replaces Kazam), Oomph (52), Channel Anger (66), Kathwack (91, replaces Thwack). At half HP, he lets out a roar of rage.
+
+**Estark the Entombed's attacks:** attack, scorching breath, Kafrizzle, Kaboom and Disruptive Wave from level 1; C-C-Cold Breath
+(8), Hellfire (16, replaces the scorching breath), Psyche Up (28), Kaboomle (34, replaces Kaboom), Gigagash (41), Kabuff (55),
+**Dazzling Flash** (78, can blind), **Concentration** (90, attack, defence and agility ×1.5, does not stack).
+
+| Level | Aamon | Estark the Entombed |
+|---|---|---|
+| 1-3 | sainted soma 7% | sainted soma 10% |
+| 4-8 | sainted soma 10% | sainted soma 12% |
+| 9-15 | sainted soma 15% | sainted soma 15% |
+| 16-25 | chronocrystal 7% | chronocrystal 10% |
+| 26-40 | chronocrystal 10% | chronocrystal 12% |
+| 41-56 | chronocrystal 15% | chronocrystal 15% |
+| 57-68 | **Entombed Estark Map** 2% | agate of evolution 2% |
+| 69-80 | **Entombed Estark Map** 3% | agate of evolution 3% |
+| 81-90 | **Entombed Estark Map** 7% | agate of evolution 5% |
+| 91-99 | **pure agate of evolution** 3% | **pure agate of evolution** 5% |
+
+| Level | Aamon's orb | Estark's orb |
+|---|---|---|
+| 1-8 | green 10% | purple 10% |
+| 9-25 | red 11% | yellow 11% |
+| 26-56 | blue 12% | red 12% |
+| 57-80 | silver 13% | green 13% |
+| 81-90 | black 14% | white 14% |
+| 91-99 | white 15% | black 15% |
+
 ---
 
 ## 日本語
@@ -257,3 +387,66 @@ return ([known issues](../KNOWN_ISSUES.md#english)).
 
 **ご注意：** ダムソとココが去ったあと、城のまわりのモンスターは、いったんエリアを出て戻ると再び現れます
 （[既知の不具合](../KNOWN_ISSUES.md#日本語)）。
+
+### 6. ピサロのこたえ（v1.0.4）
+
+**条件：** クエスト **39** をクリア。**クエスト188**。ほうびを受け取るには、宝の地図のリストに空きが1つ必要です。
+
+1. **ドミールの里** の大きな橋：見知らぬ男が背を向けて立っています。**ピサロ** です。もうこの世にいない者が
+   見える人を探していて、あなたにその力があると気づき、愛した女性 **ロザリー** を探してほしいと頼みます。最後に会ったとき、彼女は「ここにいてほしい」と言いましたが、彼は
+   何も答えませんでした。そのこたえを届けてほしいのです。クエストを受けましょう。
+2. **夜のツォの浜**：ロザリーは海が好きでした。彼女の魂は夜だけ浜辺にいます。話しかけて伝言を届けると、彼女は旅立ちます。
+3. **ドミールの里に戻る**：ロザリーの返事をピサロに伝えます。ピサロはロザリーを殺させた **エビルプリースト** の話をして、
+   **エビルプリーストの地図** Lv1 をくれます。これでクエストクリアです。場所を離れて戻ると、ふきだしが白くなります。
+4. **エビルプリーストのすみか**：宝の地図メニューで地図を選び、示された場所へ行って倒しましょう。
+5. **うもれエスタークの地図**：勝つたびに戦闘の経験値をエビルプリーストの地図に与えて、レベルを上げます。Lv**57〜90** の
+   エビルプリーストは、エスタークの地図を落とすことがあります（2〜7%、Lv81〜90が最も高い）。手に入れる前にLv90を
+   超えないようにしましょう。それ以降は落としません。
+
+- 断っても、ピサロはもう一度頼んできます。ダムソとココが仲間にいるあいだは受けられません。
+- 地図のリストがいっぱいのときは、メッセージが出て、クエストは続いたままです。空きを作ってから話しかけると、同じ場面を
+  くり返さずに地図をくれます。
+
+### 7. エビルプリーストとうもれエスターク（v1.0.4）
+
+ほかの伝説ボスと同じく、**必ずちいさなメダル** を落とします。
+
+| | **エビルプリースト** | **うもれエスターク** |
+|---|---|---|
+| 地図 | クエスト188 | Lv57〜90のエビルプリーストを倒す |
+| HP（Lv1 → 99） | 12700 → 27300 | 14700 → 29500 |
+| 攻撃力 | 940 → 1520 | 790 → 1570 |
+| 守備力 | 600 → 890 | 570 → 900 |
+| すばやさ | 280 → 450 | 290 → 460 |
+| 1ターンの行動回数 | 2回、Lv41から3回、Lv80から4回 | 2回、Lv34から3回、Lv63から4回 |
+
+**エビルプリーストの攻撃：** Lv1から こうげき、マヒャド、ドルモーア、スクルト、いてつくはどう。ザキ（5）、あまいいき（10）、
+れんごくかえん（16）、ザラキ（22、ザキの代わり）、マヒャデドス（28、マヒャドの代わり）、かがやくいき（34）、ミラーシールド（39）、
+ドルマドン（41、ドルモーアの代わり）、バイキルト（52）、魔力かくせい（66）、ザラキーマ（91、ザラキの代わり）。HPが半分になると
+怒りの声をあげます。
+
+**うもれエスタークの攻撃：** Lv1から こうげき、しゃくねつ、メラガイアー、イオナズン、いてつくはどう。かがやくいき（8）、
+れんごくかえん（16、しゃくねつの代わり）、ためる（28）、イオグランデ（34、イオナズンの代わり）、ギガブレイク（41）、スクルト（55）、
+**まばゆいせんこう**（78、目をくらませる）、**せいしんしゅうちゅう**（90、攻撃力・守備力・すばやさ1.5倍、重ねがけなし）。
+
+| レベル | エビルプリースト | うもれエスターク |
+|---|---|---|
+| 1-3 | 天使のソーマ 7% | 天使のソーマ 10% |
+| 4-8 | 天使のソーマ 10% | 天使のソーマ 12% |
+| 9-15 | 天使のソーマ 15% | 天使のソーマ 15% |
+| 16-25 | ときのすいしょう 7% | ときのすいしょう 10% |
+| 26-40 | ときのすいしょう 10% | ときのすいしょう 12% |
+| 41-56 | ときのすいしょう 15% | ときのすいしょう 15% |
+| 57-68 | **うもれエスタークの地図** 2% | しんかのひせき 2% |
+| 69-80 | **うもれエスタークの地図** 3% | しんかのひせき 3% |
+| 81-90 | **うもれエスタークの地図** 7% | しんかのひせき 5% |
+| 91-99 | **純しんかのひせき** 3% | **純しんかのひせき** 5% |
+
+| レベル | エビルプリーストのオーブ | うもれエスタークのオーブ |
+|---|---|---|
+| 1-8 | グリーンオーブ 10% | パープルオーブ 10% |
+| 9-25 | レッドオーブ 11% | イエローオーブ 11% |
+| 26-56 | ブルーオーブ 12% | レッドオーブ 12% |
+| 57-80 | シルバーオーブ 13% | グリーンオーブ 13% |
+| 81-90 | ブラックオーブ 14% | ホワイトオーブ 14% |
+| 91-99 | ホワイトオーブ 15% | ブラックオーブ 15% |

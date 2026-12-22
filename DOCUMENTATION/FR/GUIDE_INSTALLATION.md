@@ -1,10 +1,10 @@
 **Français** | [English](../EN/INSTALLATION_GUIDE.md) | [日本語](../JP/INSTALL_GUIDE_JP.md) · [Retour au README](../../README.md)
 
-# Guide d'installation de Dragon Quest IX Extended v1.0.3
+# Guide d'installation de Dragon Quest IX Extended v1.0.4
 
 ## Ce qu'il te faut
 
-- Ta ROM **originale et non modifiée** de Dragon Quest IX : USA, Europe ou Japon (ou ta ROM **Extended v1.0, v1.0.1 ou v1.0.2** pour
+- Ta ROM **originale et non modifiée** de Dragon Quest IX : USA, Europe ou Japon (ou ta ROM **Extended v1.0, v1.0.1, v1.0.2 ou v1.0.3** pour
   une mise à jour : l'installateur coche alors « Mettre à jour » tout seul ; ta sauvegarde reste valable)
   ([liste exacte](../../README.md#2-quelle-rom-utiliser-)).
 - Une des quatre méthodes d'installation ([README, partie 1](../../README.md#1-télécharger-et-installer)).
@@ -95,7 +95,7 @@ quêtes et niveaux sont gardés.
 | Message ou problème | Solution |
 |---|---|
 | « ROM différente » ou « ne correspond pas » | Ta ROM est modifiée, déjà patchée ou différente. Utilise la ROM originale de la liste. |
-| « Cette ROM est déjà Extended v1.0.3 » | Ta ROM est déjà à jour : il n'y a rien à faire. |
+| « Cette ROM est déjà Extended v1.0.4 » | Ta ROM est déjà à jour : il n'y a rien à faire. |
 | « Le fichier existe déjà » | L'installateur ne remplace jamais un fichier. Choisis un autre nom ou supprime l'ancien fichier toi-même. |
 | « Pas assez de mémoire » | Ferme d'autres programmes ou onglets, puis réessaie. Sur téléphone, utilise un ordinateur. |
 | Windows bloque le programme | **Informations complémentaires**, puis **Exécuter quand même**. Ou utilise l'installateur en ligne. |

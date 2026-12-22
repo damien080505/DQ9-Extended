@@ -2,6 +2,35 @@
 
 # Changelog
 
+## v1.0.4 — corrections et bonus
+
+> La v1.0.3 n'était pas au point, et je m'en excuse. Pour me faire pardonner, cette version apporte exceptionnellement
+> du contenu en plus des corrections.
+
+**Corrections**
+
+- **Gel dans l'auberge d'Ablithia après un combat** (fin de la quête 125) : corrigé. La v1.0.3 agrandissait la mémoire des
+  événements au chargement, mais le jeu la remettait à son ancienne taille en revenant d'un combat. Elle garde maintenant
+  ses 12 Ko, et l'auberge a retrouvé ses événements d'origine.
+- **Plantage du menu Objets** quand le curseur passe sur Damso ou Coco : corrigé. Ce défaut existait depuis la v1.0.
+- **Nouvelles quêtes avec Damso et Coco** : tant qu'ils sont dans l'équipe, on ne peut plus accepter de nouvelle quête. Elle
+  reste disponible après leur départ.
+
+**Bonus**
+
+- Une nouvelle quête, la **188**, avec ses personnages et ses scènes, à partir de la fin de la quête 39.
+- **Deux nouveaux boss Legacy**, avec leurs cartes au trésor (niveaux 1 à 99), leurs salles, leurs attaques et leurs butins.
+- Textes dans les six langues. Détails (spoilers) : [GUIDE_SPOILERS](DOCUMENTATION/GUIDE_SPOILERS.md#français).
+
+**Autres**
+
+- Images de démarrage en v1.0.4. Les sauvegardes des versions précédentes restent compatibles.
+- Patchs xdelta : `DQ9_Extended_v1.0.4_<région>.xdelta` (depuis la ROM d'origine), et mises à jour directes d'une ROM Extended
+  `DQ9_Extended_v1.0_to_v1.0.4_<région>.xdelta`,
+  `DQ9_Extended_v1.0.1_to_v1.0.4_<région>.xdelta`,
+  `DQ9_Extended_v1.0.2_to_v1.0.4_<région>.xdelta`,
+  `DQ9_Extended_v1.0.3_to_v1.0.4_<région>.xdelta`.
+
 ## v1.0.3 — corrections et multijoueur local
 
 - **Écran rouge ou noir dans le menu des cartes au trésor** (« Trésors récupérés ») après avoir récupéré un trésor
@@ -72,6 +101,35 @@ Détail complet : [README](README.md#3-les-nouveautés-de-la-v10).
 
 ## English
 
+### v1.0.4 — fixes and bonus
+
+> v1.0.3 wasn't ready, and I'm sorry about that. To make up for it, this version exceptionally brings extra content on top
+> of the fixes.
+
+**Fixes**
+
+- **Freeze in the Stornway inn after a battle** (end of quest 125): fixed. v1.0.3 enlarged the memory for events when
+  loading, but the game put it back to its old size when returning from a battle. It now keeps its 12 KB, and the inn has its
+  original events back.
+- **Items menu crash** when the cursor moves onto Damso or Coco: fixed. This fault had been there since v1.0.
+- **New quests with Damso and Coco**: while they are in the party, new quests can no longer be accepted. They stay available
+  after the two of them leave.
+
+**Bonus**
+
+- A new quest, **188**, with its own characters and scenes, available once quest 39 is done.
+- **Two new Legacy bosses**, with their treasure maps (levels 1 to 99), rooms, attacks and drops.
+- Texts in all six languages. Details (spoilers): [GUIDE_SPOILERS](DOCUMENTATION/GUIDE_SPOILERS.md#english).
+
+**Other**
+
+- Start-up images updated to v1.0.4. Saves from earlier versions stay compatible.
+- xdelta patches: `DQ9_Extended_v1.0.4_<region>.xdelta` (from the original ROM), and direct updates of an Extended ROM
+  `DQ9_Extended_v1.0_to_v1.0.4_<region>.xdelta`,
+  `DQ9_Extended_v1.0.1_to_v1.0.4_<region>.xdelta`,
+  `DQ9_Extended_v1.0.2_to_v1.0.4_<region>.xdelta`,
+  `DQ9_Extended_v1.0.3_to_v1.0.4_<region>.xdelta`.
+
 ### v1.0.3 — fixes and local multiplayer
 
 - **Red or black screen in the treasure map menu** ("Treasures recovered") after recovering a Legacy treasure:
@@ -139,6 +197,33 @@ Full details: [README](README_EN.md#3-whats-new-in-v10).
 ---
 
 ## 日本語
+
+### v1.0.4 — 修正とおまけ
+
+> v1.0.3は完成度が足りませんでした。申し訳ありません。おわびとして、今回は特別に、修正に加えて新しい内容も入れました。
+
+**修正**
+
+- **戦闘のあとセントシュタインの宿屋でフリーズする** 不具合（クエスト125の終わり）を修正しました。v1.0.3では読み込み時に
+  イベント用メモリを増やしていましたが、戦闘から戻ると元の大きさに戻っていました。今は 12 KB のまま保たれ、宿屋の
+  イベントも元の内容に戻しました。
+- カーソルがダムソやココに移ると **どうぐメニューで止まる** 不具合を修正しました。v1.0からあった不具合です。
+- **ダムソとココが仲間のときの新しいクエスト**：ふたりがいるあいだは新しいクエストを受けられません。別れたあとに受けられます。
+
+**おまけ**
+
+- 新しいクエスト **188**。専用のキャラクターと場面があり、クエスト39のクリア後に受けられます。
+- **2体の新しい伝説ボス**。宝の地図（Lv1〜99）、部屋、攻撃、落とすものも専用です。
+- 6言語に対応。くわしくは（ネタバレ）：[GUIDE_SPOILERS](DOCUMENTATION/GUIDE_SPOILERS.md#日本語)。
+
+**その他**
+
+- 起動画面を v1.0.4 に更新しました。以前のバージョンのセーブデータはそのまま使えます。
+- xdeltaパッチ：`DQ9_Extended_v1.0.4_<地域>.xdelta`（元のROMから）と、Extended のROMを直接更新する
+  `DQ9_Extended_v1.0_to_v1.0.4_<地域>.xdelta`、
+  `DQ9_Extended_v1.0.1_to_v1.0.4_<地域>.xdelta`、
+  `DQ9_Extended_v1.0.2_to_v1.0.4_<地域>.xdelta`、
+  `DQ9_Extended_v1.0.3_to_v1.0.4_<地域>.xdelta`。
 
 ### v1.0.3 — 修正とローカル通信プレイ
 
