@@ -1,10 +1,10 @@
 [Français](README.md) | [English](README_EN.md) | **日本語**
 
-# Dragon Quest IX Extended — v1.0.4
+# Dragon Quest IX Extended — v1.0.5
 
 [![Dragon Quest IX Extended 公式Discord](https://img.shields.io/badge/Discord-%E5%85%AC%E5%BC%8F%E3%82%B5%E3%83%BC%E3%83%90%E3%83%BC%E3%81%AB%E5%8F%82%E5%8A%A0-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/S7nBwAnvgp)
 
-![Dragon Quest IX Extended](IMAGES/banniere_v1.0.4.webp)
+![Dragon Quest IX Extended](IMAGES/banniere_v1.0.5.webp)
 
 **Dragon Quest IX Extended** は、ニンテンドーDS『ドラゴンクエストIX 星空の守り人』の無料改造（MOD）です。
 クリア後のやりこみ要素を追加します：新しい職業、新しい装備、8体の伝説ボス、新しいクエスト、そして秘密の冒険。
@@ -15,9 +15,9 @@
 > 無料・非公式のファンプロジェクトです。スクウェア・エニックス、レベルファイブ、任天堂とは関係ありません。
 > ゲームのファイルは配布していません。ご自身でお持ちのゲームのデータをお使いください。
 
-> **v1.0.4の内容：** **戦闘のあとセントシュタインの宿屋でフリーズする** 不具合（クエスト125）と、ダムソかココが仲間にいるとき **どうぐメニューで止まる** 不具合を修正し、思いがけないおまけも追加しました（すぐ下をご覧ください）。**以前のバージョンからの内容：** レジェンドの宝を回収したあとの宝の地図メニュー、**DSi・3DS**（DSiモード強制）での追加メモリ用モジュール、**ダムソとココの冒険のローカル通信プレイ**、melonDS、Delta、DSモードでの起動時の白い画面。ROMは512MBです。以前のバージョンのセーブデータはそのまま使えます。v1.0をお持ちの方は [v1.0からのアップデート](#v10からのアップデート) をご覧ください。v1.0.1・v1.0.2・v1.0.3をお持ちの方は [v1.0.1・v1.0.2・v1.0.3のROMのアップデート](#v101v102v103のromのアップデート) をご覧ください。くわしくは [CHANGELOG](CHANGELOG.md#日本語)。
+> **v1.0.5の内容：** 修正のみです。**DSi・3DS** の一部の場面で **画面が黒いまま止まる** 不具合、クエスト183のあとに **ダムソとココ** が出発をさそわない不具合、**錬金レシピ** がいっぱいになると新しいレシピが記録されない不具合を修正しました。本編の回想シーンで **エルギオス** の姿が正しく表示されるようになり（別のキャラクターが代わりに表示されていました）、クエストのリストがいっぱいのときに **クエスト185・186・187** が失われなくなりました。ドイツ語のボスの名前4つも修正しました。**v1.0.4の内容：** **戦闘のあとセントシュタインの宿屋でフリーズする** 不具合（クエスト125）と、ダムソかココが仲間にいるとき **どうぐメニューで止まる** 不具合を修正し、思いがけないおまけも追加しました（すぐ下をご覧ください）。**以前のバージョンからの内容：** レジェンドの宝を回収したあとの宝の地図メニュー、**DSi・3DS**（DSiモード強制）での追加メモリ用モジュール、**ダムソとココの冒険のローカル通信プレイ**、melonDS、Delta、DSモードでの起動時の白い画面。ROMは512MBです。以前のバージョンのセーブデータはそのまま使えます。v1.0をお持ちの方は [v1.0からのアップデート](#v10からのアップデート) をご覧ください。v1.0.1・v1.0.2・v1.0.3・v1.0.4をお持ちの方は [v1.0.1・v1.0.2・v1.0.3・v1.0.4のROMのアップデート](#v101v102v103v104のromのアップデート) をご覧ください。くわしくは [CHANGELOG](CHANGELOG.md#日本語)。
 
-> 🎁 **今回のアップデートについて**
+> 🎁 **v1.0.4について**
 >
 > v1.0.3は完成度が足りませんでした。直したつもりの宿屋で、先に進めなくなった方がいました。申し訳ありません。
 > そして、報告してくださったみなさん、ありがとうございます。
@@ -43,21 +43,21 @@
 
 ## 1. ダウンロードとインストール
 
-4つの方法から選べます。元のROMからでも Extended v1.0／v1.0.1／v1.0.2／v1.0.3 のROMからでも、どの方法でもまったく同じROMができます。
+4つの方法から選べます。元のROMからでも Extended v1.0／v1.0.1／v1.0.2／v1.0.3／v1.0.4 のROMからでも、どの方法でもまったく同じROMができます。
 
 | 方法 | おすすめ | リンク |
 |---|---|---|
 | **1. Windows版インストーラー** | PCでいちばん簡単 | [DQ9 Extended Patcher.exe](INSTALLATEUR/DQ9%20Extended%20Patcher.exe) |
 | **2. オンライン版インストーラー** | インストール不要、パソコンで使える | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) |
 | **3. オンライン版インストーラー（省メモリ）** | スマートフォン、タブレット、RAMの少ない端末（時間がかかります） | [省メモリモード](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) |
-| **4. xdeltaパッチ** | 慣れている方向け | 元のROM用：[USA](PATCHS/DQ9_Extended_v1.0.4_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.4_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.4_JAP.xdelta)<br>v1.0のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.4_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.4_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.4_JAP.xdelta)<br>v1.0.1のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.4_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.4_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.4_JAP.xdelta)<br>v1.0.2のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.4_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.4_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.4_JAP.xdelta)<br>v1.0.3のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0.3_to_v1.0.4_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.3_to_v1.0.4_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.3_to_v1.0.4_JAP.xdelta) |
+| **4. xdeltaパッチ** | 慣れている方向け | 元のROM用：[USA](PATCHS/DQ9_Extended_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.5_JAP.xdelta)<br>v1.0のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.5_JAP.xdelta)<br>v1.0.1のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.5_JAP.xdelta)<br>v1.0.2のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.5_JAP.xdelta)<br>v1.0.3のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0.3_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.3_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.3_to_v1.0.5_JAP.xdelta)<br>v1.0.4のROMのアップデート用：[USA](PATCHS/DQ9_Extended_v1.0.4_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.4_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.4_to_v1.0.5_JAP.xdelta) |
 
 すべてのファイルは [Releases](https://github.com/damien080505/DQ9-Extended/releases) ページにもあります。
 
 ### 方法1：Windows版インストーラー
 
 1. `DQ9 Extended Patcher.exe` をダウンロードします（インストール不要、そのまま起動できます）。
-2. **参照** をクリックして、元のROM、またはアップデートする Extended v1.0／v1.0.1／v1.0.2／v1.0.3 のROMを選びます。地域と、
+2. **参照** をクリックして、元のROM、またはアップデートする Extended v1.0／v1.0.1／v1.0.2／v1.0.3／v1.0.4 のROMを選びます。地域と、
    **新しくインストール**／**アップデート** の選択は自動で判別されます。
 3. *（任意）* セーブデータの名前を入力します。例：セーブが `Damso.sav` なら `Damso` と入力。
    ROMは `Damso.nds` という名前になり、エミュレーターがセーブを見つけます。
@@ -72,7 +72,7 @@
 ### 方法2：オンライン版インストーラー
 
 1. [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) を開きます。
-2. 元のROM（または Extended v1.0／v1.0.1／v1.0.2／v1.0.3 のROM）を選び、必要ならセーブデータの名前を入力して、**変換** をクリックします。
+2. 元のROM（または Extended v1.0／v1.0.1／v1.0.2／v1.0.3／v1.0.4 のROM）を選び、必要ならセーブデータの名前を入力して、**変換** をクリックします。
 3. ROMが自動でダウンロードされます。もう一度ダウンロードするボタンもあります。
 
 処理はすべてブラウザ内で行われ、ROMがインターネットに送られることはありません。最新のブラウザと約3GBの空き
@@ -88,11 +88,11 @@
 
 ### 方法4：xdeltaパッチ
 
-お使いの地域のパッチを、元のROMに当ててください（アップデート用パッチは Extended v1.0／v1.0.1／v1.0.2／v1.0.3 のROMに当てます）。ツールは xdelta3、Delta Patcher、
+お使いの地域のパッチを、元のROMに当ててください（アップデート用パッチは Extended v1.0／v1.0.1／v1.0.2／v1.0.3／v1.0.4 のROMに当てます）。ツールは xdelta3、Delta Patcher、
 [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/) など、お好きなものでかまいません。
 
 ```
-xdelta3 -d -s "元のROM.nds" DQ9_Extended_v1.0.4_JAP.xdelta DQ9_Extended_v1.0.4_JAP.nds
+xdelta3 -d -s "元のROM.nds" DQ9_Extended_v1.0.5_JAP.xdelta DQ9_Extended_v1.0.5_JAP.nds
 ```
 
 完成したROMのチェックサムを [CHECKSUMS.txt](CHECKSUMS.txt) と比べてください。
@@ -100,19 +100,20 @@ xdelta3 -d -s "元のROM.nds" DQ9_Extended_v1.0.4_JAP.xdelta DQ9_Extended_v1.0.4
 ### v1.0からのアップデート
 
 - 改造していない **Extended v1.0** のROMを、Windows版またはオンライン版のインストーラーで開いてください。
-  **Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 のROMをアップデート** が自動で選ばれます。xdeltaの場合は
-  `DQ9_Extended_v1.0_to_v1.0.4_<地域>.xdelta` を使います。
+  **Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 のROMをアップデート** が自動で選ばれます。xdeltaの場合は
+  `DQ9_Extended_v1.0_to_v1.0.5_<地域>.xdelta` を使います。
 - 元のROMからでもかまいません。結果はまったく同じです。
 - **v1.0のセーブデータはそのまま使えます。** 新しいROMにセーブデータと同じ名前を付けてください（インストーラーの
   手順3）。インストーラーはファイルを上書きしません。同じフォルダーに同じ名前のv1.0のROMがある場合は、別のフォルダー
   を選び、古いROMはご自身で置き換えてください。
 - DSi・3DSでは **DSiモード（強制）** の設定のままにしてください（4章）。念のため、先にセーブデータをコピーしておいてください。
 
-### v1.0.1・v1.0.2・v1.0.3のROMのアップデート
+### v1.0.1・v1.0.2・v1.0.3・v1.0.4のROMのアップデート
 
-- 改造していない **Extended v1.0.1**、**v1.0.2** または **v1.0.3** のROMを、Windows版またはオンライン版のインストーラーで開いて
-  ください。アップデートが自動で選ばれます。xdeltaの場合は `DQ9_Extended_v1.0.1_to_v1.0.4_<地域>.xdelta`、
-  `DQ9_Extended_v1.0.2_to_v1.0.4_<地域>.xdelta`、`DQ9_Extended_v1.0.3_to_v1.0.4_<地域>.xdelta` のうち、お使いのバージョンのものを使います。
+- 改造していない **Extended v1.0.1**、**v1.0.2**、**v1.0.3** または **v1.0.4** のROMを、Windows版またはオンライン版のインストーラーで開いて
+  ください。アップデートが自動で選ばれます。xdeltaの場合は `DQ9_Extended_v1.0.1_to_v1.0.5_<地域>.xdelta`、
+  `DQ9_Extended_v1.0.2_to_v1.0.5_<地域>.xdelta`、`DQ9_Extended_v1.0.3_to_v1.0.5_<地域>.xdelta`、
+  `DQ9_Extended_v1.0.4_to_v1.0.5_<地域>.xdelta` のうち、お使いのバージョンのものを使います。
 - **セーブデータはそのまま使えます。** ROMの名前については上と同じです。
 
 ### インストール解説動画
@@ -125,9 +126,9 @@ xdelta3 -d -s "元のROM.nds" DQ9_Extended_v1.0.4_JAP.xdelta DQ9_Extended_v1.0.4
 
 | 地域 | 元のROM | ゲームの言語 | パッチ |
 |---|---|---|---|
-| 北米版 | Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es) | 英語・フランス語・スペイン語 | `DQ9_Extended_v1.0.4_USA.xdelta` |
-| 欧州版 | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) | 英語・フランス語・ドイツ語・スペイン語・イタリア語 | `DQ9_Extended_v1.0.4_EUR.xdelta` |
-| 日本版 | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | 日本語 | `DQ9_Extended_v1.0.4_JAP.xdelta` |
+| 北米版 | Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es) | 英語・フランス語・スペイン語 | `DQ9_Extended_v1.0.5_USA.xdelta` |
+| 欧州版 | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) | 英語・フランス語・ドイツ語・スペイン語・イタリア語 | `DQ9_Extended_v1.0.5_EUR.xdelta` |
+| 日本版 | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | 日本語 | `DQ9_Extended_v1.0.5_JAP.xdelta` |
 
 元のROMと完成したROMのチェックサムは [CHECKSUMS.txt](CHECKSUMS.txt) にあります。
 
@@ -198,10 +199,20 @@ Extendedで追加したテキストは、すべてゲームの6言語に翻訳�
 
 - **ふくろの拡張**：どうぐ 200（元は152）、だいじなもの 110（94）、武器 304（272）、盾 64（48）、
   腕 96（80）。増えた分もセーブに記録されます。
-- **錬金レシピ**：レシピをたくさん覚えると元のゲームが止まる不具合を修正しました。
+- **錬金レシピ**：新しいレシピに合わせて一覧を広げました。全部で471個です（元は448個）。
 - **スキル**：各スキルの能力ボーナスを正しく読むようになりました。
 - **かぶりもの**：しきのぼうし・まじんのかぶとをかぶったときの髪型を修正しました。
 - **起動画面**：起動時に、QRコード付きの紹介画面が出ます。
+
+### v1.0.5の修正
+
+- **DSi・3DSで画面が黒いまま止まる不具合**：日本版ではイザヤールやグレイナルなどの4つの場面、北米版・欧州版ではルーフィンやぬしさまなどの3つの場面が、
+  元のゲームのカートリッジの確認で止まらなくなりました。
+- **ダムソとココ**：クエスト183をクリアし、仲間に2人分の空きがあれば、必ず出発をさそいます。
+- **錬金レシピ**：錬金の大成功がレシピの場所を使わなくなり、100%にできます。
+- 本編の回想シーンで、**エルギオス** の姿が正しく表示されます（v1.0.4では別のキャラクターが表示されていました）。
+- **クエスト185・186・187**：進行中のクエストが8つあるときは、クエストが失われず、空きを作るように案内されます。
+- 欧州の言語で、ダムソとココの話し方をそろえました。ドイツ語のボスの名前4つを修正しました。
 
 ### v1.0.4の新要素
 
@@ -270,14 +281,17 @@ Delta（iPhone・iPad）では方法が異なります。同じガイドで説�
 | v1.0.4、新しいクエストと2体の新ボス（欧州版、フランス語） | Windows版 melonDS 1.1 | 物語を最初から最後まで作者がプレイ（ボスを弱くしたテスト版） |
 | v1.0.4、修正、新しいクエストと2体の新ボス（欧州版） | DSi LL、TWiLight Menu++ の **DSiモード（強制）** | すべて正常、停止なし。ボスを弱くしたテスト版（文章とアニメーションの最後の調整前）で作者が確認 |
 | v1.0.4、新しいボス（北米版・日本版） | Windows版 melonDS 1.1 | 技術的な確認（地図、会話、戦闘）。通しプレイは未実施 |
-| Windows版インストーラー（3地域、元のROM、Extended v1.0、v1.0.1、v1.0.2、v1.0.3 から） | Windows 11 | 完成版と同じROM（SHA-256一致）、選んだROMは変更なし |
-| オンライン版インストーラー（3地域の元のROMと Extended v1.0.3、v1.0 日本版、v1.0.1 欧州版、v1.0.2 北米版） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致） |
-| 省メモリモード（元の日本版ROM、Extended v1.0 日本版、v1.0.3 北米版・欧州版） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致） |
-| xdeltaパッチ（3地域、インストールと4種類のアップデート） | xdelta3 | 完成版と同じROM（SHA-256一致） |
+| v1.0.5の修正（北米版） | Windows版 melonDS 1.1 | エルギオスの回想、クエストのリストがいっぱいのとき（クエスト186）、ダムソとココとの出発、錬金レシピがいっぱいのときを、テスト版で作者が確認 |
+| v1.0.5、ぬしさまの場面の黒い画面（欧州版） | DSi LL、TWiLight Menu++ の **DSiモード（強制）** | v1.0.4では停止、v1.0.5のテスト版では最後まで進行。作者が確認済み |
+| v1.0.5（欧州版・日本版） | Windows版 melonDS 1.1 | タイトルのメニューまで起動（技術的な確認） |
+| Windows版インストーラー（3地域、元のROM、Extended v1.0、v1.0.1、v1.0.2、v1.0.3、v1.0.4 から） | Windows 11 | 完成版と同じROM（SHA-256一致）、選んだROMは変更なし |
+| オンライン版インストーラー（3地域の元のROMと Extended v1.0.4、v1.0.3 欧州版） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致） |
+| 省メモリモード（元の日本版ROM、Extended v1.0.4 欧州版） | Windows 11 の Microsoft Edge | 完成版と同じROM（SHA-256一致） |
+| xdeltaパッチ（3地域、インストールと5種類のアップデート） | xdelta3 | 完成版と同じROM（SHA-256一致） |
 | 実機：欧州版ROM（v1.0） | DSi LL、TWiLight Menu++ v27.23.0（nds-bootstrap v2.15.0）、**DSiモード（強制）** | 約1時間のプレイ（クエスト、ボス、メニュー）で問題なし、作者が確認済み |
 | iPhoneでのプレイ：欧州版ROM（v1.0） | Delta | 問題なし、作者が確認済み |
 
-**v1.0.4で確認するもの：** ローカル通信プレイと3DSでの新しいクエストと新しいボス、Delta、DeSmuME、Manic EMU での通しプレイ、実機での北米版・日本版ROM、DraStic、
+**これから確認するもの：** v1.0.5で修正したほかの場面（実機）、ローカル通信プレイと3DSでの新しいクエストと新しいボス、Delta、DeSmuME、Manic EMU での通しプレイ、実機での北米版・日本版ROM、DraStic、
 Androidスマートフォン、iPhone・iPad（通常モードと省メモリモード）、Firefox、Safari。
 
 **現在は非対応：** DS・DS Lite、DSモードまたは通常のDSiモードの TWiLight Menu++。
@@ -286,7 +300,7 @@ Androidスマートフォン、iPhone・iPad（通常モードと省メモリモ
 ## 7. 既知の問題
 
 - ゆうしゃの新しい特技のアニメーションの一部は、今後のバージョンで改善します。
-- ダムソとココが去ったあと、エリアを出て戻ると、宮殿のモンスターが再び現れます（以前のバージョンで報告。v1.0.4では未確認）。
+- ダムソとココが去ったあと、エリアを出て戻ると、宮殿のモンスターが再び現れます（以前のバージョンで報告。v1.0.5では未確認）。
 - 確認はしていますが、翻訳ミスが残っている可能性があります。
 
 最新の一覧：[KNOWN_ISSUES.md](KNOWN_ISSUES.md)。

@@ -15,7 +15,7 @@
 | **Sac agrandi** | Tout de suite : objets 200 places, objets importants 110, armes 304, boucliers 64, bras 96. |
 | **Troubadour revu** | Dès qu'on devient Troubadour : charme de l'ancienne Sommité, Gigatornade au niveau 58, nouvel arbre d'aptitudes. |
 | **Traité du Troubadour** | Obtenu comme dans le jeu d'origine. Porté dans l'inventaire personnel, il donne **Ruée vers l'or** (1 000 pièces d'or) à toute vocation. |
-| **Corrections** | Plantage de l'Alchimanach corrigé, bonus des arbres d'aptitudes corrigés. |
+| **Corrections** | Bonus des arbres d'aptitudes corrigés. |
 | **Nouvelles recettes** | Visibles dans l'Alchimanach. Elles demandent les orbes et les agates des boss Legacy (section 4). Liste : [RECETTES_ALCHIMIE](RECETTES_ALCHIMIE.md#français). |
 | **64 quêtes téléchargeables** | Chacune apparaît quand ses conditions habituelles sont remplies, dans la catégorie « Quêtes bonus ». Aucune connexion. |
 
@@ -170,7 +170,7 @@ non cumulable).
 | **Bigger bag** | Right away: items 200 slots, important items 110, weapons 304, shields 64, arms 96. |
 | **Revised Minstrel** | As soon as you become a Minstrel: the old Luminary's charm, a powerful wind spell at level 58, a new skill line. |
 | **Minstrel's Manual** | Obtained as in the original game. Carried in the personal inventory, it gives **Gold Rush** (1,000 gold coins) to every vocation. |
-| **Fixes** | Recipe book crash fixed, skill line bonuses fixed. |
+| **Fixes** | Skill line bonuses fixed. |
 | **New recipes** | Shown in the Alchemy Pot's recipe book. They need the orbs and agates of the Legacy bosses (section 4). List: [RECETTES_ALCHIMIE](RECETTES_ALCHIMIE.md#english). |
 | **64 downloadable quests** | Each one appears once its usual requirements are met, in the bonus quests category. No connection needed. |
 
@@ -320,7 +320,7 @@ replaces Kazam), Oomph (52), Channel Anger (66), Kathwack (91, replaces Thwack).
 | **ふくろの拡張** | 最初から：どうぐ200、だいじなもの110、ぶき304、たて64、うで96。 |
 | **旅芸人の見直し** | 旅芸人になればすぐ：スーパースターのみりょく、レベル58で強力な風の呪文、新しいスキル。 |
 | **旅芸人の秘伝書** | 元のゲームと同じ方法で手に入ります。各キャラクターのどうぐに持たせると、どの職業でも **ゴールドラッシュ**（1000ゴールド）が使えます。 |
-| **修正** | 錬金レシピをたくさん覚えると止まる不具合を修正、スキルのボーナスを修正。 |
+| **修正** | スキルのボーナスを修正。 |
 | **新しいレシピ** | 錬金レシピの一覧にのります。伝説ボスのオーブやひせきが必要です（4章）。一覧：[RECETTES_ALCHIMIE](RECETTES_ALCHIMIE.md#日本語)。 |
 | **配信クエスト64個** | いつもの条件を満たすと、追加クエストとして自然に現れます。通信は不要です。 |
 

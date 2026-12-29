@@ -2,6 +2,34 @@
 
 # Changelog
 
+## v1.0.5 — corrections
+
+- **Écran noir après un fondu, sur console** (DSi et 3DS) : corrigé dans les scènes du docteur Flegming, de Moby Pick et
+  d'Aquila avec le roi Govin (USA, EUR), et dans quatre scènes de la version japonaise. Le jeu d'origine y refait un contrôle de
+  la cartouche, et la scène restait bloquée quand il échouait. Vérifié par l'auteur sur DSi XL pour Moby Pick (ROM EUR) ; les
+  autres scènes ont la même correction, mais n'ont pas encore été rejouées sur console.
+- **Départ avec Damso et Coco après la quête 183** : corrigé. Même avec la quête 183 terminée et une place pour eux deux, Damso
+  ne proposait parfois pas de partir. Ce défaut existait depuis la v1.0. Si tu es dans ce cas, garde ta sauvegarde et reparle à Damso.
+- **Alchimanach plein** : corrigé. La sauvegarde garde 471 recettes, et chaque alchimiracle réussi prenait aussi une place. Une
+  fois le livre plein, les nouvelles recettes n'étaient plus retenues et les 100 % devenaient presque impossibles. Les 471
+  recettes tiennent maintenant toujours. S'il t'en manque, refais-les à la marmite.
+- **Corvus dans un souvenir de l'histoire** (Dracocardis) : corrigé. Dans la v1.0.4, un autre personnage s'affichait à sa place.
+  Rien n'était bloqué, seule l'image était fausse.
+- **Quêtes 185, 186 et 187 avec un journal plein** : corrigé. Avec huit quêtes en cours, elles étaient acceptées puis perdues.
+  Le jeu te demande maintenant de libérer une place.
+- **Damso et Coco** mélangeaient le « tu » et le « vous » : Damso te tutoie, Coco te vouvoie (français, espagnol, allemand,
+  italien).
+- **Noms de boss en allemand** : quatre noms gardaient une marque technique à la fin. Corrigé.
+- Images de démarrage en v1.0.5. Les combats ne changent pas. Les sauvegardes des versions précédentes restent compatibles.
+- **Rectification** : nos textes disaient que la v1.0 corrigeait un plantage du jeu d'origine dans l'Alchimanach. C'était faux : ce
+  plantage venait des recettes ajoutées par Extended, pas du jeu d'origine.
+- Patchs xdelta : `DQ9_Extended_v1.0.5_<région>.xdelta` (depuis la ROM d'origine), et mises à jour directes d'une ROM Extended
+  `DQ9_Extended_v1.0_to_v1.0.5_<région>.xdelta`,
+  `DQ9_Extended_v1.0.1_to_v1.0.5_<région>.xdelta`,
+  `DQ9_Extended_v1.0.2_to_v1.0.5_<région>.xdelta`,
+  `DQ9_Extended_v1.0.3_to_v1.0.5_<région>.xdelta`,
+  `DQ9_Extended_v1.0.4_to_v1.0.5_<région>.xdelta`.
+
 ## v1.0.4 — corrections et bonus
 
 > La v1.0.3 n'était pas au point, et je m'en excuse. Pour me faire pardonner, cette version apporte exceptionnellement
@@ -91,7 +119,7 @@
 - **Six boss Legacy** avec leurs cartes au trésor, niveaux 1 à 99.
 - **Quêtes 185 à 187** et une **aventure secrète** avec un nouveau boss.
 - Les **64 quêtes téléchargeables** du jeu d'origine sont accessibles sans connexion ni téléchargement, dans la catégorie « Quêtes bonus ».
-- **Sac agrandi**, correction du plantage de l'Alchimanach, bonus des arbres d'aptitudes corrigés.
+- **Sac agrandi**, Alchimanach adapté aux nouvelles recettes, bonus des arbres d'aptitudes corrigés.
 - Versions **USA**, **Europe** et **Japon**. Textes traduits dans les **six langues** du jeu.
 - Installateur Windows, installateur en ligne et patchs xdelta.
 
@@ -100,6 +128,34 @@ Détail complet : [README](README.md#3-les-nouveautés-de-la-v10).
 ---
 
 ## English
+
+### v1.0.5 — fixes
+
+- **Black screen after a fade-out, on console** (DSi and 3DS): fixed in the scenes with Dr Phlegming, with the Lleviathan, and with
+  Aquila and King Godwyn (USA, EUR), and in four scenes of the Japanese version. The original game checks the cartridge again
+  there, and the scene got stuck when that check failed. Confirmed by the author on DSi XL for the Lleviathan (EUR ROM); the other
+  scenes have the same fix but have not been replayed on console yet.
+- **Setting off with Damso and Coco after quest 183**: fixed. Even with quest 183 completed and room for both of them, Damso
+  sometimes did not offer to leave. This fault had been there since v1.0. If this happened to you, keep your save and talk to Damso again.
+- **Full recipe book**: fixed. The save holds 471 recipes, and every successful alchemiracle also took a slot. Once the book was
+  full, new recipes were no longer remembered and 100% became almost impossible. All 471 recipes now always fit. If some are
+  missing, make them again at the pot.
+- **Corvus in a story flashback** (Wormwood Creek): fixed. In v1.0.4, another character appeared in his place. Nothing was blocked, only the
+  picture was wrong.
+- **Quests 185, 186 and 187 with a full quest list**: fixed. With eight quests in progress, they were accepted and then lost.
+  The game now asks you to free a slot.
+- **Damso and Coco** mixed informal and polite speech: Damso is now always informal, Coco always polite (French, Spanish,
+  German, Italian).
+- **Boss names in German**: four names kept a technical mark at the end. Fixed.
+- Start-up images updated to v1.0.5. Fights are unchanged. Saves from earlier versions stay compatible.
+- **Correction**: our texts said that v1.0 fixed a crash of the original game in the recipe book. That was wrong: the crash came from
+  the recipes added by Extended, not from the original game.
+- xdelta patches: `DQ9_Extended_v1.0.5_<region>.xdelta` (from the original ROM), and direct updates of an Extended ROM
+  `DQ9_Extended_v1.0_to_v1.0.5_<region>.xdelta`,
+  `DQ9_Extended_v1.0.1_to_v1.0.5_<region>.xdelta`,
+  `DQ9_Extended_v1.0.2_to_v1.0.5_<region>.xdelta`,
+  `DQ9_Extended_v1.0.3_to_v1.0.5_<region>.xdelta`,
+  `DQ9_Extended_v1.0.4_to_v1.0.5_<region>.xdelta`.
 
 ### v1.0.4 — fixes and bonus
 
@@ -188,7 +244,7 @@ Détail complet : [README](README.md#3-les-nouveautés-de-la-v10).
 - **Six Legacy bosses** with their treasure maps, levels 1 to 99.
 - **Quests 185 to 187** and a **secret adventure** with a new boss.
 - The original game's **64 downloadable quests** are available with no connection or download, in the bonus quests category.
-- **Bigger bag**, recipe book crash fixed, skill line bonuses fixed.
+- **Bigger bag**, recipe book adapted to the new recipes, skill line bonuses fixed.
 - **USA**, **Europe** and **Japan** versions. Text translated into the game's **six languages**.
 - Windows installer, online installer and xdelta patches.
 
@@ -197,6 +253,30 @@ Full details: [README](README_EN.md#3-whats-new-in-v10).
 ---
 
 ## 日本語
+
+### v1.0.5 — 修正
+
+- **実機（DSi・3DS）で、暗転したあと画面が黒いまま止まる不具合**：北米版と欧州版の3つの場面（ルーフィン、ぬしさまの場面など）と、日本版の
+  4つの場面（イザヤール、グレイナルの場面など）を修正しました。元のゲームがそこでカートリッジをもう一度確認しており、失敗すると
+  場面が止まっていました。ぬしさまの場面は、作者がDSi LL（欧州版）で確認済みです。ほかの場面も同じ修正ですが、実機ではまだ確認していません。
+- **クエスト183のあとのダムソとココとの出発**：クエスト183をクリアし、仲間に2人分の空きがあっても、ダムソが出発をさそわないことが
+  ありました。v1.0からの不具合です。修正しました。セーブデータはそのままで、もう一度ダムソに話しかけてください。
+- **錬金レシピがいっぱいのとき**：セーブに残せるレシピは471個ですが、錬金の大成功も1つ分の場所を使っていました。いっぱいになると新しい
+  レシピが記録されず、100%にするのがほぼ不可能でした。今は471個すべてが必ず入ります。足りないレシピは、もう一度錬金してください。
+- **本編の回想シーンのエルギオス**：v1.0.4では別のキャラクターが代わりに表示されていました。進行に影響はなく、見た目だけの不具合です。
+  修正しました。
+- **クエスト185・186・187**：進行中のクエストが8つあると、受けたあとに失われていました。今は、空きを作るように案内されます。
+- **ダムソとココ** の話し方をそろえました（フランス語・スペイン語・ドイツ語・イタリア語）。
+- **ドイツ語のボスの名前**：4つの名前の終わりに余分な記号が残っていました。修正しました。
+- 起動画面を v1.0.5 に更新しました。戦闘に変更はありません。以前のバージョンのセーブデータはそのまま使えます。
+- **訂正**：「v1.0で、錬金レシピの元のゲームの不具合を修正した」と書いていましたが、誤りでした。この不具合の原因は、元のゲームではなく、
+  Extended が追加したレシピでした。
+- xdeltaパッチ：`DQ9_Extended_v1.0.5_<地域>.xdelta`（元のROMから）と、Extended のROMを直接更新する
+  `DQ9_Extended_v1.0_to_v1.0.5_<地域>.xdelta`、
+  `DQ9_Extended_v1.0.1_to_v1.0.5_<地域>.xdelta`、
+  `DQ9_Extended_v1.0.2_to_v1.0.5_<地域>.xdelta`、
+  `DQ9_Extended_v1.0.3_to_v1.0.5_<地域>.xdelta`、
+  `DQ9_Extended_v1.0.4_to_v1.0.5_<地域>.xdelta`。
 
 ### v1.0.4 — 修正とおまけ
 
@@ -279,7 +359,7 @@ Full details: [README](README_EN.md#3-whats-new-in-v10).
 - 宝の地図（レベル1〜99）付きの **伝説ボス6体**。
 - **クエスト185〜187** と、新しいボスが登場する **秘密の冒険**。
 - 元のゲームの **配信クエスト64個** を、通信やダウンロードなしで追加クエストとして遊べます。
-- **ふくろの拡張**、錬金レシピの不具合修正、スキルボーナスの修正。
+- **ふくろの拡張**、新しいレシピに合わせた錬金レシピの一覧の拡張、スキルボーナスの修正。
 - **北米版**・**欧州版**・**日本版**。テキストはゲームの **6言語** に翻訳。
 - Windows版インストーラー、オンライン版インストーラー、xdeltaパッチ。
 
