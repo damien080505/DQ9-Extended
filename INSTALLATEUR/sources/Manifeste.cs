@@ -12,6 +12,7 @@ namespace DQ9ExtendedPatcher
     public class RegionRom
     {
         public string Id, Code, OriginalSha256, FinalSha256, Patch, PatchSha256, Sortie;
+        public string Version;     // celle de la région, sinon celle du manifeste
         // Mise à jour d'une ROM Extended d'une version précédente (null si absente du manifeste).
         public string MajDepuis, MajSourceSha256, MajPatch, MajPatchSha256;
         // Toutes les sources de mise à jour (« mises_a_jour ») : { depuis, source_sha256, patch, patch_sha256 }.
@@ -45,7 +46,8 @@ namespace DQ9ExtendedPatcher
                 {
                     Id = (string)r["id"], Code = (string)r["code"],
                     OriginalSha256 = (string)r["original_sha256"], FinalSha256 = (string)r["final_sha256"],
-                    Patch = (string)r["patch"], PatchSha256 = (string)r["patch_sha256"], Sortie = (string)r["sortie"]
+                    Patch = (string)r["patch"], PatchSha256 = (string)r["patch_sha256"], Sortie = (string)r["sortie"],
+                    Version = r.ContainsKey("version") ? (string)r["version"] : m.Version
                 };
                 List<object> liste = new List<object>();
                 if (r.ContainsKey("mises_a_jour") && r["mises_a_jour"] != null) foreach (object o2 in (IEnumerable)r["mises_a_jour"]) liste.Add(o2);
@@ -61,13 +63,29 @@ namespace DQ9ExtendedPatcher
             return m;
         }
 
-        /// <summary>Versions acceptées pour la mise à jour, forme courte « 1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 » (le texte ajoute le premier « v »), ou null.</summary>
+        /// <summary>Versions acceptées pour la mise à jour, forme courte « 1.0 / v1.0.1 / … / v1.0.5 (JAP) » (le texte ajoute le premier « v » ; région indiquée si toutes n'acceptent pas cette version), ou null.</summary>
         public string MajDepuis()
         {
             List<string> v = new List<string>();
+            Dictionary<string, List<string>> ids = new Dictionary<string, List<string>>();
             foreach (RegionRom r in Regions)
-                foreach (string[] u in r.Majs) { string c = u[0].Split(' ')[0]; if (!v.Contains(c)) v.Add(c); }
+                foreach (string[] u in r.Majs)
+                {
+                    string c = u[0].Split(' ')[0];
+                    if (!v.Contains(c)) { v.Add(c); ids[c] = new List<string>(); }
+                    ids[c].Add(r.Id);
+                }
+            for (int i = 0; i < v.Count; i++)
+                if (ids[v[i]].Count < Regions.Count) v[i] += " (" + string.Join(", ", ids[v[i]].ToArray()) + ")";
             return v.Count == 0 ? null : string.Join(" / v", v.ToArray());
+        }
+
+        /// <summary>« 1.0.5 (JAP : 1.0.5a) » si une région a sa propre version.</summary>
+        public string VersionAffichee()
+        {
+            List<string> v = new List<string>();
+            foreach (RegionRom r in Regions) if (r.Version != Version) v.Add(r.Id + " : " + r.Version);
+            return Version + (v.Count > 0 ? " (" + string.Join(", ", v.ToArray()) + ")" : "");
         }
 
         public byte[] LirePatch(RegionRom region, bool miseAJour)

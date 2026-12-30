@@ -94,7 +94,7 @@ are kept.
 | Message or problem | Solution |
 |---|---|
 | "not the expected original ROM" | Your ROM is modified, already patched or different. Use the original ROM from the list. |
-| "already Dragon Quest IX Extended v1.0.5" | Your ROM is already up to date: there is nothing to do. |
+| "already Dragon Quest IX Extended v1.0.5" (v1.0.5a for Japan) | Your ROM is already up to date: there is nothing to do. |
 | "already exists" | The installer never replaces a file. Choose another name or delete the old file yourself. |
 | "Not enough memory" | Close other programs or tabs, then try again. On a phone, use a computer. |
 | Windows blocks the program | **More info**, then **Run anyway**. Or use the online installer. |

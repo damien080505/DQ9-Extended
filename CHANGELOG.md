@@ -2,6 +2,16 @@
 
 # Changelog
 
+## v1.0.5a — correction (version japonaise seulement)
+
+- **Plantage à la découverte d'un antre** avec une carte au trésor : corrigé. Il touchait toutes les versions japonaises depuis la
+  v1.0. Les versions USA et Europe n'ont jamais eu ce défaut : elles restent en v1.0.5 et n'ont rien à mettre à jour.
+- La phrase de Damso à la découverte d'un antre était restée en français. Elle est maintenant en japonais.
+- Écran d'avertissement du démarrage en v1.0.5a. Rien d'autre ne change. Les sauvegardes restent compatibles.
+- Patchs xdelta : `DQ9_Extended_v1.0.5a_JAP.xdelta` (depuis la ROM d'origine), et mises à jour directes depuis toutes les versions
+  précédentes, `DQ9_Extended_<version>_to_v1.0.5a_JAP.xdelta`, v1.0.5 comprise.
+- Les installateurs choisissent seuls la v1.0.5a pour une ROM japonaise, et la v1.0.5 pour une ROM USA ou Europe.
+
 ## v1.0.5 — corrections
 
 - **Écran noir après un fondu, sur console** (DSi et 3DS) : corrigé dans les scènes du docteur Flegming, de Moby Pick et
@@ -129,6 +139,16 @@ Détail complet : [README](README.md#3-les-nouveautés-de-la-v10).
 
 ## English
 
+### v1.0.5a — fix (Japanese version only)
+
+- **Crash when discovering a grotto** with a treasure map: fixed. It affected every Japanese version since v1.0. The USA and Europe
+  versions never had this fault: they stay on v1.0.5 and have nothing to update.
+- Damso's line when a grotto is discovered had been left in French. It is now in Japanese.
+- Start-up warning screen updated to v1.0.5a. Nothing else changes. Saves stay compatible.
+- xdelta patches: `DQ9_Extended_v1.0.5a_JAP.xdelta` (from the original ROM), and direct updates from every earlier version,
+  `DQ9_Extended_<version>_to_v1.0.5a_JAP.xdelta`, including v1.0.5.
+- The installers pick v1.0.5a by themselves for a Japanese ROM, and v1.0.5 for a USA or Europe ROM.
+
 ### v1.0.5 — fixes
 
 - **Black screen after a fade-out, on console** (DSi and 3DS): fixed in the scenes with Dr Phlegming, with the Lleviathan, and with
@@ -253,6 +273,16 @@ Full details: [README](README_EN.md#3-whats-new-in-v10).
 ---
 
 ## 日本語
+
+### v1.0.5a — 修正（日本版のみ）
+
+- **宝の地図の洞くつを発見したときにゲームが止まる不具合**：修正しました。v1.0からのすべての日本版で起きていました。北米版と欧州版には
+  この不具合がなく、v1.0.5のままで、アップデートは必要ありません。
+- 洞くつを発見したときのダムソのセリフが、フランス語のままになっていました。日本語にしました。
+- 起動時の注意画面を v1.0.5a に更新しました。ほかに変更はありません。セーブデータはそのまま使えます。
+- xdeltaパッチ：`DQ9_Extended_v1.0.5a_JAP.xdelta`（元のROMから）と、v1.0.5を含む以前のすべてのバージョンから直接更新する
+  `DQ9_Extended_<バージョン>_to_v1.0.5a_JAP.xdelta`。
+- インストーラーは、日本版のROMには v1.0.5a を、北米版・欧州版のROMには v1.0.5 を自動で選びます。
 
 ### v1.0.5 — 修正
 

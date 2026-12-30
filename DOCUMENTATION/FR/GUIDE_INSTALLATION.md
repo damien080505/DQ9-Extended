@@ -95,7 +95,7 @@ quêtes et niveaux sont gardés.
 | Message ou problème | Solution |
 |---|---|
 | « ROM différente » ou « ne correspond pas » | Ta ROM est modifiée, déjà patchée ou différente. Utilise la ROM originale de la liste. |
-| « Cette ROM est déjà Extended v1.0.5 » | Ta ROM est déjà à jour : il n'y a rien à faire. |
+| « Cette ROM est déjà Extended v1.0.5 » (v1.0.5a au Japon) | Ta ROM est déjà à jour : il n'y a rien à faire. |
 | « Le fichier existe déjà » | L'installateur ne remplace jamais un fichier. Choisis un autre nom ou supprime l'ancien fichier toi-même. |
 | « Pas assez de mémoire » | Ferme d'autres programmes ou onglets, puis réessaie. Sur téléphone, utilise un ordinateur. |
 | Windows bloque le programme | **Informations complémentaires**, puis **Exécuter quand même**. Ou utilise l'installateur en ligne. |

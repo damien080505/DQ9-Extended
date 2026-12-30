@@ -28,7 +28,7 @@
 		verif_rom: ['Vérification de la ROM…', 'Checking the ROM…', 'ROMを確認中…'],
 		rom_ok: ['ROM {0} reconnue : compatible ✔ — {1}', '{0} ROM recognised: compatible ✔ — {1}', '{0}のROMを確認しました：対応しています ✔ — {1}'],
 		rom_inconnue: ['Ce fichier n\'est pas une ROM de Dragon Quest IX reconnue.', 'This file is not a recognised Dragon Quest IX ROM.', 'このファイルは対応しているドラゴンクエストIXのROMではありません。'],
-		rom_differente: ['ROM {0} détectée, mais ce n\'est pas la ROM originale attendue (ROM modifiée, déjà patchée ou copie différente). Utilise une copie originale non modifiée ou ta ROM Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4.', '{0} ROM detected, but it is not the expected original ROM (modified, already patched or a different copy). Use an unmodified original copy or your Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 ROM.', '{0}のROMですが、必要な元のROMと一致しません（改造済み・パッチ済み・別のコピー）。改造していない元のROMか Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 のROMを使ってください。'],
+		rom_differente: ['ROM {0} détectée, mais ce n\'est pas la ROM originale attendue (ROM modifiée, déjà patchée ou copie différente). Utilise une copie originale non modifiée ou ta ROM Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 / v1.0.5 (JAP).', '{0} ROM detected, but it is not the expected original ROM (modified, already patched or a different copy). Use an unmodified original copy or your Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 / v1.0.5 (JAP) ROM.', '{0}のROMですが、必要な元のROMと一致しません（改造済み・パッチ済み・別のコピー）。改造していない元のROMか Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 / v1.0.5 (JAP) のROMを使ってください。'],
 		rom_deja: ['Cette ROM est déjà Dragon Quest IX Extended v{0}. Il n\'y a rien à faire.', 'This ROM is already Dragon Quest IX Extended v{0}. There is nothing to do.', 'このROMはすでに Dragon Quest IX Extended v{0} です。何もする必要はありません。'],
 		region_USA: ['USA (anglais, français, espagnol)', 'USA (English, French, Spanish)', '北米版（英語・フランス語・スペイン語）'],
 		region_EUR: ['Europe (anglais, français, allemand, espagnol, italien)', 'Europe (English, French, German, Spanish, Italian)', '欧州版（英語・フランス語・ドイツ語・スペイン語・イタリア語）'],
@@ -37,7 +37,7 @@
 		nom_EUR: ['européenne', 'European', '欧州版'],
 		nom_JAP: ['japonaise', 'Japanese', '日本版'],
 		err_rom: ['Choisis d\'abord ta ROM.', 'Choose your ROM first.', '先にROMを選んでください。'],
-		err_rom_ko: ['Cette ROM ne peut pas recevoir le patch automatique. Choisis une ROM originale non modifiée ou une ROM Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4.', 'This ROM can\'t take the automatic patch. Choose an unmodified original ROM or an Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 ROM.', 'このROMには自動パッチを当てられません。改造していない元のROMか Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 のROMを選んでください。'],
+		err_rom_ko: ['Cette ROM ne peut pas recevoir le patch automatique. Choisis une ROM originale non modifiée ou une ROM Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 / v1.0.5 (JAP).', 'This ROM can\'t take the automatic patch. Choose an unmodified original ROM or an Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 / v1.0.5 (JAP) ROM.', 'このROMには自動パッチを当てられません。改造していない元のROMか Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 / v1.0.5 (JAP) のROMを選んでください。'],
 		err_patch: ['Choisis un fichier xdelta.', 'Choose an xdelta file.', 'xdeltaファイルを選んでください。'],
 		err_mauvais_patch: ['Ce patch officiel est prévu pour la ROM originale {0}. Il ne correspond pas à cette ROM.', 'This official patch is made for the original {0} ROM. It doesn\'t match this ROM.', 'この公式パッチは{0}の元のROM用です。このROMには使えません。'],
 		err_nom: ['Ce nom contient un caractère interdit : \\ / : * ? " < > |', 'This name contains a forbidden character: \\ / : * ? " < > |', '名前に使えない文字があります：\\ / : * ? " < > |'],
@@ -139,12 +139,19 @@
 	function listeMaj(reg) {
 		return reg.mises_a_jour || (reg.mise_a_jour ? [reg.mise_a_jour] : []);
 	}
+	function version(reg) { return (reg && reg.version) || (manifeste ? manifeste.version : ''); }   // une région peut avoir sa propre version
+	function versionAffichee() {   // « 1.0.5 (JAP : 1.0.5a) »
+		if (!manifeste) return '';
+		var v = manifeste.regions.filter(function (r) { return version(r) !== manifeste.version; }).map(function (r) { return r.id + ' : ' + r.version; });
+		return manifeste.version + (v.length ? ' (' + v.join(', ') + ')' : '');
+	}
 	function majDepuis() {
-		// versions acceptées pour la mise à jour, forme courte : « 1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 » (le texte ajoute le premier « v »)
-		var v = [];
+		// versions acceptées pour la mise à jour, forme courte : « 1.0 / v1.0.1 / … / v1.0.5 (JAP) » (le texte ajoute le premier « v » ; région indiquée si toutes n'acceptent pas cette version)
+		var v = [], ids = {};
 		if (manifeste) manifeste.regions.forEach(function (reg) {
-			listeMaj(reg).forEach(function (u) { var c = u.depuis.split(' ')[0]; if (v.indexOf(c) < 0) v.push(c); });
+			listeMaj(reg).forEach(function (u) { var c = u.depuis.split(' ')[0]; if (v.indexOf(c) < 0) { v.push(c); ids[c] = []; } ids[c].push(reg.id); });
 		});
+		v = v.map(function (c) { return ids[c].length < manifeste.regions.length ? c + ' (' + ids[c].join(', ') + ')' : c; });
 		return v.length ? v.join(' / v') : null;
 	}
 	window.DQ9X = { sha256: sha256, codeJeu: codeJeu, reconnaitre: reconnaitre, nomSortie: nomSortie, telechargerPatch: telechargerPatch, appliquer: appliquer,
@@ -158,7 +165,7 @@
 	function traduire() {
 		document.documentElement.lang = langue;
 		Array.prototype.forEach.call(document.querySelectorAll('[data-t]'), function (e) {
-			e.textContent = t(e.getAttribute('data-t'), manifeste ? manifeste.version : '');
+			e.textContent = t(e.getAttribute('data-t'), versionAffichee());
 		});
 		Array.prototype.forEach.call(document.querySelectorAll('[data-langue]'), function (b) {
 			b.className = b.getAttribute('data-langue') === langue ? 'actif' : '';
@@ -173,9 +180,9 @@
 		if (!romNom) { etat('etat-rom', ''); $('patch-auto').textContent = t('patch_attente'); return; }
 		if (!region) { etat('etat-rom', romLue ? t('rom_inconnue') : t('verif_rom'), romLue ? 'erreur' : ''); $('patch-auto').textContent = t('patch_attente'); return; }
 		$('patch-auto').textContent = t('patch_auto', ($('mode-maj').checked && region.mise_a_jour ? region.mise_a_jour.patch : region.patch).split('/').pop());
-		if (romAncienne) etat('etat-rom', t('rom_maj_ok', t('nom_' + region.id), region.mise_a_jour.depuis, manifeste.version, t('region_' + region.id)), 'ok');
+		if (romAncienne) etat('etat-rom', t('rom_maj_ok', t('nom_' + region.id), region.mise_a_jour.depuis, version(region), t('region_' + region.id)), 'ok');
 		else if (romOriginale) etat('etat-rom', t('rom_ok', t('nom_' + region.id), t('region_' + region.id)), 'ok');
-		else if (romDeja) etat('etat-rom', t('rom_deja', manifeste.version), 'erreur');
+		else if (romDeja) etat('etat-rom', t('rom_deja', version(region)), 'erreur');
 		else etat('etat-rom', t('rom_differente', t('nom_' + region.id)), 'erreur');
 	}
 	function nomActuel() {

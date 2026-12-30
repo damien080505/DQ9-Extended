@@ -134,60 +134,69 @@
    "taille": 536870912,
    "original_sha256": "b7a7f82f9da6f5bd08b5ae436d67cbde020f15e79534e0d34853201cd24d775d",
    "original_sha1": "4b219246c06343ad56cedfb183ea3bd737776eda",
-   "final_sha256": "38af23b2633e40d4e95320ef6cda9f698d8741b4b2a70cb65b73abf88525f41c",
-   "final_sha1": "ce5496421bcd87e2873c82077630b05f33a6e1f9",
-   "patch": "PATCHS/DQ9_Extended_v1.0.5_JAP.xdelta",
-   "patch_sha256": "dcafb0ae8e90eab43db5c60b1809079135277302748a083157d1efb8a6c6bef9",
-   "patch_taille": 18196466,
-   "sortie": "DQ9_Extended_v1.0.5_JAP.nds",
+   "final_sha256": "81fa7481835aa8e9be89fcfab5e1296a6a3c5c8bd3d854a6d82c34dbdda0e6d0",
+   "final_sha1": "26763ed4f491bd8b9dade98360ea8ec4d6a3f1d6",
+   "patch": "PATCHS/DQ9_Extended_v1.0.5a_JAP.xdelta",
+   "patch_sha256": "55fc14bd757ecceaa016ca554126815f2c5564cdfc46257e58907dc72a59b2cc",
+   "patch_taille": 18423315,
+   "sortie": "DQ9_Extended_v1.0.5a_JAP.nds",
+   "version": "1.0.5a",
    "mise_a_jour": {
     "depuis": "1.0",
     "source_sha256": "f151bf632f2a611a34b986124cf5d3e7a6ccc3902b10587cfe9518d1aa48d8ee",
     "source_sha1": "3e1eced54cfbafad37ea5426a7c3b32314381942",
-    "patch": "PATCHS/DQ9_Extended_v1.0_to_v1.0.5_JAP.xdelta",
-    "patch_sha256": "3d9786f4b96acec510ce1f1f01899abf69a5862c3b8b7c808d73aefbba54d371",
-    "patch_taille": 2133860
+    "patch": "PATCHS/DQ9_Extended_v1.0_to_v1.0.5a_JAP.xdelta",
+    "patch_sha256": "ee8a5a7579212b7bd3a7a8e6dd64db68b3e703372c5810163dbc8b1ecc8a5e52",
+    "patch_taille": 2302036
    },
    "mises_a_jour": [
     {
      "depuis": "1.0",
      "source_sha256": "f151bf632f2a611a34b986124cf5d3e7a6ccc3902b10587cfe9518d1aa48d8ee",
      "source_sha1": "3e1eced54cfbafad37ea5426a7c3b32314381942",
-     "patch": "PATCHS/DQ9_Extended_v1.0_to_v1.0.5_JAP.xdelta",
-     "patch_sha256": "3d9786f4b96acec510ce1f1f01899abf69a5862c3b8b7c808d73aefbba54d371",
-     "patch_taille": 2133860
+     "patch": "PATCHS/DQ9_Extended_v1.0_to_v1.0.5a_JAP.xdelta",
+     "patch_sha256": "ee8a5a7579212b7bd3a7a8e6dd64db68b3e703372c5810163dbc8b1ecc8a5e52",
+     "patch_taille": 2302036
     },
     {
      "depuis": "1.0.1",
      "source_sha256": "aee317b27ae91e637030de804e547a495bc7c7029a710d2ab78980ec101ab93e",
      "source_sha1": "e87f13151b3daba91819038095e144044fc83b2a",
-     "patch": "PATCHS/DQ9_Extended_v1.0.1_to_v1.0.5_JAP.xdelta",
-     "patch_sha256": "53a16f3b1c589a34cfac09c913beb61fcfd2e67cdb6baba1691fb1cf26552298",
-     "patch_taille": 1066577
+     "patch": "PATCHS/DQ9_Extended_v1.0.1_to_v1.0.5a_JAP.xdelta",
+     "patch_sha256": "e9ecfb4006024b6efd5890b3c219738414573e04b13d85e8fd455c48c99aea00",
+     "patch_taille": 1315386
     },
     {
      "depuis": "1.0.2",
      "source_sha256": "80d81072963adf3dca8f1e856d6f36440030541b2246b2da7ff6d955ce81a045",
      "source_sha1": "bae43f3574a331f5963a90b2fb48f9c536a395f1",
-     "patch": "PATCHS/DQ9_Extended_v1.0.2_to_v1.0.5_JAP.xdelta",
-     "patch_sha256": "094cc846a7478d6863f2da801658dd198305f5931a77be6088c47e37b4f97edd",
-     "patch_taille": 938117
+     "patch": "PATCHS/DQ9_Extended_v1.0.2_to_v1.0.5a_JAP.xdelta",
+     "patch_sha256": "a6a3814dcda295c53ebeb62d2a463af3a1e5bab6870c47219e8c75f53a3c2f5f",
+     "patch_taille": 1230781
     },
     {
      "depuis": "1.0.3",
      "source_sha256": "4ef92b43b44434d129fc21c604d1564ec3944fcf40aa7c5282cf97e792f7f721",
      "source_sha1": "3408fd49dbf5f4bdd2a3e90800bbc497820113fe",
-     "patch": "PATCHS/DQ9_Extended_v1.0.3_to_v1.0.5_JAP.xdelta",
-     "patch_sha256": "dffa02f686700cd5621036847001c6800031b614e0947072615b9e5359e67790",
-     "patch_taille": 711990
+     "patch": "PATCHS/DQ9_Extended_v1.0.3_to_v1.0.5a_JAP.xdelta",
+     "patch_sha256": "2d44bd499117527d5e84258be43818fec10b3dc9a961bc67e4b6166699971683",
+     "patch_taille": 1006263
     },
     {
      "depuis": "1.0.4",
      "source_sha256": "b1f389dd2d64877ecffac08631efb86211813dc5dded5f32297a47ac014b74e1",
      "source_sha1": "7804a3b33df0a4a34f075f35a69bd6c31881c94a",
-     "patch": "PATCHS/DQ9_Extended_v1.0.4_to_v1.0.5_JAP.xdelta",
-     "patch_sha256": "19a2fed20c9f277295307146e905ba81a6ebc4b3fca7f61f514a75dbc7c9625a",
-     "patch_taille": 332940
+     "patch": "PATCHS/DQ9_Extended_v1.0.4_to_v1.0.5a_JAP.xdelta",
+     "patch_sha256": "223d88a8b07eb255af13db4cc7bb88d696c5dd55a957011492d993bb6dd63ee0",
+     "patch_taille": 471499
+    },
+    {
+     "depuis": "1.0.5",
+     "source_sha256": "38af23b2633e40d4e95320ef6cda9f698d8741b4b2a70cb65b73abf88525f41c",
+     "source_sha1": "ce5496421bcd87e2873c82077630b05f33a6e1f9",
+     "patch": "PATCHS/DQ9_Extended_v1.0.5_to_v1.0.5a_JAP.xdelta",
+     "patch_sha256": "a3ced3e26fdb4c057d1f39b986ba5e5ecf6fa0ebadf323702da618f157e67053",
+     "patch_taille": 12259
     }
    ]
   }

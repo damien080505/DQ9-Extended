@@ -1,6 +1,6 @@
 [Français](README.md) | **English** | [日本語](README_JP.md)
 
-# Dragon Quest IX Extended — v1.0.5
+# Dragon Quest IX Extended — v1.0.5 (v1.0.5a for the Japanese version)
 
 [![Official Dragon Quest IX Extended Discord](https://img.shields.io/badge/Discord-Join%20the%20official%20server-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/S7nBwAnvgp)
 
@@ -15,6 +15,8 @@ It works with the **USA**, **Europe** and **Japan** ROMs, in all **six languages
 > Free, unofficial community project, not affiliated with Square Enix, Level-5 or Nintendo.
 > No game files are provided: you need your own copy of the game.
 
+> **v1.0.5a, Japanese version only:** the game no longer crashes when a treasure map grotto is discovered. The USA and Europe versions never had this fault and stay on v1.0.5.
+>
 > **In v1.0.5:** fixes only. The scenes with Dr Phlegming and the Lleviathan no longer get stuck on a **black screen on DSi and 3DS**, **Damso and Coco** do offer to set off after quest 183, and the **recipe book** no longer loses recipes when it is full. **Corvus** looks like himself again in a story flashback (another character appeared in his place), **quests 185, 186 and 187** are no longer lost when your quest list is full, Damso and Coco always speak in the same tone, and four boss names are fixed in German. **In v1.0.4:** fix for the **freeze in the Stornway inn after a battle** (quest 125), fix for the **Items menu crash** with Damso or Coco in the party, and an unexpected bonus (just below). **From earlier versions:** treasure map menu after a Legacy treasure, extra memory module on **DSi and 3DS** (forced DSi mode), **Damso and Coco's adventure in local multiplayer**, white screen at start-up on melonDS, Delta and in DS mode. The ROM is 512 MB. Your saves from earlier versions stay compatible. Already on v1.0? See [Updating from v1.0](#updating-from-v10). On v1.0.1, v1.0.2, v1.0.3 or v1.0.4? See [Updating a v1.0.1, v1.0.2, v1.0.3 or v1.0.4 ROM](#updating-a-v101-v102-v103-or-v104-rom). Details: [CHANGELOG](CHANGELOG.md#english).
 
 > 🎁 **A word about v1.0.4**
@@ -51,7 +53,7 @@ v1.0.1, v1.0.2, v1.0.3 or v1.0.4 ROM.
 | **1. Windows installer** | The easiest way on PC | [DQ9 Extended Patcher.exe](INSTALLATEUR/DQ9%20Extended%20Patcher.exe) |
 | **2. Online installer** | Any computer, nothing to install | [damien080505.github.io/DQ9-Extended](https://damien080505.github.io/DQ9-Extended/) |
 | **3. Low-memory online installer** | Phones, tablets and devices with little RAM (slower) | [Low-memory mode](https://damien080505.github.io/DQ9-Extended/faible-memoire.html) |
-| **4. xdelta patches** | Experienced players | Original ROM: [USA](PATCHS/DQ9_Extended_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.5_JAP.xdelta)<br>Update a v1.0 ROM: [USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.5_JAP.xdelta)<br>Update a v1.0.1 ROM: [USA](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.5_JAP.xdelta)<br>Update a v1.0.2 ROM: [USA](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.5_JAP.xdelta)<br>Update a v1.0.3 ROM: [USA](PATCHS/DQ9_Extended_v1.0.3_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.3_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.3_to_v1.0.5_JAP.xdelta)<br>Update a v1.0.4 ROM: [USA](PATCHS/DQ9_Extended_v1.0.4_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.4_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.4_to_v1.0.5_JAP.xdelta) |
+| **4. xdelta patches** | Experienced players | Original ROM: [USA](PATCHS/DQ9_Extended_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.5a_JAP.xdelta)<br>Update a v1.0 ROM: [USA](PATCHS/DQ9_Extended_v1.0_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0_to_v1.0.5a_JAP.xdelta)<br>Update a v1.0.1 ROM: [USA](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.1_to_v1.0.5a_JAP.xdelta)<br>Update a v1.0.2 ROM: [USA](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.2_to_v1.0.5a_JAP.xdelta)<br>Update a v1.0.3 ROM: [USA](PATCHS/DQ9_Extended_v1.0.3_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.3_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.3_to_v1.0.5a_JAP.xdelta)<br>Update a v1.0.4 ROM: [USA](PATCHS/DQ9_Extended_v1.0.4_to_v1.0.5_USA.xdelta) · [EUR](PATCHS/DQ9_Extended_v1.0.4_to_v1.0.5_EUR.xdelta) · [JAP](PATCHS/DQ9_Extended_v1.0.4_to_v1.0.5a_JAP.xdelta)<br>Update a v1.0.5 ROM (Japanese version only): [JAP](PATCHS/DQ9_Extended_v1.0.5_to_v1.0.5a_JAP.xdelta) |
 
 All files are also on the [Releases](https://github.com/damien080505/DQ9-Extended/releases) page.
 
@@ -103,7 +105,7 @@ Then check the result's checksum against [CHECKSUMS.txt](CHECKSUMS.txt).
 
 - Take your **Extended v1.0** ROM as it is (unmodified) and open it in the Windows or online installer: the
   **Update an Extended v1.0 / v1.0.1 / v1.0.2 / v1.0.3 / v1.0.4 ROM** choice is selected automatically. With xdelta, use the
-  `DQ9_Extended_v1.0_to_v1.0.5_<region>.xdelta` patch.
+  `DQ9_Extended_v1.0_to_v1.0.5_<region>.xdelta` patch (Japanese version: `DQ9_Extended_v1.0_to_v1.0.5a_JAP.xdelta`).
 - An original ROM works too: the result is exactly the same.
 - **Your v1.0 save works as it is.** Give the new ROM the same name as your save (installer step 3), or rename it.
   The installer never replaces a file: if your v1.0 ROM already has that name in the same folder, choose another
@@ -116,6 +118,8 @@ Then check the result's checksum against [CHECKSUMS.txt](CHECKSUMS.txt).
   selected automatically. With xdelta, use the patch for your version:
   `DQ9_Extended_v1.0.1_to_v1.0.5_<region>.xdelta`, `DQ9_Extended_v1.0.2_to_v1.0.5_<region>.xdelta`,
   `DQ9_Extended_v1.0.3_to_v1.0.5_<region>.xdelta` or `DQ9_Extended_v1.0.4_to_v1.0.5_<region>.xdelta`.
+- **Japanese version:** the patches go up to v1.0.5a (names ending in `_to_v1.0.5a_JAP.xdelta`). A Japanese v1.0.5 ROM is updated
+  the same way, with `DQ9_Extended_v1.0.5_to_v1.0.5a_JAP.xdelta`.
 - **Your save stays valid.** Same advice as above for the ROM name.
 
 ### Installation videos
@@ -130,7 +134,7 @@ You need an **original, unmodified** Dragon Quest IX ROM. The installers check i
 |---|---|---|---|
 | USA | Dragon Quest IX - Sentinels of the Starry Skies (USA) (En,Fr,Es) | English, French, Spanish | `DQ9_Extended_v1.0.5_USA.xdelta` |
 | Europe | Dragon Quest IX - Sentinels of the Starry Skies (Europe) (En,Fr,De,Es,It) | English, French, German, Spanish, Italian | `DQ9_Extended_v1.0.5_EUR.xdelta` |
-| Japan | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | Japanese | `DQ9_Extended_v1.0.5_JAP.xdelta` |
+| Japan | Dragon Quest IX - Hoshizora no Mamoribito (Japan) | Japanese | `DQ9_Extended_v1.0.5a_JAP.xdelta` |
 
 Checksums of the original and final ROMs are in [CHECKSUMS.txt](CHECKSUMS.txt).
 
@@ -205,6 +209,11 @@ All text added by Extended is translated into the game's six languages.
 - **Skill lines**: the game now reads the real bonus of each skill panel.
 - **Headgear**: hair now shows correctly under the four seasons hat and the hellmet.
 - **Title screen**: a presentation screen with a QR code at start-up.
+
+### Fixed in v1.0.5a (Japanese version only)
+
+- **Treasure map grottoes**: the game no longer crashes at the moment a grotto is discovered.
+- Damso's line at that moment is now in Japanese.
 
 ### Fixed in v1.0.5
 
@@ -287,6 +296,7 @@ On Delta (iPhone, iPad), the method is different: it is explained in the same gu
 | v1.0.4, new bosses, USA and JAP ROMs | melonDS 1.1 on Windows | technical checks (maps, dialogue, fights); no full playthrough |
 | v1.0.5, fixes, USA ROM | melonDS 1.1 on Windows | Corvus flashback, full quest list (quest 186), setting off with Damso and Coco, full recipe book: tested by the author, on test versions |
 | v1.0.5, black screen in the Lleviathan scene, EUR ROM | DSi XL, TWiLight Menu++ in **forced DSi mode** | stuck in v1.0.4, plays to the end with a test version of v1.0.5; tested by the author |
+| v1.0.5a, discovering a grotto, JAP ROM | melonDS 1.1 on Windows | crashed in v1.0.5, works with a test version of v1.0.5a; tested by the author |
 | v1.0.5, EUR and JAP ROMs | melonDS 1.1 on Windows | starts up to the title menu (technical check) |
 | Windows installer, 3 regions, from the original ROM, Extended v1.0, v1.0.1, v1.0.2, v1.0.3 and v1.0.4 | Windows 11 | ROMs identical to the final releases (SHA-256), chosen ROM not modified |
 | Online installer: original ROMs and Extended v1.0.4 of the 3 regions, v1.0.3 EUR | Microsoft Edge on Windows 11 | ROMs identical to the final releases (SHA-256) |

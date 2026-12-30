@@ -1,6 +1,6 @@
 **Français** · [English](#english) · [日本語](#日本語)
 
-# Problèmes connus — v1.0.5
+# Problèmes connus — v1.0.5 (v1.0.5a pour la version japonaise)
 
 - Certaines animations des nouvelles aptitudes du Héros seront améliorées dans une future version.
 - Les monstres du palais réapparaissent après avoir quitté la zone et y être revenu, après le départ de Damso et Coco (signalé sur une version précédente, non revérifié en v1.0.5).

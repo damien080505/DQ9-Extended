@@ -159,7 +159,7 @@ namespace DQ9ExtendedPatcher
         {
             Font = new Font(Textes.Langue == "ja" ? "Meiryo UI" : "Segoe UI", 9.5f);
             fichierCree.Font = new Font(Font, FontStyle.Bold);
-            sousTitre.Text = Textes.Get("sous_titre", manifeste.Version);
+            sousTitre.Text = Textes.Get("sous_titre", manifeste.VersionAffichee());
             etape0.Text = Textes.Get("etape0");
             modeInstaller.Text = Textes.Get("mode_installer");
             modeMaj.Text = Textes.Get("mode_maj", majDepuis ?? "");
@@ -194,7 +194,7 @@ namespace DQ9ExtendedPatcher
             if (romAncienne)
             {
                 etatRom.ForeColor = Vert;
-                etatRom.Text = Textes.Get("rom_maj_ok", Textes.Get("nom_" + regionRom.Id), regionRom.MajDepuis, manifeste.Version) + "  —  " + Textes.Get("region_" + regionRom.Id);
+                etatRom.Text = Textes.Get("rom_maj_ok", Textes.Get("nom_" + regionRom.Id), regionRom.MajDepuis, regionRom.Version) + "  —  " + Textes.Get("region_" + regionRom.Id);
             }
             else if (romOriginale)
             {
@@ -203,7 +203,7 @@ namespace DQ9ExtendedPatcher
             }
             else if (estDejaExtended)
             {
-                etatRom.ForeColor = Rouge; etatRom.Text = Textes.Get("rom_deja", "v" + manifeste.Version);
+                etatRom.ForeColor = Rouge; etatRom.Text = Textes.Get("rom_deja", "v" + regionRom.Version);
             }
             else
             {
